@@ -1,5 +1,6 @@
 ---
 title: "Het witte hert van het treurwilgenbos"
+description: "Het witte hert van het treurwilgenbos: aquarel-illustratie met een verhaal van Art by Jorieke."
 categorie: Verhalen
 jaar: 2026
 order: 1

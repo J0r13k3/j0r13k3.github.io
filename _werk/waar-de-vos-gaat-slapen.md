@@ -1,5 +1,6 @@
 ---
 title: "Waar de vos gaat slapen"
+description: "Waar de vos gaat slapen: aquarel-illustratie met een verhaal van Art by Jorieke. In het oude bos aan de zee leefde een vos."
 categorie: Verhalen
 jaar: 2026
 order: 7

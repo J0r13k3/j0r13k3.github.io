@@ -1,5 +1,6 @@
 ---
 title: "Emoties overnemen van anderen als HSP – herken je dit?"
+description: "Ken jij dat gevoel van verdriet dat zomaar opduikt, zonder duidelijke reden? Als HSP neem je ongemerkt de emoties van anderen over: van je partner, je…"
 categorie: "Hoogsensitiviteit"
 woorden: ["emoties", "grenzen", "relaties", "aarden", "tips"]
 date: 2026-04-24T13:08:18+02:00

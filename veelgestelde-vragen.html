@@ -9,7 +9,7 @@ permalink: /veelgestelde-vragen/
 <section class="section faq" style="padding-top:1rem">
   <div class="container narrow">
     {% for g in site.data.faq %}
-      <div class="faq-group">
+      <div class="faq-group" id="{{ g.groep | slugify }}">
         <h2>{{ g.groep }}</h2>
         {% for q in g.vragen %}
           <details>

@@ -1,5 +1,6 @@
 ---
 title: "Nieuw bij Art by Jorieke: handgemaakte items met halfedelstenen"
+description: "Binnenkort beschikbaar: nieuwe handgemaakte items bij Art by Jorieke, gemaakt met zorgvuldig gekozen halfedelstenen."
 categorie: "Atelier & shop"
 woorden: ["kunst", "achter de schermen"]
 date: 2026-03-31T12:58:06+02:00

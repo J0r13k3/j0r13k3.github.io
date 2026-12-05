@@ -1,5 +1,6 @@
 ---
 title: "Handgemaakte Kunst voor HSP'ers – Art by Jorieke is Open"
+description: "Na een emotionele en fysieke rollercoaster staat de shop eindelijk online. Lees het eerlijke verhaal achter de lancering van Art by Jorieke."
 categorie: "Atelier & shop"
 woorden: ["kunst", "achter de schermen", "creativiteit"]
 date: 2026-03-23T12:02:43+01:00

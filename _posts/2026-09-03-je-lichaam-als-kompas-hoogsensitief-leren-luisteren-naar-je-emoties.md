@@ -1,5 +1,6 @@
 ---
 title: "Je Lichaam als Kompas: Hoogsensitief Leren Luisteren naar je Emoties"
+description: "Wat als die overweldigende golf van emoties niet je probleem is, maar juist je gids? Ik deel hoe ik jarenlang mijn gevoelens wegduwde, tot ik ontdekte dat…"
 categorie: "Hoogsensitiviteit"
 woorden: ["emoties", "lichaam", "zelfcompassie", "zelfkennis", "grenzen", "relaties"]
 date: 2026-09-03T14:17:22+02:00

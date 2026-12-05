@@ -1,5 +1,6 @@
 ---
 title: "Tussen Bladeren en Dromen"
+description: "Tussen Bladeren en Dromen: aquarel-illustratie met een verhaal van Art by Jorieke. Diep in het bos ligt een konijn te slapen, opgerold tussen bladeren en…"
 categorie: Kunstprints
 order: 21
 jaar: 2025

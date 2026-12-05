@@ -1,5 +1,6 @@
 ---
 title: "Opgebrand als HSP: eerlijk over overprikkeling en herstel"
+description: "In deze persoonlijke blog neem ik je mee in mijn ervaring met burn-out, overprikkeling en het leven als HSP en neurodivergent persoon."
 categorie: "Mijn verhaal"
 woorden: ["burn-out", "overprikkeling", "neurodivergent", "mentale gezondheid", "herstel"]
 date: 2026-02-16T13:21:23+01:00

@@ -1,5 +1,6 @@
 ---
 title: "Denkers en dromers: De overlappende werelden van HSP en ADD/ADHD"
+description: "Benieuwd naar de unieke wereld van HSP’s en mensen met ADD? In deze blog duiken we in de overeenkomsten en verschillen tussen hoogsensitiviteit en ADD."
 categorie: "Hoogsensitiviteit"
 woorden: ["ADD", "neurodivergent", "overprikkeling", "zelfkennis"]
 date: 2024-07-08T16:34:12+02:00

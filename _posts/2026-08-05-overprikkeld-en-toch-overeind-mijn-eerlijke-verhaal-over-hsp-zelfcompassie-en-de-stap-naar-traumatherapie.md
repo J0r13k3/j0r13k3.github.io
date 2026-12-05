@@ -1,5 +1,6 @@
 ---
 title: "Overprikkeld en toch overeind: mijn eerlijke verhaal over HSP, zelfcompassie en de stap naar traumatherapie"
+description: "Ik deel eerlijk hoe overprikkeling mij als HSP raakt, na een drukke periode met operaties, mijn website en marktvoorbereidingen."
 categorie: "Mijn verhaal"
 woorden: ["overprikkeling", "zelfcompassie", "mindfulness", "mentale gezondheid", "trauma", "groeien", "patronen"]
 date: 2026-08-05T16:09:55+02:00

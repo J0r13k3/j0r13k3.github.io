@@ -1,5 +1,6 @@
 ---
 title: "Creatief aarden voor HSP's: zo vind je rust en balans"
+description: "Voel je je snel overweldigd door prikkels, geluiden of emoties? Als hoogsensitief persoon (HSP) helpt aarden je terug naar jezelf."
 categorie: "Creativiteit"
 woorden: ["creativiteit", "aarden", "natuur", "ademhaling", "rust", "tips"]
 date: 2024-05-28T11:12:00+02:00

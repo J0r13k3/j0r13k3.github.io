@@ -1,5 +1,6 @@
 ---
 title: "Waar het verdriet mag stromen"
+description: "Waar het verdriet mag stromen: aquarel-illustratie met een verhaal van Art by Jorieke. Er was eens een vosje dat haar geliefde verloor."
 categorie: Verhalen
 order: 9
 jaar: 2025

@@ -1,5 +1,6 @@
 ---
 title: "Een sprong in het diepe: mijn yoga-avontuur op Sardinië als HSP"
+description: "Soms heb je van die momenten waarop je voelt dat het tijd is om even een pas op de plaats te maken. Dat had ik de afgelopen maanden."
 categorie: "Mijn verhaal"
 woorden: ["yoga", "reizen", "natuur", "groeien", "rust"]
 date: 2024-12-13T15:04:33+01:00

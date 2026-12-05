@@ -17,14 +17,18 @@ layout: default
 <section class="section">
   <div class="container werk-detail">
     <div class="werk-detail__img">
+      {% comment %} Middelgrote versie (sneller) als die bestaat, anders de grote afbeelding {% endcomment %}
+      {% assign middel = page.image | replace: ".jpg", "-middel.jpg" %}
+      {% assign middel_bestand = site.static_files | where: "path", middel | first %}
+      {% unless middel_bestand %}{% assign middel = page.image %}{% endunless %}
       {% if page.video %}
       {% capture alt_tekst %}{{ page.title }}, aquarel-illustratie van Jorieke de Jong{% endcapture %}
-      {% include klik-video.html video=page.video poster=page.image titel=page.title alt=alt_tekst %}
+      {% include klik-video.html video=page.video poster=middel titel=page.title alt=alt_tekst %}
       <button class="werk-detail__zoom" type="button" data-lb-open="werk" data-lb-index="{{ i }}" aria-label="Vergroot {{ page.title }}">{% include icon.html name="zoom" %}</button>
       <p class="werk-detail__beweegt">{% include sparkle.html %} Deze illustratie kan bewegen. Klik erop om hem tot leven te zien komen; met het vergrootglas bekijk je het origineel groot.</p>
       {% else %}
       <button class="zoomable" type="button" data-lb-open="werk" data-lb-index="{{ i }}" aria-label="Vergroot {{ page.title }}">
-        <img src="{{ page.image | relative_url }}" alt="{{ page.title }}, aquarel-illustratie van Jorieke de Jong">
+        <img src="{{ middel | relative_url }}" alt="{{ page.title }}, aquarel-illustratie van Jorieke de Jong">
         <span class="zoomable__hint" aria-hidden="true">{% include icon.html name="zoom" %}</span>
       </button>
       {% endif %}

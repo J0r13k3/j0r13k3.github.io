@@ -46,6 +46,16 @@ Portfoliowebsite van illustrator Jorieke de Jong, gebouwd met Jekyll en bedoeld 
    Hier het verhaal.
    ```
 
+## Snelheid: kleinere afbeeldingen
+
+- Op een werkpagina gebruikt de site `naam-middel.jpg` (ca. 1100 px breed) als die bestaat; de grote versie wordt alleen getoond als je inzoomt. Bestaat er geen `-middel`, dan wordt gewoon de grote gebruikt.
+- Miniaturen (`-klein.jpg`) zijn ca. 560 px breed.
+- Houd foto's onder de ~300 KB als het kan. Stuur ze anders naar mij, dan maak ik ze kleiner.
+
+## Doorverwijzingen van de oude Shopify-site
+
+In de map `_redirects` staat voor elk oud adres (producten, collecties, pagina's, beleid) een doorverwijzing naar de nieuwe pagina. Zodra je Etsy-shop live is, kunnen de productadressen naar de juiste Etsy-listing wijzen.
+
 ## Een blogpost schrijven
 
 Maak in `_posts/` een bestand zoals `2026-12-05-mijn-titel.md`:

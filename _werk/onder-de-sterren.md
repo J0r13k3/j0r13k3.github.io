@@ -1,5 +1,6 @@
 ---
 title: "Onder de Sterren"
+description: "Onder de Sterren: aquarel-illustratie met een verhaal van Art by Jorieke. Een meisje en een vos, samen onder een zachte sterrenhemel."
 categorie: Kunstprints
 order: 20
 jaar: 2025

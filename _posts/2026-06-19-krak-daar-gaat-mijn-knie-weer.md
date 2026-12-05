@@ -1,5 +1,6 @@
 ---
 title: "Krak. Daar gaat mijn knie weer."
+description: "Ik scheur opnieuw mijn meniscus, negen jaar na de eerste keer, nu door simpelweg uit bad te stappen."
 categorie: "Mijn verhaal"
 woorden: ["lichaam", "gezondheid", "herstel", "zelfcompassie"]
 date: 2026-06-19T12:19:17+02:00

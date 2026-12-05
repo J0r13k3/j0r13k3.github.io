@@ -1,5 +1,6 @@
 ---
 title: "Als je lijf “genoeg” zegt… deel 1"
+description: "Als HSP ervaar je niet alleen emoties dieper, maar ook de signalen van je lichaam intenser. In deze blog deel ik mijn persoonlijke ervaring met chronische…"
 categorie: "Mijn verhaal"
 woorden: ["lichaam", "gezondheid", "overprikkeling", "grenzen", "herstel", "reizen"]
 date: 2025-09-01T18:12:24+02:00

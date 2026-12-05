@@ -1,5 +1,6 @@
 ---
 title: "Creatieve Power voor HSP’s: zo bloei je echt op in jouw baan"
+description: "In deze blog deel ik praktische tips en inzichten om als HSP te bloeien in je werk. Ontdek hoe je je unieke kwaliteiten kunt benutten, een werkomgeving…"
 categorie: "Creativiteit"
 woorden: ["werk", "creativiteit", "grenzen", "zelfzorg", "tips"]
 date: 2024-08-13T17:03:48+02:00

@@ -1,5 +1,6 @@
 ---
 title: "People-Pleasing als HSP: Grenzen stellen en balans vinden"
+description: "Veel hoogsensitieve mensen (HSP’s) herkennen het: jezelf wegcijferen om de ander tevreden te houden."
 categorie: "Hoogsensitiviteit"
 woorden: ["people-pleasing", "grenzen", "relaties", "patronen", "zelfkennis", "emoties"]
 date: 2026-02-16T13:10:35+01:00

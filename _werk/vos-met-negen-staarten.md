@@ -1,5 +1,6 @@
 ---
 title: "De vos met negen staarten"
+description: "De vos met negen staarten: aquarel-illustratie met een verhaal van Art by Jorieke. Ze zeggen dat een vos elke honderd jaar een staart krijgt."
 categorie: Verhalen
 jaar: 2026
 order: 2

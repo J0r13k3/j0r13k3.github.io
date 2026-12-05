@@ -1,0 +1,35 @@
+---
+layout: page
+title: Privacyverklaring
+kicker: Jouw gegevens
+intro: Ik ga zorgvuldig om met jouw gegevens. Hier lees je welke gegevens ik gebruik, waarvoor, en wat jouw rechten zijn.
+description: "Privacyverklaring van Art by Jorieke: welke gegevens ik verwerk via deze website, het contactformulier en de nieuwsbrief, en wat jouw rechten zijn."
+permalink: /privacybeleid/
+---
+{% comment %}
+  Let op: controleer deze tekst zelf voordat de site live gaat, en pas hem aan als je iets anders gaat gebruiken
+  (bijvoorbeeld een statistiekendienst). De stukken over het formulier en de nieuwsbrief verschijnen alleen als die aan staan.
+{% endcomment %}
+<p><em>Laatst bijgewerkt: december 2026</em></p>
+
+<h2>Wie ben ik?</h2>
+<p>Art by Jorieke is de onderneming van {{ site.author }}, gevestigd in {{ site.location }}. Ik ben verantwoordelijk voor de verwerking van persoonsgegevens zoals beschreven in deze privacyverklaring. Je kunt me bereiken via <a href="mailto:{{ site.email }}">{{ site.email }}</a>.</p>
+
+<h2>Welke gegevens gebruik ik, en waarvoor?</h2>
+<p><strong>Als je contact met me opneemt.</strong> Mail, bel of app je me{% if site.formspree_id != "" %}, of vul je het contactformulier in{% endif %}, dan gebruik ik je naam, e-mailadres, eventueel je telefoonnummer en je bericht. Alleen om je vraag te beantwoorden of je opdracht uit te voeren.{% if site.formspree_id != "" %} Het contactformulier wordt verstuurd via Formspree, een dienst die het bericht naar mijn mailbox doorstuurt.{% endif %}</p>
+<p><strong>Als je een opdracht geeft.</strong> Voor maatwerk bewaar ik de gegevens die nodig zijn voor de offerte, de opdracht en de factuur, zoals je naam, adres en e-mailadres. Facturen bewaar ik 7 jaar, omdat de wet dat verplicht.</p>
+{% if site.nieuwsbrief %}<p><strong>Als je je inschrijft voor de nieuwsbrief.</strong> Dan bewaar ik je e-mailadres om je de nieuwsbrief te sturen. De nieuwsbrief wordt verstuurd via beehiiv. Onderaan elke nieuwsbrief kun je je met één klik weer uitschrijven.</p>{% endif %}
+<p><strong>Als je iets koopt via Etsy.</strong> Bestellingen in mijn webshop lopen via Etsy. Etsy verwerkt dan je bestel-, betaal- en adresgegevens volgens het eigen privacybeleid van Etsy. Ik zie alleen wat nodig is om je bestelling te versturen.</p>
+
+<h2>Bezoek aan deze website</h2>
+<ul>
+  <li><strong>Geen tracking.</strong> Deze website gebruikt geen advertentie- of volgcookies en geen statistiekendienst zoals Google Analytics.</li>
+  <li><strong>Hosting.</strong> De website staat op GitHub Pages. Zoals bij elke website ontvangt de server technische gegevens, zoals je IP-adres, om de pagina's te kunnen tonen en te beveiligen.</li>
+  <li><strong>Lettertypes.</strong> De lettertypes worden geladen via Google Fonts. Daarbij ziet Google je IP-adres.</li>
+</ul>
+
+<h2>Delen met anderen</h2>
+<p>Ik verkoop jouw gegevens nooit. Ik deel ze alleen met de diensten die hierboven staan, en alleen voor zover dat nodig is.</p>
+
+<h2>Jouw rechten</h2>
+<p>Je mag altijd vragen welke gegevens ik van je heb, en ze laten aanpassen of verwijderen. Stuur daarvoor een mailtje naar <a href="mailto:{{ site.email }}">{{ site.email }}</a>. Ik reageer binnen vier weken. Ben je niet tevreden over hoe ik met je gegevens omga? Dan kun je een klacht indienen bij de Autoriteit Persoonsgegevens.</p>

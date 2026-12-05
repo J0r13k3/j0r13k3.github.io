@@ -1,5 +1,6 @@
 ---
 title: "HSP en creativiteit: waarom diepgang je kracht is"
+description: "Inspiratie is voor mij brandstof, geen extraatje. Het overkomt me spontaan, vanuit kleine dingen, en voelt als een fysieke kracht door mijn hele lijf."
 categorie: "Creativiteit"
 woorden: ["creativiteit", "inspiratie", "kunst", "zelfkennis"]
 date: 2026-07-07T13:49:55+02:00

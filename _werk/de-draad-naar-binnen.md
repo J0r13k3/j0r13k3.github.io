@@ -1,5 +1,6 @@
 ---
 title: "De draad naar binnen"
+description: "De draad naar binnen: aquarel-illustratie met een verhaal van Art by Jorieke. In een land waar de nachten paars kleurden en de sterren laag hingen, woonde…"
 categorie: Verhalen
 jaar: 2026
 order: 4

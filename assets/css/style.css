@@ -10,9 +10,9 @@
   --forest: #1f4744;
   --forest-dark: #163633;
   --moss: #4d6b4c;
-  --olive: #7d8450;
+  --olive: #6b7144;
   --olive-dark: #646a3e;
-  --terra: #b95a35;
+  --terra: #aa5230;
   --terra-dark: #9c4626;
   --peach: #f4c9ad;
   --rose: #e7b7b3;
@@ -260,7 +260,7 @@ p { margin: 0 0 1.1em; }
   box-shadow: 0 12px 30px -12px rgba(0,0,0,.35);
 }
 .hero__badge p { margin: 0; }
-.hero__badge em { font-family: var(--font-display); font-size: 1.35rem; font-weight: 600; font-style: italic; color: var(--peach); }
+.hero__badge em { font-family: var(--font-display); font-size: 1.35rem; font-weight: 600; font-style: italic; color: var(--paper); }
 .hero__splash {
   position: absolute; left: -120px; bottom: -80px; width: 460px; height: 340px;
   background: var(--peach); opacity: .55;
@@ -329,7 +329,7 @@ p { margin: 0 0 1.1em; }
 
 /* ---------- Proces (olijfgroen) ---------- */
 .process { padding-bottom: clamp(4rem, 8vw, 6rem); z-index: 1; }
-.process__intro { max-width: 640px; margin: 0 auto 2.5rem; opacity: .92; }
+.process__intro { max-width: 640px; margin: 0 auto 2.5rem; }
 .process .inline-leaf { color: var(--paper); }
 .steps { list-style: none; padding: 0; margin: 0 0 2.5rem; display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.5rem; counter-reset: none; }
 .step { position: relative; text-align: center; padding: 0 .5rem; }
@@ -344,7 +344,7 @@ p { margin: 0 0 1.1em; }
   display: grid; place-items: center; font-weight: 700; font-size: .85rem; z-index: 1;
 }
 .step h3 { font-size: 1.2rem; margin-bottom: .3rem; }
-.step p { font-size: .92rem; opacity: .9; }
+.step p { font-size: .92rem; }
 
 /* ---------- Shop ---------- */
 .shop-teaser { padding-top: clamp(4.5rem, 9vw, 7rem); }

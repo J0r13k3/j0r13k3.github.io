@@ -1,5 +1,6 @@
 ---
 title: "Als je lijf ‘genoeg’ zegt… deel 2"
+description: "Voel jij je vaak moe, zelfs na een nacht slapen? Alsof je hoofd vol watten zit, je snel schrikt van geluiden of niks meer kunt hebben?"
 categorie: "Mijn verhaal"
 woorden: ["lichaam", "gezondheid", "overprikkeling", "rust", "herstel", "tips"]
 date: 2025-09-08T14:18:08+02:00

@@ -1,5 +1,6 @@
 ---
 title: "De Fluisteraar"
+description: "De Fluisteraar: aquarel-illustratie met een verhaal van Art by Jorieke. Toen ze werd geboren, kreeg ze een gouden kom."
 categorie: Verhalen
 jaar: 2026
 order: 6

@@ -1,5 +1,6 @@
 ---
 title: "The Backrooms, liminal spaces en je comfortzone: wat een horrorfilm me leerde over groeien als HSP"
+description: "Ik ben overprikkeld van een drukke supermarkt, maar lig ‘s avonds vrijwillig te griezelen van een urban legend."
 categorie: "Hoogsensitiviteit"
 woorden: ["groeien", "patronen", "overprikkeling"]
 date: 2026-07-15T11:03:54+02:00

@@ -1,5 +1,6 @@
 ---
 title: "De weg naar huis"
+description: "De weg naar huis: aquarel-illustratie met een verhaal van Art by Jorieke. Er was eens een reizigster met een rode mantel en haar zo wit als sneeuw."
 categorie: Verhalen
 jaar: 2026
 order: 3

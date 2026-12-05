@@ -1,5 +1,6 @@
 ---
 title: "Het meisje dat bleef staan"
+description: "Het meisje dat bleef staan: aquarel-illustratie met een verhaal van Art by Jorieke. Er was eens een meisje dat altijd vluchtte voor de stilte."
 categorie: Verhalen
 jaar: 2026
 order: 5

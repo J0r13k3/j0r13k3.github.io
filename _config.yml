@@ -1,8 +1,8 @@
 title: Art by Jorieke
 tagline: Illustraties & maatwerk
 description: >-
-  Handgemaakte aquarel-illustraties met een verhaal, voor dromers en iedereen die veel voelt.
-  Kunstprints, maatwerk en kleine handgemaakte dingen van illustrator Jorieke de Jong.
+  Aquarel-illustraties met een verhaal, voor dromers en iedereen die veel voelt.
+  Kunstprints, kaarten en maatwerk van illustrator Jorieke de Jong.
 url: "https://www.artbyjorieke.nl"
 baseurl: ""
 lang: nl
@@ -76,6 +76,9 @@ collections:
     permalink: /portfolio/:name/
 
 defaults:
+  - scope: { path: "" }
+    values:
+      image: /assets/img/werk/vos-met-negen-staarten.jpg   # deelplaatje voor Facebook, WhatsApp e.d.
   - scope: { type: werk }
     values: { layout: werk }
   - scope: { type: posts }
@@ -90,6 +93,7 @@ kramdown:
 plugins:
   - jekyll-feed
   - jekyll-seo-tag
+  - jekyll-sitemap
 
 feed:
   path: blog/feed.xml

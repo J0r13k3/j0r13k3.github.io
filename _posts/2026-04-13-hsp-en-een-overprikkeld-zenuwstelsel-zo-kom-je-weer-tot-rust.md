@@ -1,5 +1,6 @@
 ---
 title: "HSP en een overprikkeld zenuwstelsel: zo kom je weer tot rust"
+description: "Ons zenuwstelsel heeft meer invloed op hoe we ons voelen dan we vaak beseffen – zeker als je hoogsensitief bent."
 categorie: "Hoogsensitiviteit"
 woorden: ["zenuwstelsel", "overprikkeling", "rust", "lichaam", "herstel", "tips"]
 date: 2026-04-13T12:47:38+02:00
