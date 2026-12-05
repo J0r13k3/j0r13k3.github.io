@@ -1,0 +1,25 @@
+---
+layout: default
+title: Veelgestelde vragen
+description: Antwoorden op vragen over bestellen, verzenden, kunstprints en kaarten van Art by Jorieke.
+permalink: /veelgestelde-vragen/
+---
+{% include page-hero.html kicker="Hulp nodig?" title="Veelgestelde vragen" intro="Staat je vraag er niet tussen? Stuur me gerust een bericht." %}
+
+<section class="section faq" style="padding-top:1rem">
+  <div class="container narrow">
+    {% for g in site.data.faq %}
+      <div class="faq-group">
+        <h2>{{ g.groep }}</h2>
+        {% for q in g.vragen %}
+          <details>
+            <summary>{{ q.vraag }}</summary>
+            <p>{{ q.antwoord }}</p>
+          </details>
+        {% endfor %}
+      </div>
+    {% endfor %}
+  </div>
+</section>
+
+{% include cta.html title="Nog een vraag?" text="Stuur me een bericht of bel. Ik reageer zo snel mogelijk, uiterlijk binnen 2 werkdagen." %}

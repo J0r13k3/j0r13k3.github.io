@@ -1,0 +1,44 @@
+# Exposities (pagina Markten, gedeelte "Exposities").
+#
+# Zo voeg je een expositie toe: kopieer het voorbeeld hieronder, haal de # weg en vul het in.
+# De site zet hem vanzelf onder "Nu te zien", "Binnenkort" of "Eerdere exposities".
+#
+# naam:    naam van de expositie of de plek (verplicht)
+# datum:   eerste dag, JJJJ-MM-DD (verplicht)
+# tot:     laatste dag, JJJJ-MM-DD
+# plaats, adres, tijd, link en notitie mag je weglaten.
+# Na afloop kun je er een verslag, foto's en filmpjes bij zetten (net als bij de markten):
+#
+# - naam: Expositie in Bibliotheek De Wilp
+#   datum: 2027-01-10
+#   tot: 2027-02-28
+#   tijd: tijdens openingstijden
+#   plaats: De Wilp
+#   adres: Dorpsstraat 1
+#   link: https://www.voorbeeld.nl
+#   notitie: Met tien originele aquarellen uit de verhalenreeks.
+#   verslag: |
+#     Wat bijzonder om mijn werk zo bij elkaar aan de muur te zien hangen.
+#   fotos:
+#     - /assets/img/markten/expositie-1.jpg
+#   videos:
+#     - /assets/video/expositie.mp4
+
+- naam: Artistiek De Wilp
+  datum: 2026-10-10
+  tot: 2026-10-11
+  tijd: 10.30 – 17.00 uur
+  plaats: De Wilp
+  adres: Dorpshuis Op de Welle
+  notitie: Samen met ruim twintig makers uit De Wilp en omgeving.
+  verslag: |
+    Eindelijk, voor het eerst: Artistiek De Wilp! Samen met ruim twintig makers uit De Wilp en omgeving liet ik zien waar ik de afgelopen tijd aan gewerkt heb.
+
+    Het blijft gek om al mijn werk bij elkaar aan de muur te zien hangen. Thuis staat het altijd ergens verspreid, en nu hing het er gewoon: mijn witte herten, de vos met negen staarten, Lucca onder het noorderlicht en een hele rij kleine vierkantjes.
+
+    Bij elk werk had ik opgeschreven hoe het ontstaan is. Dat boekje lag op tafel, naast kaarten, prenten en mijn halfedelsteen-schilderijtjes. Dank je wel voor alle mooie gesprekken!
+  fotos:
+    - foto: /assets/img/markten/artistiek-de-wilp-2026-hoek.jpg
+      tekst: Mijn hoek op Artistiek De Wilp, met de witte herten, de vos met negen staarten en Lucca onder het noorderlicht
+    - foto: /assets/img/markten/artistiek-de-wilp-2026-jorieke.jpg
+      tekst: Ik bij mijn werk, plek nummer 11

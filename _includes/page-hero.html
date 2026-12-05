@@ -1,0 +1,11 @@
+{% comment %}Kop bovenaan een pagina. Gebruik: {% include page-hero.html kicker="..." title="..." intro="..." %}{% endcomment %}
+<section class="page-hero">
+  {% include sprig.html class="page-hero__sprig" %}
+  {% include sparkle.html class="page-hero__spark" %}
+  <div class="container">
+    {% if include.kicker %}<p class="script">{{ include.kicker }}</p>{% endif %}
+    <h1>{{ include.title }}</h1>
+    {% include leaf.html class="title-leaf" %}
+    {% if include.intro %}<p class="page-hero__intro">{{ include.intro }}</p>{% endif %}
+  </div>
+</section>

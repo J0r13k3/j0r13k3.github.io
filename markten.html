@@ -1,0 +1,152 @@
+---
+layout: default
+title: Markten & exposities
+description: Kom langs bij de kraam van Art by Jorieke of bekijk mijn werk op een expositie. Hier vind je de markten en exposities waar ik binnenkort sta.
+permalink: /markten/
+---
+{% include page-hero.html kicker="Kom langs!" title="Waar vind je mijn kraam?" intro="Bekijk, voel en kies in het echt. Aan mijn kraam vind je kunstprints, cadeautjes met halfedelstenen en pins & stickers. En natuurlijk mij, voor een praatje." %}
+
+{% if site.data.markten %}{% assign markten = site.data.markten | sort: "datum" %}{% else %}{% assign markten = "" | split: "," %}{% endif %}
+{% assign maanden = "jan,feb,mrt,apr,mei,jun,jul,aug,sep,okt,nov,dec" | split: "," %}
+{% assign dagen = "zondag,maandag,dinsdag,woensdag,donderdag,vrijdag,zaterdag" | split: "," %}
+
+<section class="section" style="padding-top:1rem">
+  <div class="container narrow">
+    <h2>Komende markten</h2>
+    <ol class="markets" data-markets="komend">
+      {% for markt in markten %}
+        {% assign eind = markt.tot | default: markt.datum %}
+        {% assign mi = markt.datum | date: "%-m" | minus: 1 %}
+        {% assign wd = markt.datum | date: "%w" | plus: 0 %}
+        <li class="market" data-eind="{{ eind | date: '%Y-%m-%d' }}">
+          <div class="market__date" aria-hidden="true">
+            <span class="market__day">{{ markt.datum | date: "%-d" }}</span>
+            <span class="market__month">{{ maanden[mi] }}</span>
+          </div>
+          <div class="market__body">
+            <h3>{{ markt.naam }}</h3>
+            <p class="market__when">
+              {% if markt.tot %}{% assign wd2 = markt.tot | date: "%w" | plus: 0 %}{{ dagen[wd] }} {{ markt.datum | date: "%-d" }} t/m {{ dagen[wd2] }} {% include date-nl.html date=markt.tot %}{% else %}{{ dagen[wd] }} {% include date-nl.html date=markt.datum %}{% endif %}{% if markt.tijd %} · {{ markt.tijd }}{% endif %}
+            </p>
+            <p class="market__where">{{ markt.plaats }}{% if markt.adres %}, {{ markt.adres }}{% endif %}</p>
+            {% if markt.notitie %}<p class="market__note">{{ markt.notitie }}</p>{% endif %}
+          </div>
+          {% if markt.link %}<a class="button button--small button--ghost market__link" href="{{ markt.link }}">Meer info</a>{% endif %}
+        </li>
+      {% endfor %}
+    </ol>
+    <div class="markets-empty" data-empty="komend"{% if markten.size > 0 %} hidden{% endif %}>
+      {% include icon.html name="heart" %}
+      <p><strong>Er staan op dit moment geen markten gepland.</strong><br>
+        Volg me op <a href="https://www.instagram.com/{{ site.instagram }}/">Instagram</a>, daar laat ik als eerste weten waar ik binnenkort sta.</p>
+    </div>
+
+    {% if site.nieuwsbrief %}<div style="margin-top:2.5rem">{% include newsletter.html compact=true tekst="Wil je weten waar ik binnenkort sta? Schrijf je in voor mijn nieuwsbrief, dan hoor je het als eerste. Met af en toe een nieuwe print erbij." %}</div>{% endif %}
+
+  </div>
+</section>
+
+{% assign terug = markten | reverse %}
+<section class="section section--paper2 terugblik" id="geweest">
+  {% include edge.html variant=1 %}
+  <div class="container narrow">
+    <p class="script center">Terugblik</p>
+    <h2 class="center">Waar ik ben geweest</h2>
+    {% include leaf.html class="title-leaf" %}
+    <p class="center terugblik__intro">Foto's, filmpjes en een kort verslag van de markten waar ik met mijn kraam stond.</p>
+
+    <div class="verslagen" data-verslagen>
+      {% for markt in terug %}
+        {% include verslag-kaart.html item=markt %}
+      {% endfor %}
+    </div>
+
+    <div class="markets-empty" data-empty="geweest" hidden>
+      {% include icon.html name="heart" %}
+      <p><strong>Hier komen binnenkort foto's en verslagjes.</strong><br>
+        Na elke markt deel ik hier hoe het was, met foto's en filmpjes van mijn kraam.<span data-eerstvolgende-zin> De eerste volgt na de <strong data-eerstvolgende></strong>.</span></p>
+    </div>
+  </div>
+</section>
+
+{% if site.data.exposities %}{% assign exposities = site.data.exposities | sort: "datum" | reverse %}{% else %}{% assign exposities = "" | split: "," %}{% endif %}
+<section class="section exposities" id="exposities">
+  <div class="container narrow">
+    <p class="script center">Aan de muur</p>
+    <h2 class="center">Exposities</h2>
+    {% include leaf.html class="title-leaf" %}
+    <p class="center terugblik__intro">Mijn originele aquarellen in het echt zien? Hier vind je waar mijn werk hangt, en waar het eerder te zien was.</p>
+
+    <div class="expo-groep" data-expo-groep="nu" hidden>
+      <h3 class="expo-groep__kop">Nu te zien en binnenkort</h3>
+      <div class="verslagen" data-expo="nu"></div>
+    </div>
+
+    <div class="markets-empty" data-empty="expo-nu" hidden>
+      {% include icon.html name="heart" %}
+      <p><strong>Er staan op dit moment geen exposities gepland.</strong><br>
+        Wil je mijn werk op jouw plek laten zien, in een galerie, bibliotheek, café of praktijk? <a href="{{ '/contact/' | relative_url }}">Laat het me weten</a>.</p>
+    </div>
+
+    <div class="expo-groep" data-expo-groep="geweest" hidden>
+      <h3 class="expo-groep__kop">Eerdere exposities</h3>
+      <div class="verslagen" data-expo="geweest"></div>
+    </div>
+
+    <div hidden data-expo-bron>
+      {% for e in exposities %}{% include verslag-kaart.html item=e badges=true %}{% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="section section--paper2">
+  {% include edge.html variant=2 %}
+  <div class="container narrow center">
+    <p class="script">Organiseer je zelf een markt of expositie?</p>
+    <h2>Nodig me uit</h2>
+    <p>Organiseer je een creatieve markt, fair of open atelier, of zoek je kunst voor een expositie? Past mijn werk erbij, dan kom ik graag langs.</p>
+    <a class="button button--terra" href="{{ '/contact/' | relative_url }}">Neem contact op</a>
+  </div>
+</section>
+
+{% include cta.html %}
+
+<script>
+// Markten die voorbij zijn, verdwijnen uit "Komende markten" en verschijnen onder "Waar ik ben geweest".
+(() => {
+  const d = new Date();
+  const vandaag = [d.getFullYear(), String(d.getMonth() + 1).padStart(2, '0'), String(d.getDate()).padStart(2, '0')].join('-');
+  const komend = document.querySelector('[data-markets="komend"]');
+  [...komend.children].filter((li) => li.dataset.eind < vandaag).forEach((li) => li.remove());
+  document.querySelector('[data-empty="komend"]').hidden = komend.children.length > 0;
+
+  const verslagen = document.querySelector('[data-verslagen]');
+  [...verslagen.children].filter((a) => a.dataset.eind >= vandaag).forEach((a) => a.remove());
+  const leeg = verslagen.children.length === 0;
+  document.querySelector('[data-empty="geweest"]').hidden = !leeg;
+  const eerste = komend.querySelector('h3');
+  const zin = document.querySelector('[data-eerstvolgende-zin]');
+  if (eerste) zin.querySelector('[data-eerstvolgende]').textContent = eerste.textContent;
+  else zin.remove();
+
+  // Exposities: nu te zien / binnenkort (eerstvolgende bovenaan) en eerder (nieuwste bovenaan)
+  const bron = document.querySelector('[data-expo-bron]');
+  const nu = document.querySelector('[data-expo="nu"]');
+  const eerder = document.querySelector('[data-expo="geweest"]');
+  const kaarten = [...bron.children];
+  kaarten.filter((k) => k.dataset.eind >= vandaag).reverse().forEach((k) => {
+    const badge = k.querySelector('[data-badge]');
+    const loopt = k.dataset.begin <= vandaag;
+    badge.textContent = loopt ? 'Nu te zien' : 'Binnenkort';
+    badge.classList.toggle('is-nu', loopt);
+    badge.hidden = false;
+    k.classList.add('is-komend');
+    nu.appendChild(k);
+  });
+  kaarten.filter((k) => k.dataset.eind < vandaag).forEach((k) => eerder.appendChild(k));
+  bron.remove();
+  document.querySelector('[data-expo-groep="nu"]').hidden = !nu.children.length;
+  document.querySelector('[data-empty="expo-nu"]').hidden = !!nu.children.length;
+  document.querySelector('[data-expo-groep="geweest"]').hidden = !eerder.children.length;
+})();
+</script>

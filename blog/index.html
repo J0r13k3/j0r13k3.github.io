@@ -1,0 +1,74 @@
+---
+layout: default
+title: Blog
+description: Blogs over creativiteit, hoogsensitiviteit en hoe je daar gewoon mee leeft.
+---
+{% include page-hero.html kicker="Uit het atelier" title="Verhalen & inspiratie" intro="Voor iedereen die te veel voelt en te veel denkt. Blogs over creativiteit, sensitiviteit en hoe je daar gewoon mee leeft." %}
+
+{% comment %} Alle trefwoorden verzamelen, met hoe vaak ze voorkomen {% endcomment %}
+{% assign alle_woorden = "" | split: "" %}
+{% for post in site.posts %}{% for w in post.woorden %}{% assign alle_woorden = alle_woorden | push: w %}{% endfor %}{% endfor %}
+{% assign unieke_woorden = alle_woorden | uniq | sort_natural %}
+
+<section class="section blog-index" style="padding-top:1rem" data-blog data-zoekindex="{{ '/blog/zoek.json' | relative_url }}">
+  <div class="container">
+    <form class="blog-zoek" role="search" action="" data-blog-zoek>
+      <label class="visually-hidden" for="blog-zoekveld">Zoek in de blogs</label>
+      <span class="blog-zoek__icoon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg></span>
+      <input id="blog-zoekveld" type="search" name="zoek" placeholder="Zoek in de blogs, bijvoorbeeld ‘slapen’ of ‘grenzen’" autocomplete="off" enterkeyhint="search">
+    </form>
+
+    <div class="filters" role="group" aria-label="Kies een onderwerp">
+      <button type="button" class="filter is-active" data-blog-cat="">Alle blogs <span class="filter__n">{{ site.posts.size }}</span></button>
+      {% for c in site.data.blog-categorieen %}
+        {% assign n = site.posts | where: "categorie", c.naam | size %}
+        <button type="button" class="filter" data-blog-cat="{{ c.naam | slugify }}" title="{{ c.tekst }}">{{ c.naam }} <span class="filter__n">{{ n }}</span></button>
+      {% endfor %}
+    </div>
+
+    <details class="woorden" data-woorden-box>
+      <summary class="woorden__label">{% include sparkle.html %} Of zoek op woord</summary>
+      <div class="woorden__groepen">
+        {% assign gebruikt = "" | split: "" %}
+        {% for g in site.data.blog-woorden %}
+          {% assign in_groep = "" | split: "" %}
+          {% for w in g.woorden %}{% if unieke_woorden contains w %}{% assign in_groep = in_groep | push: w %}{% endif %}{% endfor %}
+          {% if in_groep.size > 0 %}
+          <div class="woorden__groep">
+            <p class="woorden__kop">{{ g.groep }}</p>
+            <ul>
+              {% for w in in_groep %}
+                {% assign gebruikt = gebruikt | push: w %}
+                {% assign n = 0 %}{% for x in alle_woorden %}{% if x == w %}{% assign n = n | plus: 1 %}{% endif %}{% endfor %}
+                <li><button type="button" class="woord" data-blog-woord="{{ w | slugify }}" aria-pressed="false">{{ w }} <span>{{ n }}</span></button></li>
+              {% endfor %}
+            </ul>
+          </div>
+          {% endif %}
+        {% endfor %}
+        {% assign overig = "" | split: "" %}
+        {% for w in unieke_woorden %}{% unless gebruikt contains w %}{% assign overig = overig | push: w %}{% endunless %}{% endfor %}
+        {% if overig.size > 0 %}
+          <div class="woorden__groep">
+            <p class="woorden__kop">Meer</p>
+            <ul>
+              {% for w in overig %}
+                {% assign n = 0 %}{% for x in alle_woorden %}{% if x == w %}{% assign n = n | plus: 1 %}{% endif %}{% endfor %}
+                <li><button type="button" class="woord" data-blog-woord="{{ w | slugify }}" aria-pressed="false">{{ w }} <span>{{ n }}</span></button></li>
+              {% endfor %}
+            </ul>
+          </div>
+        {% endif %}
+      </div>
+    </details>
+
+    <p class="blog-status" data-blog-status aria-live="polite" hidden></p>
+
+    <div class="post-grid">
+      {% for post in site.posts %}{% include post-card.html post=post intro=true %}{% endfor %}
+    </div>
+    <p class="blog-leeg" data-blog-leeg hidden>Geen blogs gevonden. <button type="button" class="link-more" data-blog-reset>Toon alle blogs</button></p>
+  </div>
+</section>
+
+{% include cta.html %}

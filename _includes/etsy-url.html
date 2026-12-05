@@ -1,0 +1,1 @@
+{% if include.url and include.url != "" %}{{ include.url }}{% elsif site.etsy_url != "" %}{{ site.etsy_url }}{% else %}{{ '/shop/' | relative_url }}#etsy{% endif %}

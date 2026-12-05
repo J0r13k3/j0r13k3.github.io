@@ -1,0 +1,75 @@
+# "Welk verhaal past bij jou?" (pagina /welk-verhaal/)
+#
+# Elke keuze geeft punten aan één of meer verhalen. Het verhaal met de meeste punten wint.
+# De namen zijn de bestandsnamen uit de map _werk (zonder .md).
+
+vragen:
+  - vraag: Wat heb je op dit moment het meest nodig?
+    antwoorden:
+      - tekst: Rust
+        punten: { het-meisje-dat-bleef-staan: 2, de-weg-naar-huis: 1 }
+      - tekst: Troost
+        punten: { het-witte-hert: 2, waar-de-vos-gaat-slapen: 1 }
+      - tekst: Moed
+        punten: { de-fluisteraar: 2, vos-met-negen-staarten: 1 }
+      - tekst: Ruimte voor mezelf
+        punten: { de-draad-naar-binnen: 2, de-vos-die-haar-droeg: 1 }
+
+  - vraag: Hoe voel je je vaak aan het eind van de dag?
+    antwoorden:
+      - tekst: Moe, alsof ik de hele dag achter iets aan heb gerend
+        punten: { de-weg-naar-huis: 2, het-meisje-dat-bleef-staan: 1 }
+      - tekst: Vol van de gevoelens van anderen
+        punten: { de-vos-die-haar-droeg: 3, vos-met-negen-staarten: 1 }
+      - tekst: Een beetje leeg, alsof ik iets mis
+        punten: { de-draad-naar-binnen: 2, het-witte-hert: 1 }
+      - tekst: Onrustig, mijn hoofd blijft maar praten
+        punten: { de-fluisteraar: 2, het-meisje-dat-bleef-staan: 1 }
+
+  - vraag: Welke plek trekt je het meest?
+    antwoorden:
+      - tekst: Een stil meer onder oude treurwilgen
+        punten: { het-witte-hert: 2 }
+      - tekst: Een heuvel onder een bloeiende kersenboom
+        punten: { vos-met-negen-staarten: 2 }
+      - tekst: Een klein huisje met warme ramen
+        punten: { de-weg-naar-huis: 2 }
+      - tekst: Een paarse nacht met lage sterren
+        punten: { de-draad-naar-binnen: 2 }
+      - tekst: Een bos vol vergeet-mij-nietjes
+        punten: { het-meisje-dat-bleef-staan: 2 }
+      - tekst: Een oud bos aan de zee
+        punten: { waar-de-vos-gaat-slapen: 2 }
+
+  - vraag: Wat vind je het moeilijkst?
+    antwoorden:
+      - tekst: Afscheid nemen en loslaten
+        punten: { waar-de-vos-gaat-slapen: 2, het-witte-hert: 1 }
+      - tekst: Nee zeggen tegen anderen
+        punten: { vos-met-negen-staarten: 2, de-vos-die-haar-droeg: 1 }
+      - tekst: Stilzitten zonder iets te doen
+        punten: { het-meisje-dat-bleef-staan: 2, de-weg-naar-huis: 1 }
+      - tekst: Geloven dat ik goed genoeg ben
+        punten: { de-fluisteraar: 2, de-draad-naar-binnen: 1 }
+
+  - vraag: Wie zou je nu graag naast je hebben?
+    antwoorden:
+      - tekst: Een wit hert, stil en aanwezig
+        punten: { het-witte-hert: 2 }
+      - tekst: Een zwarte kat met gouden ogen
+        punten: { de-weg-naar-huis: 2 }
+      - tekst: Een vos die de weg kent
+        punten: { de-vos-die-haar-droeg: 2, vos-met-negen-staarten: 1 }
+      - tekst: Een vogel die in de lente terugkomt
+        punten: { waar-de-vos-gaat-slapen: 2, de-fluisteraar: 1 }
+
+# De persoonlijke tekst bij elke uitkomst
+uitkomsten:
+  het-witte-hert: Je draagt iets zwaars met je mee. Dit verhaal herinnert je eraan dat je niet sneller hoeft te zijn dan je verdriet. Ga zitten als het zwaar is, en sta op als het weer kan.
+  vos-met-negen-staarten: Jij steekt lichtjes aan voor iedereen om je heen. Dit verhaal vraagt je om ook je eigen licht te bewaken, en de parel dicht bij je hart te houden.
+  de-weg-naar-huis: Je bent al zo lang onderweg. Dit verhaal laat zien dat je het einde niet hoeft te zien. Steen voor steen is genoeg, en uitrusten mag.
+  de-draad-naar-binnen: Je zoekt overal naar een plek waar je bij hoort. Dit verhaal nodigt je uit om naar binnen te gaan, waar iemand al op je wacht. Jijzelf.
+  het-meisje-dat-bleef-staan: Misschien ren je weg voor de stilte. Dit verhaal laat zien wat er gaat bloeien als je durft te blijven staan.
+  de-fluisteraar: Er is een stemmetje dat zegt dat je niet genoeg bent. Dit verhaal helpt je te horen wie er eigenlijk praat, en je licht bij jezelf te houden.
+  waar-de-vos-gaat-slapen: Er is iets dat je mag loslaten. Dit verhaal vertelt dat in het bos niets echt verloren gaat, en dat afscheid ook thuiskomen kan zijn.
+  de-vos-die-haar-droeg: Jij voelt alles, ook wat niet van jou is. Liefhebben betekent niet dat je alles moet dragen. Soms mag je jezelf even laten dragen.

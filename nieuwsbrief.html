@@ -1,0 +1,19 @@
+---
+layout: default
+title: Nieuwsbrief
+description: Schrijf je in voor de nieuwsbrief van Art by Jorieke en ontvang nieuwe prints, de verhalen achter de illustraties en marktdata in je inbox.
+permalink: /nieuwsbrief/
+---
+{% include page-hero.html kicker="Post uit het atelier" title="De nieuwsbrief" intro="Nieuwe prints, de verhalen achter mijn illustraties en de markten waar je me kunt vinden, af en toe in je inbox." %}
+
+<section class="section" style="padding-top:1rem">
+  <div class="container">
+    {% if site.nieuwsbrief %}
+      {% include newsletter.html %}
+    {% else %}
+      <p class="center">De nieuwsbrief komt eraan! Volg me tot die tijd op <a href="https://www.instagram.com/{{ site.instagram }}/">Instagram</a>.</p>
+    {% endif %}
+  </div>
+</section>
+
+{% include cta.html %}

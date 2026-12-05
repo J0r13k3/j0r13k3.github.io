@@ -1,0 +1,31 @@
+<header class="site-header">
+  <div class="site-header__inner">
+    <a class="logo" href="{{ '/' | relative_url }}" aria-label="Art by Jorieke, naar de homepage">
+      <span class="logo__name"><b>ART</b> <em>by Jorieke</em></span>
+      <span class="logo__tag">{% include leaf.html class="logo__leaf" %} {{ site.tagline | downcase }}</span>
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+      <span class="visually-hidden">Menu</span>
+      <span class="nav-toggle__bar"></span>
+    </button>
+    <nav class="site-nav" id="site-nav" aria-label="Hoofdmenu">
+      <ul>
+        {% for item in site.navigation %}
+          {% assign active = false %}
+          {% if item.url == "/" %}
+            {% if page.url == "/" %}{% assign active = true %}{% endif %}
+          {% elsif page.url contains item.url %}
+            {% assign active = true %}
+          {% elsif item.url == "/blog/" and page.layout == "post" %}
+            {% assign active = true %}
+          {% endif %}
+          <li><a href="{{ item.url | relative_url }}"{% if active %} aria-current="page"{% endif %}>{{ item.title }}</a></li>
+        {% endfor %}
+      </ul>
+    </nav>
+    <a class="etsy-badge" href="{% include etsy-url.html %}">
+      {% if site.etsy_url == "" %}<span>Etsy-shop<br><strong>binnenkort</strong></span>{% else %}<span>Naar mijn<br><strong>Etsy-shop</strong></span>{% endif %}
+    </a>
+  </div>
+  {% include edge.html variant=1 position="bottom" %}
+</header>

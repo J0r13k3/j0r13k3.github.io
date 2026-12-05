@@ -1,0 +1,78 @@
+---
+layout: default
+title: Maatwerk
+description: Persoonlijke illustratie op maat laten maken. Portretten van je huisdier, huis of favoriete plek, kaarten op maat, boekillustraties, muurschilderingen en jouw idee in beeld, in dromerige aquarelstijl.
+permalink: /maatwerk/
+---
+{% include page-hero.html kicker="Maatwerk" title="Op maat gemaakt, speciaal voor jou" intro="Van dromerige aquarel-landschappen met vossen en konijntjes tot digitale kunstwerken, karakterillustraties en wanddecoratie. Geen opdracht is hetzelfde, en dat is precies wat ik zo leuk vind." %}
+
+<section class="section" style="padding-top:1rem">
+  <div class="container split">
+    <div class="photo-frame" style="aspect-ratio:4/5"><img src="{{ '/assets/img/werk/de-weg-naar-huis.jpg' | relative_url }}" alt="Aquarel van een reizigster in een rode mantel op weg naar een klein rood huisje"></div>
+    <div>
+      <p class="script">Persoonlijk en met de hand gemaakt</p>
+      <h2>Wat ik voor jou kan maken</h2>
+      <p>Naast mijn shop ben ik illustrator, en maak ik illustraties op maat. Mijn stijl? Ergens tussen folklore en dromenland. Met een vos erin als het even kan.</p>
+      <div class="cards" style="margin-top:1.8rem">
+        <div class="card"><h3>Kaarten op maat</h3><p>Trouwkaarten die jullie verhaal vertellen, van save-the-dates tot bedankkaarten. Of een geboortekaartje dat net zo bijzonder is als dit moment: zacht, dromerig en helemaal van jou.</p></div>
+        <div class="card"><h3>Boekillustraties</h3><p>Illustraties voor een (kinder)boek of verhaal, in mijn dromerige aquarelstijl. Vertel me over je verhaal, dan kijken we samen wat het nodig heeft.</p></div>
+        <div class="card"><h3>Muurschilderingen</h3><p>Een muur in je huis, kinderkamer of bedrijf, beschilderd met de bossen, vossen en bloemen die je kent uit mijn werk.</p></div>
+        <div class="card"><h3>Jouw idee in beeld</h3><p>Een moment dat je wilt vastleggen, een eigen karakter, een logo, uitnodiging of ander creatief project. Voor particulieren én bedrijven.</p></div>
+        <div class="card card--uitgelicht"><p class="card__label">{% include sparkle.html %} Mooi als cadeau</p><h3>Portret in mijn stijl</h3><p>Je huisdier, je huis of een plek die veel voor je betekent, geschilderd in mijn dromerige aquarelstijl. Je trouwe viervoeter tussen de bloemen, het huis waar je opgroeide in een zacht avondlicht, of dat ene plekje in het bos waar je altijd tot rust komt. Een persoonlijk kunstwerk om zelf te koesteren of cadeau te doen.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section--forest">
+  {% include edge.html variant=1 %}
+  <div class="container">
+    <h2 class="center">Tarieven</h2>
+    {% include leaf.html class="title-leaf" %}
+    <div class="info-band" style="margin-top:2rem">
+      <div>
+        <p class="big-number">€ 70</p>
+        <h3>per uur, inclusief btw</h3>
+        <p>De totale prijs hangt af van de complexiteit en omvang van de opdracht. Vooraf ontvang je altijd een duidelijke prijsopgave, zodat je nooit voor verrassingen komt te staan.</p>
+      </div>
+      <div>
+        <p class="big-number">50%</p>
+        <h3>aanbetaling</h3>
+        <p>Om te starten vraag ik een aanbetaling van 50%. Het resterende bedrag factureer ik bij oplevering. Alle illustraties lever ik digitaal in hoge resolutie.</p>
+      </div>
+      <div>
+        <p class="big-number">1–2</p>
+        <h3>revisierondes</h3>
+        <p>Afhankelijk van het product zijn 1 tot 2 revisierondes inbegrepen. Zo stemmen we het ontwerp samen af tot het precies goed is. Extra aanpassingen daarna reken ik op uurbasis.</p>
+      </div>
+    </div>
+  </div>
+  {% include edge.html variant=2 position="bottom" %}
+</section>
+
+<section class="section section--olive process" style="margin-top:var(--edge-h)">
+  <div class="container">
+    <h2 class="center">{% include leaf.html class="inline-leaf flip" %} Hoe het werkt {% include leaf.html class="inline-leaf" %}</h2>
+    <ol class="steps" style="margin-top:2.5rem">
+      {% for s in site.data.proces %}
+        <li class="step">
+          <span class="step__num">{{ forloop.index }}</span>
+          <span class="round-icon round-icon--paper">{% include icon.html name=s.icoon %}</span>
+          <h3>{{ s.titel }}</h3>
+          <p>{{ s.tekst }}</p>
+        </li>
+      {% endfor %}
+    </ol>
+  </div>
+  {% include edge.html variant=3 position="bottom" %}
+</section>
+
+<section class="section" style="padding-top:5rem">
+  <div class="container narrow center">
+    <h2>Interesse?</h2>
+    <p>Stuur me een bericht, dan plannen we een vrijblijvend kennismakingsgesprek in.</p>
+    <p>Wil je eerst een kijkje nemen in mijn werk? Op Instagram deel ik mijn dagelijks leven als illustrator: van werk in uitvoering tot de chaos van een creatieve werkdag met drie katten op de loer. Je vindt me op <a href="https://www.instagram.com/{{ site.instagram_studio }}/">@{{ site.instagram_studio }}</a>.</p>
+  </div>
+</section>
+
+{% include cta.html title="Vertel me over jouw idee" text="Een kaart, een portret, een plek die je wilt vastleggen? Stuur me een bericht, dan plannen we een vrijblijvend gesprek." %}

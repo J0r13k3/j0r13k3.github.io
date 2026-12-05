@@ -1,0 +1,152 @@
+---
+layout: default
+title: Aquarel-illustraties met een verhaal
+body_class: home
+---
+
+<!-- Hero -->
+<section class="hero">
+  <div class="hero__splash" aria-hidden="true"></div>
+  {% include sprig.html class="hero__sprig" %}
+  {% include sparkle.html class="hero__spark hero__spark--1" %}
+  {% include sparkle.html class="hero__spark hero__spark--2" %}
+  <div class="hero__grid container">
+    <div class="hero__text">
+      <p class="script hero__hello">Kunst met een verhaal</p>
+      <h1>Ik maak kunst die je raakt <span class="script hero__script">en een plekje krijgt in je hart.</span></h1>
+      <p class="hero__intro">Aquarel-illustraties die beginnen bij een gevoel. Sprookjesachtig, soms een beetje donker, altijd met een kern van troost. Voor dromers, HSP'ers en iedereen die schoonheid ziet in kleine, stille momenten.</p>
+      <div class="button-row">
+        <a class="button" href="{{ '/portfolio/' | relative_url }}">Bekijk mijn werk <span aria-hidden="true">&rarr;</span></a>
+        <a class="button button--ghost" href="{% include etsy-url.html %}">{% if site.etsy_url == "" %}Naar de shop{% else %}Naar de Etsy-shop{% endif %}</a>
+      </div>
+    </div>
+    <div class="hero__media">
+      <div class="hero__img blob">
+        {% include klik-video.html video="/assets/video/grote-vos.mp4" poster="/assets/img/werk/vos-met-negen-staarten.jpg" titel="de vos met negen staarten" alt="Aquarel van een witte vos met negen staarten onder een roze kersenboom" %}
+      </div>
+      <div class="hero__badge">
+        <p>Kunstprints<br>Maatwerk<br>Illustraties<br><em>&amp; meer</em></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Over mij + wat ik maak -->
+<section class="section intro-row">
+  <div class="intro-row__grid container">
+    <div class="hello-card">
+      <div class="hello-card__img"><img src="{{ '/assets/img/over/jorieke.jpg' | relative_url }}" alt="Jorieke de Jong" loading="lazy"></div>
+      <div>
+        <h2>Hoi, ik ben Jorieke {% include leaf.html class="inline-leaf" %}</h2>
+        <p>Hoogsensitief, ADD en hoogbegaafd: mijn brein staat eigenlijk nooit stil. Ik vertaal emoties naar het doek, van donker naar licht, van chaos naar kalmte. Gelukkig ziet het er ook nog mooi uit.</p>
+        <a class="button button--small button--terra" href="{{ '/over-mij/' | relative_url }}">Meer over mij</a>
+      </div>
+    </div>
+    <div class="make-card">
+      <h2>{% include leaf.html class="inline-leaf flip" %} Wat ik maak {% include leaf.html class="inline-leaf" %}</h2>
+      <ul class="make-card__list">
+        {% for a in site.data.aanbod %}
+          <li>
+            <a href="{{ a.url | relative_url }}">
+              <span class="round-icon">{% include icon.html name=a.icoon %}</span>
+              <strong>{{ a.titel }}</strong>
+              <span>{{ a.tekst }}</span>
+            </a>
+          </li>
+        {% endfor %}
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- Een greep uit mijn werk (zelfde selectie als op de roll-upbanner) -->
+<section class="section section--paper2 works">
+  {% include edge.html variant=1 %}
+  <div class="container">
+    <p class="script center">Sprookjesachtig, met een kern van troost</p>
+    <h2 class="center">Een greep uit mijn werk</h2>
+    <div class="filters" role="group" aria-label="Filter werk">
+      <button type="button" class="filter is-active" data-filter="alle">Alle</button>
+      <button type="button" class="filter" data-filter="verhalen">Verhalen</button>
+      <button type="button" class="filter" data-filter="kunstprints">Kunstprints</button>
+    </div>
+    <div class="werk-grid werk-grid--3" data-filter-target>
+      {% assign werken = site.werk | sort: "order" %}
+      {% assign greep = werken | where: "greep", true %}
+      {% for w in greep %}{% include werk-card.html werk=w groep="home" %}{% endfor %}
+    </div>
+    <p class="center"><a class="link-more" href="{{ '/portfolio/' | relative_url }}">{% include leaf.html class="inline-leaf flip" %} Bekijk al mijn werk {% include leaf.html class="inline-leaf" %}</a></p>
+    <div style="margin-top:2.5rem">{% include quiz-teaser.html %}</div>
+  </div>
+</section>
+
+<!-- Citaat -->
+<section class="quote">
+  <div class="container quote__inner">
+    <img class="quote__img" src="{{ '/assets/img/werk/de-vos-die-haar-droeg-klein.jpg' | relative_url }}" alt="" loading="lazy">
+    <figure>
+      <blockquote>Liefhebben betekent niet dat je alles moet dragen. Soms betekent het dat je jezelf even laat dragen.</blockquote>
+      <figcaption>uit <a href="{{ '/portfolio/de-vos-die-haar-droeg/' | relative_url }}"><em>De vos die haar droeg</em></a></figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- Maatwerk-proces -->
+<section class="section section--olive process">
+  {% include edge.html variant=2 %}
+  <div class="container">
+    <h2 class="center">{% include leaf.html class="inline-leaf flip" %} Maatwerk, zo werkt het {% include leaf.html class="inline-leaf" %}</h2>
+    <p class="center process__intro">Kaarten op maat, boekillustraties, muurschilderingen of jouw eigen idee in beeld. Persoonlijk en met de hand gemaakt, ik maak het in mijn eigen stijl: ergens tussen folklore en dromenland. Met een vos erin als het even kan.</p>
+    <ol class="steps">
+      {% for s in site.data.proces %}
+        <li class="step">
+          <span class="step__num">{{ forloop.index }}</span>
+          <span class="round-icon round-icon--paper">{% include icon.html name=s.icoon %}</span>
+          <h3>{{ s.titel }}</h3>
+          <p>{{ s.tekst }}</p>
+        </li>
+      {% endfor %}
+    </ol>
+    <p class="center"><a class="button button--paper" href="{{ '/maatwerk/' | relative_url }}">Alles over maatwerk</a></p>
+  </div>
+  {% include edge.html variant=1 position="bottom" %}
+</section>
+
+<!-- Shop -->
+<section class="section shop-teaser">
+  <div class="container shop-teaser__grid">
+    <div class="shop-teaser__intro">
+      <h2>Kleine dingen voor jouw wereld</h2>
+      {% include leaf.html class="title-leaf" %}
+      <p>Aquarel kunstprints en kaarten. Te koop in mijn Etsy-shop, en aan <a href="{{ '/markten/' | relative_url }}">mijn kraam</a>.</p>
+      <a class="button button--terra" href="{% include etsy-url.html %}">Bezoek de shop</a>
+    </div>
+    <div class="product-row">
+      {% assign uitgelicht = site.data.producten | where: "uitgelicht", true %}
+      {% for p in uitgelicht limit:4 %}{% include product-card.html product=p %}{% endfor %}
+    </div>
+  </div>
+</section>
+
+<!-- Blog -->
+<section class="section section--paper2 journal">
+  {% include edge.html variant=3 %}
+  <div class="container">
+    <p class="script center">Uit het atelier</p>
+    <h2 class="center">Verhalen & inspiratie</h2>
+    <p class="center journal__intro">Voor iedereen die te veel voelt en te veel denkt. Blogs over creativiteit, sensitiviteit en hoe je daar gewoon mee leeft.</p>
+    <div class="post-grid">
+      {% for post in site.posts limit:3 %}{% include post-card.html post=post intro=true %}{% endfor %}
+    </div>
+    <p class="center"><a class="link-more" href="{{ '/blog/' | relative_url }}">{% include leaf.html class="inline-leaf flip" %} Alle blogs {% include leaf.html class="inline-leaf" %}</a></p>
+  </div>
+</section>
+
+<!-- Nieuwsbrief (verschijnt als nieuwsbrief: true in _config.yml) -->
+{% if site.nieuwsbrief %}
+<section class="section newsletter-section">
+  <div class="container">{% include newsletter.html %}</div>
+</section>
+{% endif %}
+
+{% include cta.html %}

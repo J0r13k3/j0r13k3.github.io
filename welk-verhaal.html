@@ -1,0 +1,73 @@
+---
+layout: default
+title: Welk verhaal past bij jou?
+description: Beantwoord vijf zachte vragen en ontdek welk verhaal en welke illustratie van Art by Jorieke bij jou past.
+permalink: /welk-verhaal/
+image: /assets/img/werk/vos-met-negen-staarten.jpg
+---
+{% assign q = site.data.verhaal-quiz %}
+{% assign verhalen = site.werk | where: "categorie", "Verhalen" | sort: "order" %}
+
+{% include page-hero.html kicker="Een klein spelletje" title="Welk verhaal past bij jou?" intro="Vijf zachte vragen, geen goede of foute antwoorden. Kies wat het eerst bij je opkomt." %}
+
+<section class="section quiz-section" style="padding-top:1rem">
+  <div class="container">
+    <div class="quiz" data-quiz hidden>
+      <!-- Vragen -->
+      <div class="quiz__card" data-quiz-questions>
+        <div class="quiz__top">
+          <button class="quiz__back" type="button" data-quiz-back hidden>&larr; Vorige vraag</button>
+          <ol class="quiz__dots" aria-hidden="true">{% for v in q.vragen %}<li></li>{% endfor %}</ol>
+          <p class="quiz__step" data-quiz-step></p>
+        </div>
+        <h2 class="quiz__question" data-quiz-question tabindex="-1"></h2>
+        <div class="quiz__answers" data-quiz-answers></div>
+      </div>
+
+      <!-- Uitkomst -->
+      <div class="quiz__result" data-quiz-result hidden>
+        <div class="quiz__result-img"><img data-r-img alt=""></div>
+        <div class="quiz__result-body">
+          <p class="script">Jouw verhaal is…</p>
+          <h2 data-r-title tabindex="-1"></h2>
+          {% include leaf.html class="title-leaf" %}
+          <p class="quiz__why" data-r-why></p>
+          <blockquote class="quiz__quote" data-r-intro></blockquote>
+          <div class="button-row">
+            <a class="button" data-r-link>Lees het hele verhaal &rarr;</a>
+            <a class="button button--terra" data-r-print></a>
+          </div>
+          <div class="quiz__after">
+            <button class="link-more" type="button" data-quiz-share>{% include icon.html name="send" class="icon--btn" %} Deel jouw verhaal</button>
+            <button class="link-more" type="button" data-quiz-again>Doe de test opnieuw</button>
+          </div>
+          <p class="quiz__shared" data-quiz-shared-note hidden>Iemand deelde dit verhaal met je. <button class="link-more" type="button" data-quiz-again>Ontdek welk verhaal bij jóu past &rarr;</button></p>
+          <p class="quiz__copied" role="status" aria-live="polite"></p>
+        </div>
+      </div>
+    </div>
+
+    <noscript>
+      <p class="center">Dit spelletje werkt alleen met JavaScript aan. Bekijk anders alle verhalen in mijn <a href="{{ '/portfolio/' | relative_url }}">portfolio</a>.</p>
+    </noscript>
+  </div>
+</section>
+
+{% include cta.html title="Een verhaal dat bij jou past?" text="Wil je een illustratie op maat, met jouw eigen verhaal erin? Vertel me wat je in gedachten hebt." %}
+
+<script type="application/json" id="quiz-data">
+{
+  "vragen": {{ q.vragen | jsonify }},
+  "uitkomsten": {{ q.uitkomsten | jsonify }},
+  "verhalen": [{% for w in verhalen %}{
+    "slug": {{ w.slug | jsonify }},
+    "titel": {{ w.title | jsonify }},
+    "url": {{ w.url | relative_url | jsonify }},
+    "img": {{ w.image | relative_url | jsonify }},
+    "intro": {{ w.intro | jsonify }},
+    "print": {{ w.print | default: "" | jsonify }}
+  }{% unless forloop.last %},{% endunless %}{% endfor %}],
+  "contact": {{ '/contact/' | relative_url | jsonify }}
+}
+</script>
+<script src="{{ '/assets/js/verhaal-quiz.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>

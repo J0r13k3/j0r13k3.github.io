@@ -1,0 +1,35 @@
+---
+layout: default
+title: Portfolio
+description: Aquarel-illustraties met een verhaal. Sprookjesachtig, soms een beetje donker, altijd met een kern van troost.
+permalink: /portfolio/
+---
+{% include page-hero.html kicker="Portfolio" title="Kunst met een verhaal" intro="Elke illustratie die ik maak, begint bij een gevoel. Soms is dat verdriet, soms verlangen, soms juist dat zachte moment waarop alles even stil wordt. Ik schilder wat ik voel, en daarna komen de woorden vanzelf." %}
+
+<section class="section" style="padding-top:1rem">
+  <div class="container narrow center">
+    <p>Daarom hoort bij elk werk een verhaal. Sprookjesachtig, soms een beetje donker, altijd met een kern van troost. Over rouw en loslaten, over thuiskomen bij jezelf, over leren wat van jou is en wat niet. Verhalen voor iedereen die veel voelt, en soms even een vos nodig heeft om op te leunen.</p>
+  </div>
+</section>
+
+<section class="section section--paper2">
+  {% include edge.html variant=2 %}
+  <div class="container">
+    <p class="script center">Verhalen &amp; kunstprints</p>
+    <h2 class="center">Mijn werk</h2>
+    <p class="center narrow" style="margin-inline:auto">Neem rustig de tijd om te kijken en te lezen. Klik op een illustratie voor het verhaal, of op het vergrootglas om hem groot te bekijken. Misschien is er een verhaal dat precies bij jou past. 🧡</p>
+    <div class="filters" role="group" aria-label="Filter werk">
+      <button type="button" class="filter is-active" data-filter="alle">Alle</button>
+      <button type="button" class="filter" data-filter="verhalen">Verhalen</button>
+      <button type="button" class="filter" data-filter="kunstprints">Kunstprints</button>
+    </div>
+    <div class="werk-grid" data-filter-target>
+      {% assign werken = site.werk | sort: "order" %}
+      {% for w in werken %}{% include werk-card.html werk=w groep="portfolio" %}{% endfor %}
+    </div>
+    <div style="margin:1rem 0 2.5rem">{% include quiz-teaser.html %}</div>
+    <p class="center">Achter de schermen werk ik aan nieuwe prints en kaarten. Kom gerust nog eens terug, er komt steeds meer bij.</p>
+  </div>
+</section>
+
+{% include cta.html title="Een verhaal dat bij jou past?" text="Wil je een illustratie op maat, met jouw eigen verhaal erin? Vertel me wat je in gedachten hebt." %}

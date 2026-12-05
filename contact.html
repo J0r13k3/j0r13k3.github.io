@@ -1,0 +1,66 @@
+---
+layout: default
+title: Contact
+description: Neem contact op met Art by Jorieke over een kunstwerk, maatwerk of een bestelling.
+permalink: /contact/
+---
+{% include page-hero.html kicker="Contact" title="Neem contact op" intro="Heb je een vraag over een kunstwerk, een opdracht op maat of wil je gewoon even hallo zeggen? Ik hoor graag van je." %}
+
+<section class="section" style="padding-top:1rem">
+  <div class="container split split--top">
+    <div>
+      <h2>Liever direct contact?</h2>
+      <p>Ik reageer meestal binnen 1 à 2 werkdagen.</p>
+      <ul class="contact-list">
+        <li><span class="round-icon">{% include icon.html name="mail" %}</span><a href="mailto:{{ site.email }}">{{ site.email }}</a></li>
+        <li><span class="round-icon">{% include icon.html name="phone" %}</span><a href="tel:{{ site.phone | remove: ' ' }}">{{ site.phone }}</a></li>
+        <li><span class="round-icon">{% include icon.html name="instagram" %}</span><a href="https://www.instagram.com/{{ site.instagram }}/">@{{ site.instagram }}</a></li>
+        <li><span class="round-icon">{% include icon.html name="etsy" %}</span><a href="{% include etsy-url.html %}">Mijn Etsy-shop</a></li>
+      </ul>
+      <p>Een vraag over een bestelling? Kijk ook even bij de <a href="{{ '/veelgestelde-vragen/' | relative_url }}">veelgestelde vragen</a>.</p>
+    </div>
+    <div class="form-card">
+      {% if site.formspree_id != "" %}
+        <h2>Laten we kennismaken</h2>
+        <form class="contact-form" action="https://formspree.io/f/{{ site.formspree_id }}" method="POST" data-ajax>
+          <input type="hidden" name="_subject" value="Nieuw bericht via artbyjorieke.nl">
+          <div class="visually-hidden" aria-hidden="true">
+            <label for="cf-gotcha">Laat dit veld leeg</label>
+            <input id="cf-gotcha" type="text" name="_gotcha" tabindex="-1" autocomplete="off">
+          </div>
+          <label for="cf-name">Naam</label>
+          <input id="cf-name" name="naam" type="text" autocomplete="name" required>
+          <label for="cf-email">E-mailadres</label>
+          <input id="cf-email" name="email" type="email" autocomplete="email" required>
+          <label for="cf-phone">Telefoonnummer (optioneel)</label>
+          <input id="cf-phone" name="telefoon" type="tel" autocomplete="tel">
+          <label for="cf-topic">Waar gaat het over?</label>
+          <select id="cf-topic" name="onderwerp">
+            <option>Maatwerk / opdracht</option>
+            <option>Een bestelling</option>
+            <option>Een kunstwerk</option>
+            <option>Een markt of samenwerking</option>
+            <option>Iets anders</option>
+          </select>
+          <label for="cf-msg">Je bericht of vraag</label>
+          <textarea id="cf-msg" name="bericht" rows="6" required></textarea>
+          <button class="button button--terra" type="submit">Versturen</button>
+          <p class="form-note">Je gegevens gebruik ik alleen om je bericht te beantwoorden. Het formulier wordt verwerkt door Formspree.</p>
+          <p class="form-status" role="status" aria-live="polite" hidden></p>
+        </form>
+        <div class="form-thanks" hidden>
+          {% include icon.html name="heart" %}
+          <h2>Dankjewel!</h2>
+          <p>Je bericht is verstuurd. Ik reageer meestal binnen 1 à 2 werkdagen.</p>
+        </div>
+      {% else %}
+        <h2>Laten we kennismaken</h2>
+        <p>Vertel me kort wat je in gedachten hebt. Dan neem ik zo snel mogelijk contact met je op.</p>
+        <div class="button-row">
+          <a class="button button--terra" href="mailto:{{ site.email }}?subject=Vraag%20via%20de%20website">Stuur een e-mail</a>
+          <a class="button button--ghost" href="tel:{{ site.phone | remove: ' ' }}">Bel me</a>
+        </div>
+      {% endif %}
+    </div>
+  </div>
+</section>

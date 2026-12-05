@@ -1,0 +1,45 @@
+{% comment %}
+  Kaart met datum, verslag, foto's en filmpjes van een markt of expositie.
+  Gebruik: include verslag-kaart.html item=markt (velden: naam, datum, tot, plaats, adres, link, notitie, verslag, fotos, videos)
+{% endcomment %}
+{% assign it = include.item %}
+{% assign maanden_k = "jan,feb,mrt,apr,mei,jun,jul,aug,sep,okt,nov,dec" | split: "," %}
+{% assign eind = it.tot | default: it.datum %}
+{% assign mi = it.datum | date: "%-m" | minus: 1 %}
+{% assign groep = it.naam | append: "-" | append: it.datum | slugify %}
+        <article class="verslag" data-begin="{{ it.datum | date: '%Y-%m-%d' }}" data-eind="{{ eind | date: '%Y-%m-%d' }}">
+          <header class="verslag__kop">
+            <div class="market__date" aria-hidden="true">
+              <span class="market__day">{{ it.datum | date: "%-d" }}</span>
+              <span class="market__month">{{ maanden_k[mi] }}</span>
+            </div>
+            <div>
+              <h3>{{ it.naam }}</h3>{% if include.badges %}<span class="verslag__badge" data-badge hidden></span>{% endif %}
+              <p class="market__where">{% if it.tot %}{{ it.datum | date: "%-d" }} {{ maanden_k[mi] }} t/m {% include date-nl.html date=it.tot %}{% else %}{% include date-nl.html date=it.datum %}{% endif %}{% if it.tijd %} · {{ it.tijd }}{% endif %} · {{ it.plaats }}{% if it.adres %}, {{ it.adres }}{% endif %}</p>
+            </div>
+          </header>
+          {% if it.notitie %}<p class="market__note">{{ it.notitie }}</p>{% endif %}
+          {% if it.verslag %}<div class="verslag__tekst">{{ it.verslag | markdownify }}</div>{% else %}<p class="verslag__tekst verslag__volgt">Het verslag volgt binnenkort.</p>{% endif %}
+          {% assign aantal = it.fotos.size | default: 0 | plus: 0 %}{% assign aantal_v = it.videos.size | default: 0 | plus: 0 %}
+          {% if aantal > 0 or aantal_v > 0 %}
+          <div class="verslag__media verslag__media--{% assign totaal = aantal | plus: aantal_v %}{% if totaal == 1 %}1{% elsif totaal == 2 %}2{% else %}veel{% endif %}">
+            {% for v in it.videos %}
+              {% assign vsrc = v.video | default: v %}
+              <div class="verslag__item verslag__item--video">
+                <video controls playsinline preload="metadata"{% if v.poster %} poster="{{ v.poster | relative_url }}"{% endif %} aria-label="Filmpje van {{ it.naam }}">
+                  <source src="{{ vsrc | relative_url }}#t=0.1" type="video/mp4">
+                </video>
+              </div>
+            {% endfor %}
+            {% for f in it.fotos %}
+              {% assign fsrc = f.foto | default: f %}
+              {% assign ftekst = f.tekst | default: it.naam %}
+              <button class="verslag__item zoomable" type="button" data-lb="{{ groep }}" data-lb-src="{{ fsrc | relative_url }}" data-lb-title="{{ ftekst }}" aria-label="Vergroot foto: {{ ftekst }}">
+                <img src="{{ fsrc | relative_url }}" alt="{{ ftekst }}" loading="lazy">
+                <span class="zoomable__hint" aria-hidden="true">{% include icon.html name="zoom" %}</span>
+              </button>
+            {% endfor %}
+          </div>
+          {% endif %}
+          {% if it.link %}<p class="verslag__link"><a class="link-more" href="{{ it.link }}">Meer info &rarr;</a></p>{% endif %}
+        </article>

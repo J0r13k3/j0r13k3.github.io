@@ -1,0 +1,33 @@
+{% comment %}
+  "Lijkt hierop": drie werken met de meeste gedeelde thema's (zie "themas:" in _werk/*.md).
+  Bij gelijke stand gaat het werk dat in de volgorde het dichtst bij staat voor.
+{% endcomment %}
+{% assign alle = site.werk | sort: "order" %}
+{% assign kandidaten = "" | split: "" %}
+{% for w in alle %}{% unless w.url == page.url %}
+  {% assign score = 0 %}
+  {% for t in w.themas %}{% if page.themas contains t %}{% assign score = score | plus: 1 %}{% endif %}{% endfor %}
+  {% if w.categorie == page.categorie %}{% assign score = score | plus: 0.5 %}{% endif %}
+  {% assign afstand = w.order | minus: page.order | abs | plus: 100 %}
+  {% assign rang = 20 | minus: score | times: 10 | plus: 1000 %}
+  {% capture sleutel %}{{ rang }}|{{ afstand }}|{{ w.url }}{% endcapture %}
+  {% assign kandidaten = kandidaten | push: sleutel %}
+{% endunless %}{% endfor %}
+{% assign kandidaten = kandidaten | sort %}
+
+<section class="section section--paper2 verwant">
+  {% include edge.html variant=1 %}
+  <div class="container">
+    <p class="script center">Misschien vind je dit ook mooi</p>
+    <h2 class="center">Lijkt hierop</h2>
+    {% include leaf.html class="title-leaf" %}
+    <div class="werk-grid werk-grid--3">
+      {% for k in kandidaten limit:3 %}
+        {% assign url = k | split: "|" | last %}
+        {% assign w = site.werk | where: "url", url | first %}
+        {% include werk-card.html werk=w groep="verwant" %}
+      {% endfor %}
+    </div>
+    <p class="center"><a class="link-more" href="{{ '/portfolio/' | relative_url }}">{% include leaf.html class="inline-leaf flip" %} Bekijk al mijn werk {% include leaf.html class="inline-leaf" %}</a></p>
+  </div>
+</section>

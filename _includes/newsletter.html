@@ -1,0 +1,30 @@
+{% comment %}
+  Inschrijfblok voor de nieuwsbrief (beehiiv). Verschijnt alleen als in _config.yml staat: nieuwsbrief: true.
+  Gebruik: {% include newsletter.html %}  of compact: {% include newsletter.html compact=true %}
+  Optioneel een eigen zin: {% include newsletter.html tekst="..." %}
+{% endcomment %}
+{% if site.nieuwsbrief %}
+{% capture embed %}{% include beehiiv-embed.html %}{% endcapture %}
+{% assign heeft_embed = false %}
+{% if embed contains "<iframe" or embed contains "<script" or embed contains "<form" %}{% assign heeft_embed = true %}{% endif %}
+{% if heeft_embed or site.beehiiv_url != "" %}
+<div class="letter{% if include.compact %} letter--compact{% endif %}">
+  {% unless include.compact %}
+  <div class="letter__stamp" aria-hidden="true">
+    <img src="{{ '/assets/img/werk/het-witte-hert-klein.jpg' | relative_url }}" alt="" loading="lazy">
+  </div>
+  {% endunless %}
+  <div class="letter__body">
+    <p class="script">Post uit het atelier</p>
+    <h2>Blijf op de hoogte</h2>
+    <p>{{ include.tekst | default: "Ontvang af en toe een brief in je inbox, met nieuwe prints, de verhalen achter mijn illustraties en de markten waar je me kunt vinden." }}</p>
+    {% if heeft_embed %}
+      <div class="letter__embed">{{ embed }}</div>
+    {% else %}
+      <a class="button button--terra" href="{{ site.beehiiv_url }}/subscribe">Schrijf je in {% include icon.html name="mail" class="icon--btn" %}</a>
+    {% endif %}
+    <p class="letter__small">Uitschrijven kan altijd, met één klik.</p>
+  </div>
+</div>
+{% endif %}
+{% endif %}

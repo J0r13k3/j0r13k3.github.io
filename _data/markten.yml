@@ -1,0 +1,65 @@
+# Markten waar ik met mijn kraam sta (pagina Markten).
+#
+# Zo voeg je een markt toe: kopieer het voorbeeld hieronder, haal de # weg en vul het in.
+# De volgorde maakt niet uit: de site sorteert op datum. Markten die geweest zijn,
+# verschuiven vanzelf naar "Eerder op de markt".
+#
+# datum:  JJJJ-MM-DD (verplicht)
+# tot:    JJJJ-MM-DD (alleen bij een markt van meerdere dagen)
+# tijd, adres, link en notitie mag je weglaten.
+#
+# NA DE MARKT: zet er een kort verslag, foto's en filmpjes bij. Die verschijnen dan
+# onder "Waar ik ben geweest". Foto's in assets/img/markten, filmpjes (mp4) in assets/video.
+#
+#   verslag: |
+#     Wat een fijne dag! Koud, maar zoveel lieve mensen aan de kraam.
+#     Onder de Sterren was het populairst.
+#   fotos:
+#     - /assets/img/markten/kerstmarkt-1.jpg
+#     - foto: /assets/img/markten/kerstmarkt-2.jpg
+#       tekst: Mijn kraam vol kunstprints
+#   videos:
+#     - /assets/video/kerstmarkt.mp4
+#
+# - naam: Winterfair De Wilp
+#   datum: 2026-12-13
+#   tijd: 11.00 – 17.00 uur
+#   plaats: De Wilp
+#   adres: Dorpsstraat 1
+#   link: https://www.voorbeeld.nl
+#   notitie: Met nieuwe winterprints!
+
+- naam: Kerstmarkt Buiten
+  datum: 2026-12-19
+  plaats: Groningen
+- naam: Zeldzaam Mooi Markt
+  datum: 2027-03-29
+  plaats: Groningen
+  adres: Vismarkt
+
+# ---- Geweest ----
+- naam: Zeldzaam Mooi Najaarsmarkt
+  datum: 2026-11-29
+  plaats: Groningen
+  verslag: |
+    Koud. Nat. Waaierig. Tikkende regen op het zeil, natte sokken, verkleumde vingers die geen wisselgeld meer konden pakken.
+
+    En toch stond mijn kraam er zó mooi bij! Al die kleuren, die sterrenhemel op tafel, de lichtjes... Een klein lichtpuntje tussen de witte dekzeilen en de grijze lucht.
+
+    Maar ik ben eerlijk: voor mij was dit de laatste onoverdekte najaarsmarkt. Als hooggevoelig mens kost zo'n dag in de kou en de nattigheid me gewoon te veel. Dat is geen falen, dat is goed naar mezelf luisteren. (En naar mijn tenen, die hadden me die dag duidelijk iets te zeggen.)
+
+    Lieve mensen die tóch langskwamen, onder paraplu's en met druipende capuchons: dank jullie wel! Jullie maakten deze natte dag een stukje warmer.
+  fotos:
+    - foto: /assets/img/markten/zeldzaam-mooi-najaar-2026-kraam.jpg
+      tekst: Mijn kraam vol kleur op een regenachtige najaarsmarkt
+- naam: Zeldzaam Mooi Markt
+  datum: 2026-06-29
+  plaats: Groningen
+  adres: Vismarkt
+  verslag: |
+    De Zeldzaam Mooi Markt zit erop, en wauw, wat een dag! Het was alles wat ik had durven hopen, en eigenlijk nog meer. Zoveel lieve gezichten en mooie gesprekken, en jullie hebben de *happy pills love notes* echt omarmd. Ik heb meer verkocht dan ik in mijn stoutste dromen had durven denken.
+
+    Het was wel ontzettend warm, en zeven uur staan met mijn knie heb ik 's avonds goed gevoeld. Maar wat een goeie pijn is dat dan. Dank je wel voor alle warmte en nieuwe connecties. Dit was nog maar het begin!
+  fotos:
+    - foto: /assets/img/markten/zeldzaam-mooi-juni-2026-kraam.jpg
+      tekst: Mijn kraam op de Zeldzaam Mooi Markt, Vismarkt Groningen

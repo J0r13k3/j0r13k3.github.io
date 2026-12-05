@@ -1,0 +1,51 @@
+---
+layout: default
+---
+<article>
+  <header class="post-hero container">
+    <p class="meta"><time datetime="{{ page.date | date_to_xmlschema }}">{% include date-nl.html date=page.date %}</time>{% if page.categorie %} · <a href="{{ '/blog/' | relative_url }}?onderwerp={{ page.categorie | slugify }}">{{ page.categorie }}</a>{% endif %}</p>
+    <h1>{{ page.title }}</h1>
+    {% include leaf.html class="title-leaf" %}
+    {% if page.intro %}<p class="post-hero__intro">{{ page.intro }}</p>{% endif %}
+  </header>
+  {% if page.image %}<div class="post-cover"><img src="{{ page.image | relative_url }}" alt=""></div>{% endif %}
+  <div class="prose">
+    {{ content }}
+    {% if page.woorden %}
+    <div class="post-woorden">
+      <p class="woorden__label">{% include sparkle.html %} Meer lezen over:</p>
+      <ul>{% for w in page.woorden %}<li><a class="woord" href="{{ '/blog/' | relative_url }}?woord={{ w | slugify }}">{{ w }}</a></li>{% endfor %}</ul>
+    </div>
+    {% endif %}
+    {% if site.nieuwsbrief %}<div style="margin:3rem 0">{% include newsletter.html compact=true tekst="Vond je dit fijn om te lezen? Ontvang nieuwe verhalen, prints en marktdata in je inbox." %}</div>{% endif %}
+    <p class="post-back"><a class="link-more" href="{{ '/blog/' | relative_url }}">&larr; Terug naar de blog</a></p>
+  </div>
+</article>
+
+<section class="section section--paper2" style="margin-top:4rem">
+  {% include edge.html variant=1 %}
+  <div class="container">
+    <h2 class="center">Lees ook</h2>
+    <div class="post-grid">
+      {% comment %} De drie blogs met de meeste gedeelde woorden (en dezelfde categorie), daarna de nieuwste {% endcomment %}
+      {% assign kandidaten = "" | split: "" %}
+      {% for post in site.posts %}{% unless post.url == page.url %}
+        {% assign score = 0 %}
+        {% for w in post.woorden %}{% if page.woorden contains w %}{% assign score = score | plus: 2 %}{% endif %}{% endfor %}
+        {% if post.categorie == page.categorie %}{% assign score = score | plus: 1 %}{% endif %}
+        {% assign rang = 50 | minus: score | plus: 100 %}
+        {% assign volg = forloop.index | plus: 100 %}
+        {% capture sleutel %}{{ rang }}|{{ volg }}|{{ post.url }}{% endcapture %}
+        {% assign kandidaten = kandidaten | push: sleutel %}
+      {% endunless %}{% endfor %}
+      {% assign kandidaten = kandidaten | sort %}
+      {% for k in kandidaten limit:3 %}
+        {% assign url = k | split: "|" | last %}
+        {% assign post = site.posts | where: "url", url | first %}
+        {% include post-card.html post=post %}
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+{% include cta.html %}

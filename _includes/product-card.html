@@ -1,0 +1,12 @@
+{% assign p = include.product %}
+<article class="product-card">
+  <a href="{% include etsy-url.html url=p.etsy %}">
+    <div class="product-card__img"><img src="{{ p.foto | relative_url }}" alt="{{ p.titel }}" loading="lazy"></div>
+    <div class="product-card__body">
+      <h3>{{ p.titel | split: ' | ' | first }}</h3>
+      {% assign sub = p.titel | split: ' | ' %}{% if sub.size > 1 %}<p class="product-card__sub">{{ sub | last }}</p>{% endif %}
+      {% if include.tekst %}<p>{{ p.tekst }}</p>{% endif %}
+      <p class="product-card__foot">{% if p.prijs != "" %}<span class="product-card__price">€ {{ p.prijs }}</span>{% endif %}<span class="product-card__more">{% if p.etsy == "" and site.etsy_url == "" %}Binnenkort op Etsy{% else %}Bekijk op Etsy &rarr;{% endif %}</span></p>
+    </div>
+  </a>
+</article>

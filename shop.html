@@ -1,0 +1,64 @@
+---
+layout: default
+title: Shop
+description: Aquarel kunstprints en kaarten van Art by Jorieke. Te koop in de Etsy-shop.
+permalink: /shop/
+categorieen:
+  - naam: Kunstprints
+    tekst: Handgemaakte aquarel-illustraties, gedrukt op luxe Fedrigoni Tintoretto Gesso papier (350 gr) met een zachte aquareltextuur.
+  - naam: Kaarten
+    tekst: Aquarel-illustraties als kaart. Om te versturen, neer te zetten of gewoon zelf te houden.
+    binnenkort: De kaarten komen binnenkort in de shop. Wil je er nu al een? Stuur me gerust een berichtje.
+---
+{% include page-hero.html kicker="Shop" title="Kleine dingen voor jouw wereld" intro="Kunst die je raakt: aquarel kunstprints en kaarten voor HSP'ers, dromers en iedereen die schoonheid zoekt." %}
+
+<div class="container" style="margin-bottom:2rem">
+  <div class="etsy-banner{% if site.etsy_url == "" %} etsy-banner--bouw{% endif %}" id="etsy">
+    <span class="round-icon">{% include icon.html name="etsy" %}</span>
+    {% if site.etsy_url == "" %}
+    <div>
+      <p class="etsy-banner__label">In de maak</p>
+      <h2>Mijn Etsy-shop wordt nog gebouwd</h2>
+      <p>Ik ben druk bezig om alles klaar te zetten. Wil je nu al een print? Stuur me een berichtje, dan regelen we het samen.</p>
+    </div>
+    <a class="button button--terra" href="{{ '/contact/' | relative_url }}">Stuur me een bericht</a>
+    {% else %}
+    <div>
+      <h2>Bestellen gaat via Etsy</h2>
+      <p>Klik op een product om het te bekijken en te bestellen in mijn Etsy-shop. Betalen en verzenden regelt Etsy veilig voor je.</p>
+    </div>
+    <a class="button button--terra" href="{% include etsy-url.html %}">Naar mijn Etsy-shop</a>
+    {% endif %}
+  </div>
+  <p class="center kraam-note">{% include leaf.html class="inline-leaf flip" %} <strong>Liever in het echt bekijken?</strong> Kom langs bij <a href="{{ '/markten/' | relative_url }}">mijn kraam</a>. {% include leaf.html class="inline-leaf" %}</p>
+</div>
+
+<nav class="shop-nav" aria-label="Categorieën">
+  <ul>
+    {% for c in page.categorieen %}<li><a href="#{{ c.naam | slugify }}">{{ c.naam }}</a></li>{% endfor %}
+  </ul>
+</nav>
+
+<div class="container">
+  {% for c in page.categorieen %}
+    {% assign items = site.data.producten | where: "categorie", c.naam %}
+    {% if items.size > 0 or c.binnenkort %}
+    <section class="shop-cat" id="{{ c.naam | slugify }}">
+      <div class="shop-cat__head">
+        <h2>{{ c.naam }}</h2>
+        <p>{{ c.tekst }}</p>
+      </div>
+      {% if items.size > 0 %}
+      <div class="product-grid">
+        {% for p in items %}{% include product-card.html product=p tekst=true %}{% endfor %}
+      </div>
+      {% else %}
+      <p class="shop-cat__soon">{% include sparkle.html %} {{ c.binnenkort }} <a href="{{ '/contact/' | relative_url }}">Neem contact op</a></p>
+      {% endif %}
+    </section>
+    {% endif %}
+  {% endfor %}
+  <p class="center" style="margin:3rem 0 4rem">Vragen over verzenden, papier of cadeauverpakking? Kijk bij de <a href="{{ '/veelgestelde-vragen/' | relative_url }}">veelgestelde vragen</a>.</p>
+</div>
+
+{% include cta.html %}

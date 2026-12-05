@@ -1,0 +1,17 @@
+{% comment %}
+  Illustratie die stilstaat en pas gaat bewegen als je erop klikt (nog een keer klikken = stoppen).
+  Gebruik: include klik-video.html video="/assets/video/x.mp4" poster="/assets/img/werk/x.jpg" titel="Naam" alt="Beschrijving"
+{% endcomment %}
+<div class="klik-video" data-klik-video>
+  <video muted loop playsinline preload="none" poster="{{ include.poster | relative_url }}" aria-label="Bewegende versie van {{ include.titel }}">
+    <source src="{{ include.video | relative_url }}" type="video/mp4">
+    <img src="{{ include.poster | relative_url }}" alt="{{ include.alt | default: include.titel }}">
+  </video>
+  <button class="klik-video__knop" type="button" data-klik-knop aria-label="Laat {{ include.titel }} bewegen" aria-pressed="false">
+    <span class="klik-video__badge">
+      <svg class="klik-video__play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10.5-6.5z"/></svg>
+      <svg class="klik-video__pauze" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.5 5.5v13M15.5 5.5v13"/></svg>
+      <span class="klik-video__tekst">Laat hem bewegen</span>
+    </span>
+  </button>
+</div>

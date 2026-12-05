@@ -1,0 +1,1 @@
+{% assign m = include.date | date: "%-m" | minus: 1 %}{% assign months = "januari,februari,maart,april,mei,juni,juli,augustus,september,oktober,november,december" | split: "," %}{{ include.date | date: "%-d" }} {{ months[m] }} {{ include.date | date: "%Y" }}

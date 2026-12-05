@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="{{ site.lang | default: 'nl' }}">
+{% include head.html %}
+<body class="{{ page.body_class }}">
+  <a class="skip-link" href="#main">Direct naar de inhoud</a>
+  {% include etsy-melding.html %}
+  {% include header.html %}
+  <main id="main">
+    {{ content }}
+  </main>
+  {% include footer.html %}
+  {% include lightbox.html %}
+  <script src="{{ '/assets/js/main.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>
+</body>
+</html>

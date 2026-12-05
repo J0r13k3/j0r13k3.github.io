@@ -1,0 +1,32 @@
+<footer class="site-footer">
+  {% include edge.html variant=2 %}
+  <div class="site-footer__inner">
+    <div class="site-footer__brand">
+      <p class="logo__name"><b>ART</b> <em>by Jorieke</em></p>
+      <p class="site-footer__tag">{% include leaf.html class="logo__leaf" %} {{ site.tagline | downcase }}</p>
+      <p class="site-footer__about">Aquarel-illustraties met een verhaal, gemaakt met zorg in mijn atelier in {{ site.location }}.</p>
+    </div>
+    <div>
+      <p class="site-footer__heading">Ontdek</p>
+      <ul class="site-footer__nav">
+        {% for item in site.footer_navigation %}
+          <li><a href="{{ item.url | relative_url }}">{{ item.title }}</a></li>
+        {% endfor %}
+        {% if site.nieuwsbrief %}<li><a href="{{ '/nieuwsbrief/' | relative_url }}">Nieuwsbrief</a></li>{% endif %}
+      </ul>
+    </div>
+    <div>
+      <p class="site-footer__heading">Contact</p>
+      <ul class="site-footer__nav site-footer__nav--plain">
+        <li><a href="mailto:{{ site.email }}">{{ site.email }}</a></li>
+        <li><a href="tel:{{ site.phone | remove: ' ' }}">{{ site.phone }}</a></li>
+        <li><a href="https://www.instagram.com/{{ site.instagram }}/">Instagram @{{ site.instagram }}</a></li>
+        <li><a href="{% include etsy-url.html %}">Mijn Etsy-shop</a></li>
+      </ul>
+    </div>
+    <div class="site-footer__badge">
+      <img src="{{ '/assets/img/werk/de-vos-die-haar-droeg-klein.jpg' | relative_url }}" alt="" loading="lazy">
+    </div>
+  </div>
+  <p class="site-footer__copy">&copy; {{ 'now' | date: '%Y' }} Art by Jorieke · Gemaakt met {% include icon.html name="heart" class="icon--tiny" %} in een atelier vol katten</p>
+</footer>

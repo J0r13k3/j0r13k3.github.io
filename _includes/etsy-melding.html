@@ -1,0 +1,6 @@
+{% comment %} Zichtbaar zolang etsy_url in _config.yml leeg is. Vul je het adres in, dan verdwijnt deze melding vanzelf. {% endcomment %}
+{% if site.etsy_url == "" %}
+<div class="etsy-melding" role="note">
+  <p>{% include sparkle.html %} <span>Mijn Etsy-shop wordt nog gebouwd. Wil je nu al iets bestellen?</span> <a href="{{ '/contact/' | relative_url }}">Stuur me een berichtje</a></p>
+</div>
+{% endif %}

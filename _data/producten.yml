@@ -1,0 +1,20 @@
+# Producten in de Etsy-shop.
+# Plak bij "etsy" de link naar het product op Etsy. Leeg = link naar je Etsy-winkel.
+# "prijs" mag je leeg laten als je geen prijs wilt tonen.
+# Alleen kunstprints en kaarten. Pins, stickers enz. staan (offline) in etsy/producten-niet-in-shop.yml.
+# Een kaart toevoegen? Gebruik categorie: Kaarten.
+
+- titel: "Aquarel kunstprint — Onder de Sterren"
+  categorie: Kunstprints
+  prijs: "35,00"
+  foto: /assets/img/shop/meisje-en-vos.jpg
+  tekst: "Een meisje en een vos, samen onder een zachte sterrenhemel."
+  etsy: ""
+  uitgelicht: true
+- titel: "Aquarel kunstprint — Tussen Bladeren en Dromen"
+  categorie: Kunstprints
+  prijs: "35,00"
+  foto: /assets/img/shop/slapend-konijn.jpg
+  tekst: "Diep in het bos ligt een konijn te slapen, opgerold tussen bladeren en hoge bomen."
+  etsy: ""
+  uitgelicht: true

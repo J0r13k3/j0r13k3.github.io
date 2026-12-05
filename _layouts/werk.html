@@ -1,0 +1,51 @@
+---
+layout: default
+---
+{% assign werken = site.werk | sort: "order" %}
+{% for w in werken %}{% if w.url == page.url %}{% assign i = forloop.index0 %}{% endif %}{% endfor %}
+{% assign prev_i = i | minus: 1 %}{% assign next_i = i | plus: 1 %}
+
+<section class="page-hero">
+  {% include sprig.html class="page-hero__sprig" %}
+  <div class="container">
+    <p class="script">{{ page.categorie }}{% if page.collectie %} · collectie {{ page.collectie | downcase }}{% elsif page.jaar %} · {{ page.jaar }}{% endif %}</p>
+    <h1>{{ page.title }}</h1>
+    {% include leaf.html class="title-leaf" %}
+  </div>
+</section>
+
+<section class="section">
+  <div class="container werk-detail">
+    <div class="werk-detail__img">
+      {% if page.video %}
+      {% capture alt_tekst %}{{ page.title }}, aquarel-illustratie van Jorieke de Jong{% endcapture %}
+      {% include klik-video.html video=page.video poster=page.image titel=page.title alt=alt_tekst %}
+      <button class="werk-detail__zoom" type="button" data-lb-open="werk" data-lb-index="{{ i }}" aria-label="Vergroot {{ page.title }}">{% include icon.html name="zoom" %}</button>
+      <p class="werk-detail__beweegt">{% include sparkle.html %} Deze illustratie kan bewegen. Klik erop om hem tot leven te zien komen; met het vergrootglas bekijk je het origineel groot.</p>
+      {% else %}
+      <button class="zoomable" type="button" data-lb-open="werk" data-lb-index="{{ i }}" aria-label="Vergroot {{ page.title }}">
+        <img src="{{ page.image | relative_url }}" alt="{{ page.title }}, aquarel-illustratie van Jorieke de Jong">
+        <span class="zoomable__hint" aria-hidden="true">{% include icon.html name="zoom" %}</span>
+      </button>
+      {% endif %}
+      {% for w in werken %}<span class="lb-extra" data-lb="werk" data-lb-src="{{ w.image | relative_url }}" data-lb-title="{{ w.title }}" data-lb-alt="{{ w.title }}, aquarel-illustratie"{% unless w.url == page.url %} data-lb-link="{{ w.url | relative_url }}"{% endunless %}></span>{% endfor %}
+    </div>
+    <div class="werk-detail__story">
+      {{ content }}
+      {% if page.vraag %}<p class="werk-detail__vraag">{{ page.vraag }}</p>{% endif %}
+      <p class="button-row" style="margin-top:2rem">
+        {% if page.shop %}<a class="button button--terra" href="{% include etsy-url.html %}">{% if site.etsy_url == "" %}Bekijk de print in de shop{% else %}Bekijk de print op Etsy{% endif %}</a>{% endif %}
+        <a class="button button--ghost" href="{{ '/portfolio/' | relative_url }}">&larr; Alle werk</a>
+      </p>
+      <nav class="werk-nav" aria-label="Vorig en volgend werk">
+        <span>{% if prev_i >= 0 %}{% assign pw = werken[prev_i] %}<a href="{{ pw.url | relative_url }}">&larr; {{ pw.title }}</a>{% endif %}</span>
+        <span>{% if next_i < werken.size %}{% assign nw = werken[next_i] %}<a href="{{ nw.url | relative_url }}">{{ nw.title }} &rarr;</a>{% endif %}</span>
+      </nav>
+    </div>
+  </div>
+</section>
+
+
+{% include verwant.html %}
+
+{% include cta.html title="Een verhaal dat bij jou past?" text="Wil je een illustratie op maat, met jouw eigen verhaal erin? Vertel me wat je in gedachten hebt." %}

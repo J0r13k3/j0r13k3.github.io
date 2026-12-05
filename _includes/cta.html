@@ -1,0 +1,23 @@
+{% comment %}Terracotta uitnodiging onderaan pagina's.{% endcomment %}
+<section class="section section--terra cta">
+  {% include edge.html variant=3 %}
+  {% include sprig.html class="cta__sprig cta__sprig--l" %}
+  {% include sprig.html class="cta__sprig cta__sprig--r" %}
+  <div class="cta__grid container">
+    <div class="cta__text">
+      <h2>{{ include.title | default: "Vertel me jouw verhaal" }}</h2>
+      {% include leaf.html class="cta__leaf" %}
+      <p>{{ include.text | default: "Heb je een idee voor een illustratie, of wil je gewoon even hallo zeggen? Ik hoor graag van je!" }}</p>
+      <a class="button button--forest" href="{{ '/contact/' | relative_url }}">Neem contact op</a>
+    </div>
+    <div class="note">
+      <p class="note__title">Je vindt me ook hier</p>
+      <ul class="note__links">
+        <li><a href="https://www.instagram.com/{{ site.instagram }}/" aria-label="Instagram">{% include icon.html name="instagram" %}</a></li>
+        <li><a href="{% include etsy-url.html %}" aria-label="Etsy-shop">{% include icon.html name="etsy" %}</a></li>
+        <li><a href="mailto:{{ site.email }}" aria-label="E-mail">{% include icon.html name="mail" %}</a></li>
+        <li><a href="tel:{{ site.phone | remove: ' ' }}" aria-label="Telefoon">{% include icon.html name="phone" %}</a></li>
+      </ul>
+    </div>
+  </div>
+</section>

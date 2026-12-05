@@ -1,0 +1,17 @@
+# Wat ik maak (homepage)
+- titel: Kunstprints
+  icoon: print
+  tekst: Aquarel-illustraties als print, op luxe Italiaans papier.
+  url: /shop/
+- titel: Kaarten
+  icoon: send
+  tekst: Aquarel-illustraties als kaart, om te versturen of te houden.
+  url: /shop/#kaarten
+- titel: Maatwerk
+  icoon: brush
+  tekst: Portretten van je huisdier of huis, kaarten, boekillustraties, muurschilderingen en jouw idee in beeld.
+  url: /maatwerk/
+- titel: Verhalen
+  icoon: book
+  tekst: Illustraties met een verhaal om te lezen en te voelen.
+  url: /portfolio/

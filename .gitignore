@@ -1,0 +1,19 @@
+_site/
+.sass-cache/
+.jekyll-cache/
+.jekyll-metadata
+vendor/
+Gemfile.lock
+.DS_Store
+.claude/
+
+# Werkbestanden voor Etsy (niet voor de website)
+etsy/
+schermafbeeldingen/
+video-bron/
+
+# Drukwerk (flyer, folder, poster, roll-upbanner): alleen lokaal bewaren, niet online
+folder/
+flyer/
+poster/
+banner/

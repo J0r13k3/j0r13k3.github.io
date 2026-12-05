@@ -1,0 +1,111 @@
+title: Art by Jorieke
+tagline: Illustraties & maatwerk
+description: >-
+  Handgemaakte aquarel-illustraties met een verhaal, voor dromers en iedereen die veel voelt.
+  Kunstprints, maatwerk en kleine handgemaakte dingen van illustrator Jorieke de Jong.
+url: "https://www.artbyjorieke.nl"
+baseurl: ""
+lang: nl
+author: Jorieke de Jong
+email: mail@artbyjorieke.nl
+phone: "+31 6 81 90 74 24"
+location: De Wilp (Groningen)
+
+# Etsy-winkel: plak hier het adres van je winkel, bijv. https://www.etsy.com/shop/ArtbyJorieke
+etsy_url: ""
+
+# Social media
+instagram: artbyjorieke
+instagram_studio: jorieke_dejong
+
+# Contactformulier (Formspree, gratis tot 50 berichten per maand)
+# Maak een formulier aan op formspree.io en plak hier de code uit het adres (bijv. "xyzabcd").
+# Zolang dit leeg is, staan er knoppen om te mailen of te bellen.
+formspree_id: ""
+
+# Nieuwsbrief (beehiiv)
+# 1. Zet nieuwsbrief op true om het inschrijfblok op de site te tonen.
+# 2. Plak de embedcode van je beehiiv-inschrijfformulier in _includes/beehiiv-embed.html
+#    (beehiiv: Grow › Subscribe Forms › je formulier › Embed / Get code).
+# 3. Vul bij beehiiv_url het adres van je publicatie in (bijv. https://artbyjorieke.beehiiv.com).
+#    Zonder embedcode toont de site dan een knop naar je inschrijfpagina.
+nieuwsbrief: false
+beehiiv_url: ""
+
+# Menu
+navigation:
+  - title: Home
+    url: /
+  - title: Over mij
+    url: /over-mij/
+  - title: Portfolio
+    url: /portfolio/
+  - title: Maatwerk
+    url: /maatwerk/
+  - title: Shop
+    url: /shop/
+  - title: Markten
+    url: /markten/
+  - title: Blog
+    url: /blog/
+  - title: Contact
+    url: /contact/
+
+footer_navigation:
+  - title: Over mij
+    url: /over-mij/
+  - title: Portfolio
+    url: /portfolio/
+  - title: Maatwerk
+    url: /maatwerk/
+  - title: Shop
+    url: /shop/
+  - title: Markten
+    url: /markten/
+  - title: Blog
+    url: /blog/
+  - title: Veelgestelde vragen
+    url: /veelgestelde-vragen/
+  - title: Contact
+    url: /contact/
+
+# Portfolio: elk werk is een bestand in de map _werk
+collections:
+  werk:
+    output: true
+    permalink: /portfolio/:name/
+
+defaults:
+  - scope: { type: werk }
+    values: { layout: werk }
+  - scope: { type: posts }
+    values: { layout: post }
+
+# Blog
+timezone: Europe/Amsterdam
+markdown: kramdown
+kramdown:
+  input: GFM
+
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+
+feed:
+  path: blog/feed.xml
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+  - etsy
+  - schermafbeeldingen
+  - video-bron
+  - folder
+  - poster
+  - banner
+  - flyer
+
+# Doorverwijzingen vanaf de oude Shopify-adressen
+include: [_redirects]

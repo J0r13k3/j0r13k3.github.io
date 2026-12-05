@@ -1,0 +1,25 @@
+{% assign w = include.werk %}
+<article class="werk-card" data-cat="{{ w.categorie | slugify }}">
+  <a href="{{ w.url | relative_url }}">
+    <div class="werk-card__img">{% if w.video %}<span class="werk-card__beweegt" title="Deze illustratie beweegt">{% include sparkle.html %} beweegt</span>{% endif %}<img src="{{ w.thumb | relative_url }}" alt="{{ w.title }}, aquarel-illustratie" loading="lazy"{% if w.thumb_pos %} style="object-position: {{ w.thumb_pos }}"{% endif %}></div>
+    <h3>{{ w.title }}</h3>
+    <p>{{ w.categorie }}{% if w.collectie %} · {{ w.collectie }}{% elsif w.jaar %} · {{ w.jaar }}{% endif %}</p>
+  </a>
+  {% if w.video %}
+  <div class="werk-card__klik klik-video" data-klik-video>
+    <video muted loop playsinline preload="none" poster="{{ w.thumb | relative_url }}" aria-label="Bewegende versie van {{ w.title }}"{% if w.thumb_pos %} style="object-position: {{ w.thumb_pos }}"{% endif %}>
+      <source src="{{ w.video | relative_url }}" type="video/mp4">
+    </video>
+    <button class="klik-video__knop" type="button" data-klik-knop aria-label="Laat {{ w.title }} bewegen" aria-pressed="false">
+      <span class="klik-video__badge">
+        <svg class="klik-video__play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10.5-6.5z"/></svg>
+        <svg class="klik-video__pauze" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.5 5.5v13M15.5 5.5v13"/></svg>
+        <span class="klik-video__tekst">Laat hem bewegen</span>
+      </span>
+    </button>
+  </div>
+  {% endif %}
+  <button class="werk-card__zoom" type="button" aria-label="Vergroot {{ w.title }}"
+    data-lb="{{ include.groep | default: 'werk' }}" data-lb-src="{{ w.image | relative_url }}" data-lb-title="{{ w.title }}"
+    data-lb-alt="{{ w.title }}, aquarel-illustratie" data-lb-link="{{ w.url | relative_url }}">{% include icon.html name="zoom" %}</button>
+</article>
