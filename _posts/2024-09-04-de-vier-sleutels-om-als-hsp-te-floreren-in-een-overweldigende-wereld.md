@@ -1,5 +1,6 @@
 ---
 title: "De Vier Sleutels om als HSP te floreren in een overweldigende wereld"
+seo_titel: "4 sleutels om als HSP te floreren"
 description: "Als HSP’er weet ik hoe overweldigend overprikkeling kan zijn. Het constante verwerken van prikkels maakt het soms lastig om balans te vinden in het…"
 categorie: "Hoogsensitiviteit"
 woorden: ["zelfkennis", "overprikkeling", "rust", "grenzen", "tips"]

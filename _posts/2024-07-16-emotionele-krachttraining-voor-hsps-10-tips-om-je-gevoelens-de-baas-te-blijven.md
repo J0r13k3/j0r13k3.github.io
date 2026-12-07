@@ -1,5 +1,6 @@
 ---
 title: "Emotionele krachttraining voor HSP’s: 10 tips om je gevoelens de baas te blijven"
+seo_titel: "Emotionele krachttraining voor HSP’s: 10 tips"
 description: "Ben je hoogsensitief en voelt het leven soms als een emotionele achtbaan? Je bent niet alleen."
 categorie: "Hoogsensitiviteit"
 woorden: ["emoties", "grenzen", "zelfzorg", "tips"]

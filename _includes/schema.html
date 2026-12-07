@@ -1,0 +1,30 @@
+{% comment %}
+  Gestructureerde data (schema.org) voor Google: wie Art by Jorieke is, de werken,
+  broodkruimels en de markten/exposities. Wordt automatisch gevuld vanuit _config.yml en _data.
+{% endcomment %}
+{% assign basis = site.url | append: site.baseurl %}
+{% capture organisatie %}{"@type":"Organization","@id":"{{ basis }}/#art-by-jorieke","name":{{ site.title | jsonify }},"url":"{{ basis }}/","logo":"{{ '/assets/img/logo.png' | absolute_url }}","description":{{ site.description | strip | jsonify }},"email":{{ site.email | jsonify }},"telephone":{{ site.phone | remove: " " | jsonify }},"address":{"@type":"PostalAddress","addressLocality":"De Wilp","addressRegion":"Groningen","addressCountry":"NL"},"areaServed":"NL","sameAs":["https://www.instagram.com/{{ site.instagram }}/"],"founder":{"@id":"{{ basis }}/#jorieke"}}{% endcapture %}
+{% capture persoon %}{"@type":"Person","@id":"{{ basis }}/#jorieke","name":{{ site.author | jsonify }},"jobTitle":"Illustrator","url":"{{ '/over-mij/' | absolute_url }}","image":"{{ '/assets/img/over/jorieke-middel.jpg' | absolute_url }}","worksFor":{"@id":"{{ basis }}/#art-by-jorieke"},"knowsAbout":["Aquarel","Illustratie","Hoogsensitiviteit"],"sameAs":["https://www.instagram.com/{{ site.instagram }}/","https://www.instagram.com/{{ site.instagram_studio }}/"]}{% endcapture %}
+
+{% if page.url == "/" %}
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{{ organisatie }},{{ persoon }}]}</script>
+{% elsif page.url == "/over-mij/" %}
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfilePage","url":"{{ page.url | absolute_url }}","mainEntity":{{ persoon }}}</script>
+{% endif %}
+
+{% if page.collection == "werk" %}
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"VisualArtwork","name":{{ page.title | jsonify }},"url":"{{ page.url | absolute_url }}","image":"{{ page.image | absolute_url }}","description":{{ page.description | default: page.intro | strip | jsonify }},"artform":"Illustratie","artMedium":"Aquarel",{% if page.jaar %}"dateCreated":"{{ page.jaar }}",{% endif %}"genre":{{ page.categorie | jsonify }},"keywords":{{ page.themas | join: ", " | jsonify }},"inLanguage":"nl","creator":{"@type":"Person","@id":"{{ basis }}/#jorieke","name":{{ site.author | jsonify }}},"copyrightHolder":{"@id":"{{ basis }}/#art-by-jorieke"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"{{ basis }}/"},{"@type":"ListItem","position":2,"name":"Portfolio","item":"{{ '/portfolio/' | absolute_url }}"},{"@type":"ListItem","position":3,"name":{{ page.title | jsonify }}}]}</script>
+{% elsif page.layout == "post" %}
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"{{ basis }}/"},{"@type":"ListItem","position":2,"name":"Blog","item":"{{ '/blog/' | absolute_url }}"},{% if page.categorie %}{"@type":"ListItem","position":3,"name":{{ page.categorie | jsonify }},"item":"{{ '/blog/' | absolute_url }}?onderwerp={{ page.categorie | slugify }}"},{"@type":"ListItem","position":4,"name":{{ page.title | jsonify }}}{% else %}{"@type":"ListItem","position":3,"name":{{ page.title | jsonify }}}{% endif %}]}</script>
+{% endif %}
+
+{% if page.url == "/markten/" %}
+{% assign vandaag = site.time | date: "%Y-%m-%d" %}
+{% assign evenementen = "" | split: "" %}
+{% for m in site.data.markten %}{% assign d = m.tot | default: m.datum | date: "%Y-%m-%d" %}{% if d >= vandaag %}{% assign evenementen = evenementen | push: m %}{% endif %}{% endfor %}
+{% for m in site.data.exposities %}{% assign d = m.tot | default: m.datum | date: "%Y-%m-%d" %}{% if d >= vandaag %}{% assign evenementen = evenementen | push: m %}{% endif %}{% endfor %}
+{% if evenementen.size > 0 %}
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{% for m in evenementen %}{"@type":"Event","name":{{ m.naam | append: " – Art by Jorieke" | jsonify }},"startDate":"{{ m.datum | date: '%Y-%m-%d' }}","endDate":"{{ m.tot | default: m.datum | date: '%Y-%m-%d' }}","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":{{ m.adres | default: m.plaats | jsonify }},"address":{"@type":"PostalAddress",{% if m.adres %}"streetAddress":{{ m.adres | jsonify }},{% endif %}"addressLocality":{{ m.plaats | jsonify }},"addressCountry":"NL"}},"description":{{ m.notitie | default: "Kom langs bij de kraam van Art by Jorieke met aquarel kunstprints en kaarten." | jsonify }},"image":"{{ '/assets/img/werk/vos-met-negen-staarten.jpg' | absolute_url }}",{% if m.link %}"url":{{ m.link | jsonify }},{% else %}"url":"{{ page.url | absolute_url }}",{% endif %}"performer":{"@type":"Person","name":{{ site.author | jsonify }}},"organizer":{"@type":"Organization","name":{{ m.naam | jsonify }}{% if m.link %},"url":{{ m.link | jsonify }}{% endif %}}}{% unless forloop.last %},{% endunless %}{% endfor %}]}</script>
+{% endif %}
+{% endif %}

@@ -1,5 +1,6 @@
 ---
 title: "De kracht van creativiteit als uitlaatklep: voor HSP's en dromers"
+seo_titel: "Creativiteit als uitlaatklep voor HSP’s en dromers"
 description: "Creativiteit is geen talent: het is een vaardigheid die iedereen kan ontwikkelen. Zeker als HSP biedt creatieve expressie een krachtige uitlaatklep voor…"
 categorie: "Creativiteit"
 woorden: ["creativiteit", "kunst", "emoties", "overprikkeling", "tips"]

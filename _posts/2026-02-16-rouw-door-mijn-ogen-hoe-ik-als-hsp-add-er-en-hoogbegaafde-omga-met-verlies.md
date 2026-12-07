@@ -1,5 +1,6 @@
 ---
 title: "Rouw door mijn ogen: hoe ik als HSP, ADD’er en hoogbegaafde omga met verlies"
+seo_titel: "Rouw door mijn ogen: als HSP omgaan met verlies"
 description: "Ontdek hoe ik als hoogsensitieve HSP‑coach met ADD en een analytische geest omga met rouw. In mijn blog vertel ik open over de manieren waarop verlies…"
 categorie: "Mijn verhaal"
 woorden: ["rouw", "emoties", "ADD", "neurodivergent", "lichaam", "overprikkeling"]

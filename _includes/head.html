@@ -1,7 +1,17 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  {% seo %}
+  {% comment %}
+    Paginatitel: bij lange titels laat ik " | Art by Jorieke" weg, zodat Google de titel niet afkapt.
+    Een eigen, kortere titel voor Google? Zet seo_titel: "..." in de front matter.
+  {% endcomment %}
+  {% assign titel = page.seo_titel | default: page.title %}
+  {% if titel %}{% assign met_naam = titel | append: " | " | append: site.title %}{% if met_naam.size <= 62 %}{% assign titel = met_naam %}{% endif %}{% else %}{% assign titel = site.title | append: " | " | append: site.tagline %}{% endif %}
+  <title>{{ titel | strip_html | normalize_whitespace | escape }}</title>
+  {% capture seo_tag %}{% seo title=false %}{% endcapture %}
+  {% if page.collection == "werk" %}{% assign seo_tag = seo_tag | split: '<script type="application/ld+json">' | first %}{% endif %}
+  {{ seo_tag }}
+  {% include schema.html %}
   {% feed_meta %}
   <link rel="icon" href="{{ '/assets/img/favicon.svg' | relative_url }}" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">

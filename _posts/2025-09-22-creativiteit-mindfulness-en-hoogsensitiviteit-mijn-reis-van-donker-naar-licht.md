@@ -1,5 +1,6 @@
 ---
 title: "Creativiteit, mindfulness en hoogsensitiviteit: mijn reis van donker naar licht"
+seo_titel: "Creativiteit, mindfulness en HSP: van donker naar licht"
 description: "Hoogsensitiviteit kan je soms overspoelen, maar het kan ook een bron van kracht zijn. In mijn blog deel ik hoe creativiteit, mindfulness en yin yoga mij…"
 categorie: "Creativiteit"
 woorden: ["creativiteit", "mindfulness", "yoga", "mentale gezondheid", "emoties", "lichaam", "tips"]

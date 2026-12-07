@@ -8,7 +8,7 @@ layout: default
     {% include leaf.html class="title-leaf" %}
     {% if page.intro %}<p class="post-hero__intro">{{ page.intro }}</p>{% endif %}
   </header>
-  {% if page.image %}<div class="post-cover"><img src="{{ page.image | relative_url }}" alt=""></div>{% endif %}
+  {% if page.image %}<div class="post-cover"><img src="{{ page.image | relative_url }}" alt="{{ page.image_alt | default: page.title | escape }}"></div>{% endif %}
   <div class="prose">
     {{ content }}
     {% if page.woorden %}

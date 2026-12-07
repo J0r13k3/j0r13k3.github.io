@@ -147,3 +147,9 @@ woorden: ["overprikkeling", "rust", "tips"]  # alle woorden die de blog omschrij
 ```
 
 De onderwerpen (en hun volgorde) staan in `_data/blog-categorieen.yml`. De woorden staan op de blogpagina in groepen (Gevoel, Prikkels & rust, enz.); die groepen staan in `_data/blog-woorden.yml`. Een nieuw woord dat daar niet in staat, komt vanzelf onder "Meer". Op de blogpagina kun je filteren op onderwerp en op woord; onder elk bericht staan de woorden als link, en "Lees ook" toont blogs met dezelfde woorden. Hergebruik liefst bestaande woorden (bijv. emoties, grenzen, lichaam, overprikkeling, rust, herstel, inspiratie), dan blijft het overzichtelijk.
+
+## Vindbaarheid (SEO)
+
+- Elke pagina krijgt automatisch een titel, beschrijving, deelplaatje en gestructureerde data voor Google (`_includes/schema.html`): bedrijf en maker op de homepage en Over mij, elk werk als kunstwerk, broodkruimels bij blogs en werken, en komende markten/exposities als evenement.
+- Is de titel van een blog lang? Zet dan `seo_titel: "Kortere titel"` in de front matter. Op de pagina zelf blijft de gewone titel staan; Google toont de korte.
+- Geef een blogfoto een beschrijving met `image_alt: "..."` (anders wordt de titel gebruikt).
