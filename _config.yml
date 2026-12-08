@@ -112,6 +112,8 @@ exclude:
   - poster
   - banner
   - flyer
+  - drieluik-coaching
+  - nieuwsbrief-mail
 
 # Doorverwijzingen vanaf de oude Shopify-adressen
 include: [_redirects]
