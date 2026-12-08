@@ -1004,3 +1004,5 @@ details.woorden[open] > summary::after { transform: rotate(-135deg) translateY(-
 .card--uitgelicht { grid-column: 1 / -1; background: var(--peach-soft, #fbe7da); box-shadow: inset 0 0 0 2px rgba(185,90,53,.25); }
 .card__label { display: inline-flex; align-items: center; gap: .35rem; font-size: .78rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--terra); margin: 0 0 .4rem; }
 .card__label .sparkle { width: 13px; height: 13px; }
+.letter__embed .ml-embedded { display: block; max-width: 480px; }
+.letter--compact .letter__embed .ml-embedded { margin-inline: auto; }

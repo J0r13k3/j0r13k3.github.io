@@ -1,0 +1,18 @@
+{% comment %}
+  Plak hieronder (onder deze uitlegregels) de embedcode van je MailerLite-inschrijfformulier.
+  Je vindt die in MailerLite bij Forms › Embedded forms › je formulier › Overview › Embed form.
+  Plak BEIDE stukken hieronder:
+    1. het JavaScript-stukje (de "universal" code, begint met <script>)
+    2. het HTML-stukje (<div class="ml-embedded" data-form="..."></div>)
+  Zet daarna in _config.yml: nieuwsbrief: true
+{% endcomment %}
+<!-- MailerLite Universal -->
+<script>
+    (function(w,d,e,u,f,l,n){w[f]=w[f]||function(){(w[f].q=w[f].q||[])
+    .push(arguments);},l=d.createElement(e),l.async=1,l.src=u,
+    n=d.getElementsByTagName(e)[0],n.parentNode.insertBefore(l,n);})
+    (window,document,'script','https://assets.mailerlite.com/js/universal.js','ml');
+    ml('account', '2852627');
+</script>
+<!-- End MailerLite Universal -->
+<div class="ml-embedded" data-form="B4cGg4"></div>

@@ -25,14 +25,14 @@ instagram_studio: jorieke_dejong
 # Zolang dit leeg is, staan er knoppen om te mailen of te bellen.
 formspree_id: ""
 
-# Nieuwsbrief (beehiiv)
-# 1. Zet nieuwsbrief op true om het inschrijfblok op de site te tonen.
-# 2. Plak de embedcode van je beehiiv-inschrijfformulier in _includes/beehiiv-embed.html
-#    (beehiiv: Grow › Subscribe Forms › je formulier › Embed / Get code).
-# 3. Vul bij beehiiv_url het adres van je publicatie in (bijv. https://artbyjorieke.beehiiv.com).
-#    Zonder embedcode toont de site dan een knop naar je inschrijfpagina.
-nieuwsbrief: false
-beehiiv_url: ""
+# Nieuwsbrief (MailerLite)
+# 1. Maak in MailerLite een inschrijfformulier (Forms › Embedded forms) dat aan je nieuwsbriefgroep vastzit.
+# 2. Plak de embedcode (het <script>-stukje én het <div class="ml-embedded">-stukje) in _includes/mailerlite-embed.html
+# 3. Zet nieuwsbrief op true om het inschrijfblok op de site te tonen.
+# Geen embedcode? Vul dan bij mailerlite_formulier_url de link naar je MailerLite-formulierpagina in;
+# de site toont dan een knop daarnaartoe.
+nieuwsbrief: true
+mailerlite_formulier_url: ""
 
 # Menu
 navigation:

@@ -124,14 +124,16 @@ Foto's gaan in `assets/img/markten/` (jpg, liefst niet groter dan ~2000 px breed
 
 Exposities staan in `_data/exposities.yml` (voorbeeld en uitleg staan bovenin dat bestand). Geef een `datum` (eerste dag) en eventueel `tot` (laatste dag). De pagina Markten zet een expositie vanzelf onder "Nu te zien", "Binnenkort" of "Eerdere exposities". Na afloop kun je er net als bij markten een `verslag`, `fotos` en `videos` bij zetten.
 
-## Nieuwsbrief (beehiiv)
+## Nieuwsbrief (MailerLite)
 
-1. Maak in beehiiv een inschrijfformulier: *Grow › Subscribe Forms*, en kopieer de embedcode.
-2. Plak die code in `_includes/beehiiv-embed.html`, onder de uitlegregels.
-3. Zet in `_config.yml` `nieuwsbrief: true` en vul `beehiiv_url` in (het adres van je publicatie).
+1. Maak in MailerLite een inschrijfformulier: *Forms › Embedded forms*, gekoppeld aan je nieuwsbriefgroep, en kopieer de embedcode.
+2. Plak die code (het `<script>`-stukje én het `<div class="ml-embedded" …>`-stukje) in `_includes/mailerlite-embed.html`, onder de uitlegregels.
+3. Zet in `_config.yml` `nieuwsbrief: true`.
 
 Het inschrijfblok verschijnt dan op de homepage, de pagina Markten, onder elke blog en op `/nieuwsbrief/`, en er komt een link in de footer.
-Heb je (nog) geen embedcode, maar wel een `beehiiv_url`? Dan staat er een knop naar je beehiiv-inschrijfpagina.
+Heb je (nog) geen embedcode, maar wel een link naar een MailerLite-formulierpagina? Vul die in bij `mailerlite_formulier_url`, dan staat er een knop naartoe.
+
+De mails zelf (welkomstmail en nieuwsbrieven) staan als HTML in de map `nieuwsbrief-mail/`. Die plak je in MailerLite bij *Custom HTML*; ze komen niet op de website.
 
 ## Contactformulier (optioneel)
 
