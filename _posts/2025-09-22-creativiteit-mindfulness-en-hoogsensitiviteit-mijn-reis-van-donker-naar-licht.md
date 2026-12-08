@@ -8,6 +8,8 @@ date: 2025-09-22T13:52:32+02:00
 intro: "Hoogsensitiviteit kan je soms overspoelen, maar het kan ook een bron van kracht zijn. In mijn blog deel ik hoe creativiteit, mindfulness en yin yoga mij hebben geholpen om angst en depressie te doorbreken. Met praktische tips en eenvoudige oefeningen nodig ik je uit om zelf te ervaren hoe kunst en aanwezigheid je meer balans, helderheid en vreugde kunnen geven."
 image: /assets/img/blog/creativiteit-mindfulness-en-hoogsensitiviteit-mijn-reis-van-donker-naar-licht.jpg
 permalink: /blogs/blog/creativiteit-mindfulness-en-hoogsensitiviteit-mijn-reis-van-donker-naar-licht/
+canonical_url: "https://joriekedejong.nl/blogs/blog/creativiteit-mindfulness-en-hoogsensitiviteit-mijn-reis-van-donker-naar-licht/"
+sitemap: false
 ---
 <div>
 <p>Hoogsensitiviteit is een superkracht én een valkuil. Als hoogsensitief persoon ben ik iemand die geluiden, geuren en emoties van anderen als een spons opzuigt. Dat maakt mijn leven rijk, maar het kan ook super vermoeiend zijn. Jarenlang worstelde ik met depressieve periodes en angstaanvallen. In deze blog deel ik hoe ik dankzij creativiteit, mindfulness en yin yoga weer ademruimte vond en… hoe jij dit ook kunt toepassen.</p>

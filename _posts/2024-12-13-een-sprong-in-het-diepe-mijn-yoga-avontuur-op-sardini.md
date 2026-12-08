@@ -6,6 +6,8 @@ woorden: ["yoga", "reizen", "natuur", "groeien", "rust"]
 date: 2024-12-13T15:04:33+01:00
 image: /assets/img/blog/een-sprong-in-het-diepe-mijn-yoga-avontuur-op-sardini.jpg
 permalink: /blogs/blog/een-sprong-in-het-diepe-mijn-yoga-avontuur-op-sardini/
+canonical_url: "https://joriekedejong.nl/blogs/blog/een-sprong-in-het-diepe-mijn-yoga-avontuur-op-sardini/"
+sitemap: false
 ---
 <div>
 <h3>

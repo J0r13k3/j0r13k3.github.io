@@ -7,6 +7,8 @@ date: 2024-07-08T16:34:12+02:00
 intro: "Benieuwd naar de unieke wereld van HSP’s en mensen met ADD? In deze blog duiken we in de overeenkomsten en verschillen tussen hoogsensitiviteit en ADD. Ontdek hoe beide groepen creatieve en innovatieve kwaliteiten bezitten, zoals diep empathisch vermogen en innovatief denken. Of je nu zelf HSP of ADD hebt, of gewoon meer wilt weten, deze blog biedt waardevolle inzichten."
 image: /assets/img/blog/denkers-en-dromers-de-overlappende-werelden-van-hsp-en-add.jpg
 permalink: /blogs/blog/denkers-en-dromers-de-overlappende-werelden-van-hsp-en-add/
+canonical_url: "https://joriekedejong.nl/blogs/blog/denkers-en-dromers-de-overlappende-werelden-van-hsp-en-add/"
+sitemap: false
 ---
 <div>
 <p>Wat HSP en ADD/ADHD vaak verbindt, zijn de unieke kwaliteiten en de manier waarop zij de wereld ervaren. HSP’s en mensen met ADD/ADHD bezitten vaak bijzondere talenten die hen helpen om op creatieve en innovatieve manieren met uitdagingen om te gaan. Of het nu gaat om een scherp inlevingsvermogen, een rijke innerlijke wereld of de mogelijkheid om ‘out-of-the-box’ te denken, de kwaliteiten van HSP’s en mensen met ADD/ADHD kunnen een enorme kracht zijn.</p>

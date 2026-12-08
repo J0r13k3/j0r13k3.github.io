@@ -7,6 +7,8 @@ date: 2026-04-13T12:47:38+02:00
 intro: "Ons zenuwstelsel heeft meer invloed op hoe we ons voelen dan we vaak beseffen – zeker als je hoogsensitief bent. In deze blog deel ik mijn eigen ervaringen met overprikkeling en hoe je, stap voor stap, weer kunt leren voelen en tot rust kunt komen. Kleine, zachte momenten van aandacht maken daarin vaak het grootste verschil."
 image: /assets/img/blog/hsp-en-een-overprikkeld-zenuwstelsel-zo-kom-je-weer-tot-rust.jpg
 permalink: /blogs/blog/hsp-en-een-overprikkeld-zenuwstelsel-zo-kom-je-weer-tot-rust/
+canonical_url: "https://joriekedejong.nl/blogs/blog/hsp-en-een-overprikkeld-zenuwstelsel-zo-kom-je-weer-tot-rust/"
+sitemap: false
 ---
 <p>De laatste tijd merk ik dat ik hier steeds vaker op terugkom. In mijn werk, maar ook in mijn eigen kring en mijn eigen proces. Het zenuwstelsel.</p>
 <p>Lange tijd was dat voor mij iets vaags. Iets waar je wel eens over hoort, maar waar je niet echt bij stilstaat. Totdat ik begon te merken hoeveel invloed het eigenlijk heeft op hoe je je voelt: lichamelijk én mentaal.</p>

@@ -7,6 +7,8 @@ date: 2026-06-19T12:19:17+02:00
 intro: "Ik scheur opnieuw mijn meniscus, negen jaar na de eerste keer, nu door simpelweg uit bad te stappen. Het medische traject gaat razendsnel, maar deze keer kon mijn meniscus niet gehecht worden. Na mijn galblaasoperatie eerder dit jaar voel ik de stapeling van twee keer narcose: vermoeidheid, malende gedachten, verdriet. Als HSP-coach moet ik nu zelf toepassen wat ik anderen altijd adviseer: rust nemen en ruimte voor gevoel geven, zonder schuldgevoel."
 image: /assets/img/blog/krak-daar-gaat-mijn-knie-weer.jpg
 permalink: /blogs/blog/krak-daar-gaat-mijn-knie-weer/
+canonical_url: "https://joriekedejong.nl/blogs/blog/krak-daar-gaat-mijn-knie-weer/"
+sitemap: false
 ---
 <p>Ik stap uit bad. Eén stap. Heel gewoon, heel onschuldig. En dan: krak.</p>
 <p>Een pijngolf die door mijn hele lijf schiet. Ik schreeuw het uit. Mijn dochter schrikt zich rot en ik ook, heel erg. "Haal snel papa," zeg ik tussen het huilen door, en daar gaat ze. Mijn dochter, in haar nakie, de tuin op om mijn man te halen. Als dat niet het bewijs is dat kinderen in crisissituaties opeens heel efficiënt kunnen zijn.</p>

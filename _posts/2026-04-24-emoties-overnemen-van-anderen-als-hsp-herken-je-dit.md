@@ -7,6 +7,8 @@ date: 2026-04-24T13:08:18+02:00
 intro: "Ken jij dat gevoel van verdriet dat zomaar opduikt, zonder duidelijke reden? Als HSP neem je ongemerkt de emoties van anderen over: van je partner, je kind, of zelfs de serveerster die een slechte dag heeft. In deze blog deel ik hoe ik dat herken, wat er bij mij gebeurt én 7 dingen die mij écht helpen om bij mezelf te blijven."
 image: /assets/img/blog/emoties-overnemen-van-anderen-als-hsp-herken-je-dit.jpg
 permalink: /blogs/blog/emoties-overnemen-van-anderen-als-hsp-herken-je-dit/
+canonical_url: "https://joriekedejong.nl/blogs/blog/emoties-overnemen-van-anderen-als-hsp-herken-je-dit/"
+sitemap: false
 ---
 <h2>Voel jij ook wat anderen voelen? Over emoties overnemen als HSP</h2>
 <p>Er sluipt soms een gevoel naar binnen zonder dat ik weet waar het vandaan komt. Geen aanleiding, geen reden. Alles is oké: ik voel balans in mijn leven, maar toch is het er. Een zacht, sluimerend verdriet dat ergens op de achtergrond groeit. Ken jij dat?</p>

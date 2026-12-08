@@ -7,6 +7,8 @@ date: 2024-08-13T17:03:48+02:00
 intro: "In deze blog deel ik praktische tips en inzichten om als HSP te bloeien in je werk. Ontdek hoe je je unieke kwaliteiten kunt benutten, een werkomgeving creëert die bij je past en hoe je voorkomt dat je overprikkeld raakt. Ik bespreek ook het belang van zelfzorg en het vinden van een gezonde balans tussen werk en welzijn. Wil je leren hoe je als HSP’er kunt bloeien in je werk? Lees dan de blog en ontdek hoe je jouw hoogsensitiviteit kunt inzetten als kracht."
 image: /assets/img/blog/creatieve-power-voor-hsps-zo-bloei-je-echt-op-in-jouw-baan.jpg
 permalink: /blogs/blog/creatieve-power-voor-hsps-zo-bloei-je-echt-op-in-jouw-baan/
+canonical_url: "https://joriekedejong.nl/blogs/blog/creatieve-power-voor-hsps-zo-bloei-je-echt-op-in-jouw-baan/"
+sitemap: false
 ---
 <p>Werken als hoogsensitief persoon (HSP) kan best een uitdaging zijn, maar het biedt ook mooie kansen. Het is soms lastig om je plek te vinden in een werkomgeving die niet altijd is afgestemd op jouw behoeften. Maar met de juiste aanpak kun je je hoogsensitiviteit inzetten als een waardevolle kracht, zowel voor jezelf als voor je werk.</p>
 <h3><em>Waarom HSP's gedijen in creatieve werkomgevingen</em></h3>

@@ -7,6 +7,8 @@ date: 2024-05-28T11:12:00+02:00
 intro: "Voel je je snel overweldigd door prikkels, geluiden of emoties? Als hoogsensitief persoon (HSP) helpt aarden je terug naar jezelf. Ontdek hoe natuur, ademhaling en creativiteit je helpen om te ontprikkelen en in balans te blijven."
 image: /assets/img/blog/eis06m82a3jf0jdqc6ff1pcl13iemb.jpg
 permalink: /blogs/blog/eis06m82a3jf0jdqc6ff1pcl13iemb/
+canonical_url: "https://joriekedejong.nl/blogs/blog/eis06m82a3jf0jdqc6ff1pcl13iemb/"
+sitemap: false
 ---
 <div>
 <p>Hoogsensitiviteit, ook wel bekend als HSP (Highly Sensitive Person), is een eigenschap die bij ongeveer 15-20% van de bevolking voorkomt. Mensen met deze eigenschap hebben een diepere verwerking van sensorische informatie, wat kan leiden tot intense reacties op externe prikkels zoals geluid, licht en emoties van anderen. Hoewel deze sensitiviteit voordelen heeft, zoals verhoogde empathie en creativiteit, kan het ook overweldigend zijn. Daarom is het belangrijk voor hoogsensitieve personen om technieken te leren om zich te aarden en negatieve gevoelens en emoties los te laten.</p>

@@ -8,6 +8,8 @@ date: 2026-09-03T14:17:22+02:00
 intro: "Wat als die overweldigende golf van emoties niet je probleem is, maar juist je gids? Ik deel hoe ik jarenlang mijn gevoelens wegduwde, tot ik ontdekte dat ik daardoor het contact met mezelf kwijtraakte, en hoe het razendsnel overnemen van andermans emoties me leerde luisteren naar wat mijn lichaam al die tijd probeerde te vertellen. Met twee praktische tools laat ik zien hoe jij die signalen ook kunt leren herkennen."
 image: /assets/img/blog/je-lichaam-als-kompas-hoogsensitief-leren-luisteren-naar-je-emoties.jpg
 permalink: /blogs/blog/je-lichaam-als-kompas-hoogsensitief-leren-luisteren-naar-je-emoties/
+canonical_url: "https://joriekedejong.nl/blogs/blog/je-lichaam-als-kompas-hoogsensitief-leren-luisteren-naar-je-emoties/"
+sitemap: false
 ---
 <p>Er gebeurt voortdurend ontzettend veel in mijn hoofd en lijf. Prikkels, gedachten, associaties, gevoelens, allemaal tegelijk en allemaal intens. Hoogsensitief, ADD en hoogbegaafd, zo noem ik dat inmiddels, maar de labels zijn voor mij minder belangrijk dan wat ze verklaren. </p>
 <p><br>Jarenlang was mijn belangrijkste overlevingsstrategie: <strong>wegduwen</strong>. Doorwerken. Nadenken in plaats van voelen. Zorgen voor anderen zodat ik niet bij mezelf hoefde te komen.</p>

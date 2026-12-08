@@ -7,6 +7,8 @@ date: 2026-05-04T12:46:25+02:00
 intro: "Iedereen verwacht dat je opleeft als de lente aankomt. En ergens wil je dat ook. Maar als hoogsensitief persoon vraagt elke seizoenswissel veel van je zenuwstelsel: wisselend licht, schommelende temperaturen, een wereld die ineens weer vol lawaai en geuren is. In deze blog lees je waarom jouw lijf zo reageert, én 6 concrete tips om de overgang naar de lente wat zachter te maken."
 image: /assets/img/blog/hsp-en-seizoensverandering-dit-gebeurt-er-in-jouw-brein-en-lijf.jpg
 permalink: /blogs/blog/hsp-en-seizoensverandering-dit-gebeurt-er-in-jouw-brein-en-lijf/
+canonical_url: "https://joriekedejong.nl/blogs/blog/hsp-en-seizoensverandering-dit-gebeurt-er-in-jouw-brein-en-lijf/"
+sitemap: false
 ---
 <p>Het is maandag en ik kijk naar buiten. Waar is die gele bal in de lucht? Het enige wat ik nu zie is grijs, grijs en nog eens grijs. Mijn mood zakt naar beneden. En ik zit weer met een dekentje op de bank, ontzettend moe.</p>
 <p>Elk jaar is het hetzelfde.</p>

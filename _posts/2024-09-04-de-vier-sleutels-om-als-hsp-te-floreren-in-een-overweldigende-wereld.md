@@ -8,6 +8,8 @@ date: 2024-09-04T12:00:03+02:00
 intro: "Als HSP’er weet ik hoe overweldigend overprikkeling kan zijn. Het constante verwerken van prikkels maakt het soms lastig om balans te vinden in het dagelijks leven. Na jaren van zelfonderzoek en vallen en opstaan heb ik vier sleutels ontdekt die me helpen floreren, zelfs in een wereld die soms te veel lijkt. Benieuwd naar hoe zelfkennis, herkaderen, emotionele heling en bewust prikkelmanagement je kunnen helpen om beter om te gaan met hoogsensitiviteit? lees deze blog en ontdek hoe je jouw HSP in een kracht kunt veranderen."
 image: /assets/img/blog/de-vier-sleutels-om-als-hsp-te-floreren-in-een-overweldigende-wereld.jpg
 permalink: /blogs/blog/de-vier-sleutels-om-als-hsp-te-floreren-in-een-overweldigende-wereld/
+canonical_url: "https://joriekedejong.nl/blogs/blog/de-vier-sleutels-om-als-hsp-te-floreren-in-een-overweldigende-wereld/"
+sitemap: false
 ---
 <div>
 <p>In deze blog wil ik mijn persoonlijke ervaringen delen met een veelvoorkomend probleem bij mensen met HSP: overprikkeling. Als HSP’er heb ik ervaren hoe overweldigend het kan zijn wanneer je brein te veel prikkels moet verwerken. Eerder heb ik onderzocht hoe dit proces in ons brein werkt, maar deze keer wil ik me richten op praktische manieren om hiermee om te gaan. De strategieën die ik zelf heb toegepast, hebben me enorm geholpen en ik deel ze graag met je.</p>

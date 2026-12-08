@@ -8,6 +8,8 @@ date: 2023-09-03T19:10:43+02:00
 intro: "Creativiteit is geen talent: het is een vaardigheid die iedereen kan ontwikkelen. Zeker als HSP biedt creatieve expressie een krachtige uitlaatklep voor intense emoties en overprikkeling. Ontdek hoe je jouw creatieve kracht aanboort en welke uitlaatkleppen bij jou passen."
 image: /assets/img/blog/de-kracht-van-creativiteit-uitlaatklep.jpg
 permalink: /blogs/blog/de-kracht-van-creativiteit-uitlaatklep/
+canonical_url: "https://joriekedejong.nl/blogs/blog/de-kracht-van-creativiteit-uitlaatklep/"
+sitemap: false
 ---
 <div>
 <h3><em>Waarom HSP's baat hebben bij creatieve uitlaatkleppen</em></h3>

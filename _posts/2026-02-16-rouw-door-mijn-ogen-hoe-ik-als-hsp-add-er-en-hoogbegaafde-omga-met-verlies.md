@@ -8,6 +8,8 @@ date: 2026-02-16T13:18:04+01:00
 intro: "Ontdek hoe ik als hoogsensitieve HSP‑coach met ADD en een analytische geest omga met rouw. In mijn blog vertel ik open over de manieren waarop verlies, groot of klein, mij beïnvloedt en hoe mijn neurodiversiteit dat proces kleur geeft. Ik beschrijf fysieke, emotionele en mentale reacties en deel wat mij helpt: van creatieve expressie tot het loslaten van hardnekkige rouwmythes. Een persoonlijke zoektocht die herkenning en houvast kan bieden aan iedereen die met rouw te maken heeft."
 image: /assets/img/blog/rouw-door-mijn-ogen-hoe-ik-als-hsp-add-er-en-hoogbegaafde-omga-met-verlies.jpg
 permalink: /blogs/blog/rouw-door-mijn-ogen-hoe-ik-als-hsp-add-er-en-hoogbegaafde-omga-met-verlies/
+canonical_url: "https://joriekedejong.nl/blogs/blog/rouw-door-mijn-ogen-hoe-ik-als-hsp-add-er-en-hoogbegaafde-omga-met-verlies/"
+sitemap: false
 ---
 <p>Rouw is geen onbekend onderwerp voor mij. Als HSP‑coach én ervaringsdeskundige weet ik hoe het voelt wanneer een verlies je leven binnensluipt. Het is niet altijd een grote klap; soms komt rouw zachtjes aan, soms als een bom. En het grijpt je niet alleen wanneer je iemand verliest, maar ook bij een breuk, een gemiste kans of het loslaten van een droom. In deze blog vertel ik openhartig over mijn eigen rouwproces en hoe neurodiverse kenmerken als hoogsensitiviteit, ADD en hoogbegaafdheid dat proces kleuren. Ik hoop dat jij je herkent of op zijn minst het gevoel krijgt niet alleen te zijn.<br></p>
 <div>

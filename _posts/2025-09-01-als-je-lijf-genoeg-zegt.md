@@ -7,6 +7,8 @@ date: 2025-09-01T18:12:24+02:00
 intro: "Als HSP ervaar je niet alleen emoties dieper, maar ook de signalen van je lichaam intenser. In deze blog deel ik mijn persoonlijke ervaring met chronische bijholteontstekingen en hoe mijn lichaam me dwong om stil te staan. Ik vertel over de link tussen hoogsensitiviteit en lichamelijke klachten, de “prikkelemmer” van Annek Tol en hoe ik (weer) leerde luisteren naar mijn lijf. Ook neem ik je mee naar Zweden, waar ik opnieuw ontdekte hoe belangrijk rust, natuur en opladen zijn."
 image: /assets/img/blog/als-je-lijf-genoeg-zegt.jpg
 permalink: /blogs/blog/als-je-lijf-genoeg-zegt/
+canonical_url: "https://joriekedejong.nl/blogs/blog/als-je-lijf-genoeg-zegt/"
+sitemap: false
 ---
 <div>
 <h3><a href="/blogs/blog/als-je-lijf-genoeg-zegt-deel-2">Naar deel 2</a></h3>

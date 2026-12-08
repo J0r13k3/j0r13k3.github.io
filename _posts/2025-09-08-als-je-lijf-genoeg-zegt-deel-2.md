@@ -7,6 +7,8 @@ date: 2025-09-08T14:18:08+02:00
 intro: "Voel jij je vaak moe, zelfs na een nacht slapen? Alsof je hoofd vol watten zit, je snel schrikt van geluiden of niks meer kunt hebben? Je bent niet alleen. In dit vervolg op mijn blog deel ik hoe hoogsensitiviteit en vermoeidheid samenhangen, hoe overprikkeling voelt en vooral: wat je eraan kunt doen. Van mijn eigen ervaringen met concentratieproblemen en chagrijnige buien tot praktische tips voor rust, voeding en beweging: deze blog helpt je begrijpen waarom jouw batterij sneller leegloopt en hoe je die beter kunt opladen. Herken jij jezelf hierin en wil je leren omgaan met overprikkeling en vermoeidheid? Lees de hele blog en ontdek hoe je je lijf als bondgenoot kunt zien."
 image: /assets/img/blog/als-je-lijf-genoeg-zegt-deel-2.jpg
 permalink: /blogs/blog/als-je-lijf-genoeg-zegt-deel-2/
+canonical_url: "https://joriekedejong.nl/blogs/blog/als-je-lijf-genoeg-zegt-deel-2/"
+sitemap: false
 ---
 <div>
 <h3><a href="/blogs/blog/als-je-lijf-genoeg-zegt">Naar deel 1</a></h3>

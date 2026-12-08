@@ -7,6 +7,8 @@ date: 2026-07-07T13:49:55+02:00
 intro: "Inspiratie is voor mij brandstof, geen extraatje. Het overkomt me spontaan, vanuit kleine dingen, en voelt als een fysieke kracht door mijn hele lijf. Als HSP verwerk ik alles dieper. Die diepgang is de bron van mijn creativiteit: geïnspireerd zijn voelt als urgentie, niet geïnspireerd voelt vlak. Zo is inspiratie zoeken voor mij een graadmeter voor balans. Meer inspiratie vind ik door open te staan voor nieuwe ervaringen: nieuwe plekken, folklore, films op een dieper niveau, ruimte in mijn hoofd. Ik gebruik het overal: illustraties, recepten, spelletjes met mijn dochter. Een lifestyle, geen luxe."
 image: /assets/img/blog/hsp-en-creativiteit-waarom-diepgang-je-kracht-is.jpg
 permalink: /blogs/blog/hsp-en-creativiteit-waarom-diepgang-je-kracht-is/
+canonical_url: "https://joriekedejong.nl/blogs/blog/hsp-en-creativiteit-waarom-diepgang-je-kracht-is/"
+sitemap: false
 ---
 <p>Ken je dat gevoel? Je ziet iets, hoort iets, of loopt gewoon door de tuin en ineens gebeurt er iets vanbinnen. Een vonk. Voor mij is dát inspiratie. En als hoogsensitief persoon en illustrator is het geen leuk extraatje. Het is brandstof. Letterlijk.</p>
 
