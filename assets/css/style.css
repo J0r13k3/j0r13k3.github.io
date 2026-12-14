@@ -1006,3 +1006,14 @@ details.woorden[open] > summary::after { transform: rotate(-135deg) translateY(-
 .card__label .sparkle { width: 13px; height: 13px; }
 .letter__embed .ml-embedded { display: block; max-width: 480px; }
 .letter--compact .letter__embed .ml-embedded { margin-inline: auto; }
+
+/* Kaarten in de shop: hele kaart tonen, als een kaartje op papier */
+.shop-cat__kop { margin: 0 0 .1rem; color: var(--terra); }
+.product-grid--kaarten .product-card__img { background: var(--paper-2); padding: 1.1rem; display: flex; align-items: center; justify-content: center; }
+.product-grid--kaarten .product-card__img img { width: auto; height: auto; max-width: 100%; max-height: 100%; object-fit: contain; box-shadow: 0 10px 18px -10px rgba(46,38,32,.45), 0 0 0 1px rgba(46,38,32,.06); }
+.kaart-extra { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1.3rem; margin-top: 2rem; }
+.kaart-extra__blok { background: var(--paper-2); border-radius: var(--radius); padding: 1.5rem 1.6rem; }
+.kaart-extra__blok h3 { font-size: 1.25rem; margin-bottom: .4rem; }
+.kaart-extra__blok h3 .sparkle { width: .9em; height: .9em; color: var(--terra); vertical-align: -.05em; }
+.kaart-extra__blok p { margin-bottom: .9rem; }
+.kaart-extra__blok--maat { background: var(--peach, #f6dcc8); }

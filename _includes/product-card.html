@@ -1,7 +1,7 @@
 {% assign p = include.product %}
 <article class="product-card">
   <a href="{% include etsy-url.html url=p.etsy %}">
-    <div class="product-card__img"><img src="{{ p.foto | relative_url }}" alt="{{ p.titel }}" loading="lazy"></div>
+    <div class="product-card__img"><img src="{{ p.foto | relative_url }}" alt="{{ p.titel | split: ' | ' | first }}{% if p.categorie == 'Kaarten' %}, aquarel-kaart van Art by Jorieke{% endif %}" loading="lazy"></div>
     <div class="product-card__body">
       <h3>{{ p.titel | split: ' | ' | first }}</h3>
       {% assign sub = p.titel | split: ' | ' %}{% if sub.size > 1 %}<p class="product-card__sub">{{ sub | last }}</p>{% endif %}

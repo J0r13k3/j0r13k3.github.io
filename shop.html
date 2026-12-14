@@ -7,8 +7,8 @@ categorieen:
   - naam: Kunstprints
     tekst: Handgemaakte aquarel-illustraties, gedrukt op luxe Fedrigoni Tintoretto Gesso papier (350 gr) met een zachte aquareltextuur.
   - naam: Kaarten
-    tekst: Aquarel-illustraties als kaart. Om te versturen, neer te zetten of gewoon zelf te houden.
-    binnenkort: De kaarten komen binnenkort in de shop. Wil je er nu al een? Stuur me gerust een berichtje.
+    kop: Kaarten die je niet weggooit
+    tekst: Een kaart die je stuurt omdat je iemand écht ziet. Elke illustratie is met de hand geschilderd en gedrukt op stevig Italiaans aquarelpapier van 350 grams. Zo mooi dat hij na het lezen gewoon op de vensterbank blijft staan.
 ---
 {% include page-hero.html kicker="Shop" title="Kleine dingen voor jouw wereld" intro="Kunst die je raakt: aquarel kunstprints en kaarten voor HSP'ers, dromers en iedereen die schoonheid zoekt." %}
 
@@ -45,13 +45,27 @@ categorieen:
     {% if items.size > 0 or c.binnenkort %}
     <section class="shop-cat" id="{{ c.naam | slugify }}">
       <div class="shop-cat__head">
-        <h2>{{ c.naam }}</h2>
+        <div>{% if c.kop %}<p class="script shop-cat__kop">{{ c.kop }}</p>{% endif %}<h2>{{ c.naam }}</h2></div>
         <p>{{ c.tekst }}</p>
       </div>
       {% if items.size > 0 %}
-      <div class="product-grid">
+      <div class="product-grid{% if c.naam == 'Kaarten' %} product-grid--kaarten{% endif %}">
         {% for p in items %}{% include product-card.html product=p tekst=true %}{% endfor %}
       </div>
+      {% if c.naam == "Kaarten" %}
+      <div class="kaart-extra">
+        <div class="kaart-extra__blok">
+          <h3>{% include sparkle.html %} Elke kaart heeft een verhaal</h3>
+          <p>Wat je ziet is pas het begin. Bij elke illustratie hoort een verhaal over hoe hij ontstond en wat hij voor mij betekent. Je leest ze op Instagram. Kom gerust even kijken!</p>
+          <a class="link-more" href="https://www.instagram.com/{{ site.instagram }}/" rel="noopener">@{{ site.instagram }} &rarr;</a>
+        </div>
+        <div class="kaart-extra__blok kaart-extra__blok--maat">
+          <h3>Een kaart op maat?</h3>
+          <p>Geen kaart die past? Dan maak ik hem voor je. Een eigen illustratie voor een geboorte, een bruiloft of dat ene bijzondere moment.</p>
+          <a class="button button--terra" href="{{ '/contact/' | relative_url }}">Vertel me jouw idee</a>
+        </div>
+      </div>
+      {% endif %}
       {% else %}
       <p class="shop-cat__soon">{% include sparkle.html %} {{ c.binnenkort }} <a href="{{ '/contact/' | relative_url }}">Neem contact op</a></p>
       {% endif %}
