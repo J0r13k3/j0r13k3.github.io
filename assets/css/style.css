@@ -1052,5 +1052,8 @@ details.woorden[open] > summary::after { transform: rotate(-135deg) translateY(-
 .voorbeeld__soort { margin: 0 0 .2rem; font-size: .78rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--terra); }
 .voorbeeld h3 { margin: 0 0 .4rem; }
 .voorbeeld figcaption p:last-child { margin: 0; color: var(--ink-soft); }
+.voorbeeld__extra { display: flex; align-items: center; gap: .8rem; margin-top: .9rem; padding: 0; border: 0; background: none; cursor: zoom-in; font: inherit; font-size: .9rem; color: var(--terra); text-align: left; }
+.voorbeeld__extra img { width: 84px; height: 63px; object-fit: cover; border-radius: 8px; box-shadow: 0 8px 18px -10px rgba(31,71,68,.6); }
+.voorbeeld__extra:hover span, .voorbeeld__extra:focus-visible span { text-decoration: underline; }
 @media (max-width: 1000px) { .voorbeelden__grid { columns: 2; } }
 @media (max-width: 640px) { .voorbeelden__grid { columns: 1; } }
