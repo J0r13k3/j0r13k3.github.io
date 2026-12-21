@@ -1,0 +1,114 @@
+---
+layout: default
+title: Mijn kraam op jouw markt
+seo_titel: "Kraam boeken voor je kunstmarkt of kerstmarkt"
+description: "Voor marktorganisatoren: maak kennis met de kraam van Art by Jorieke. Aquarel met edelsteenverf, kunst met echte edelstenen en kleine cadeautjes vanaf €1, in een sfeervolle kraam vol lichtjes."
+permalink: /markten/mijn-kraam/
+image: /assets/img/kraam/kraam-overzicht.jpg
+---
+{% include page-hero.html kicker="Voor marktorganisatoren" title="Een kraam vol lichtjes, kleur en edelstenen" intro="Organiseer je een kunstmarkt, kerstmarkt of creatieve fair? Hier maak je kennis met mij, met wat ik verkoop en met hoe mijn kraam eruitziet. Zo weet je meteen of ik bij jouw markt pas." %}
+
+<section class="section" style="padding-top:1rem">
+  <div class="container split">
+    <button class="zoomable kraam__hoofdfoto" type="button" data-lb="kraam" data-lb-src="{{ '/assets/img/kraam/kraam-overzicht.jpg' | relative_url }}" data-lb-title="Mijn kraam op een kerstmarkt" aria-label="Vergroot foto: mijn kraam op een kerstmarkt">
+      <img src="{{ '/assets/img/kraam/kraam-overzicht.jpg' | relative_url }}" alt="De kraam van Art by Jorieke op een kerstmarkt: lichtjes, zelfbeschilderde displays met kunstkaarten, een zonnedoek, kristalboompjes en een wit tafelkleed met het logo Art by Jorieke" width="1600" height="1200">
+      <span class="zoomable__hint" aria-hidden="true">{% include icon.html name="zoom" %}</span>
+    </button>
+    <div>
+      <p class="script">Hoi, ik ben Jorieke!</p>
+      <h2>Wie staat er achter de kraam?</h2>
+      <p>Ik ben Jorieke de Jong, illustrator en kunstenaar uit De Wilp (Groningen). Sinds 2017 werk ik als zelfstandige vanuit mijn eigen atelier. Ik maak zacht, kleurrijk en dromerig werk, vaak over natuur, rust en gevoeligheid.</p>
+      <p>Ik schilder met aquarelverf waarin vermalen halfedelstenen zijn verwerkt. In veel van mijn werk zit dus letterlijk een stukje edelsteen. Edelstenen lopen als een rode draad door alles wat ik maak, van mijn schilderijen tot de kleinste cadeautjes.</p>
+      <p><a href="{{ '/over-mij/' | relative_url }}">Lees meer over mij</a></p>
+    </div>
+  </div>
+</section>
+
+<section class="section section--paper2 kraam-aanbod">
+  {% include edge.html variant=2 %}
+  <div class="container">
+    <p class="script center">Wat vind je op mijn kraam?</p>
+    <h2 class="center">Voor elk budget iets moois</h2>
+    {% include leaf.html class="title-leaf" %}
+    <p class="kraam__intro">Van een cadeautje van € 1 tot een kunstprint van € 25. Zo kan iedereen iets meenemen, ook kinderen en mensen die een klein cadeautje zoeken.</p>
+    <div class="cards kraam__groepen">
+      <div class="card">
+        <p class="kennis__soort">Eigen kunstwerken</p>
+        <h3>Aquarel en prints</h3>
+        <ul class="kraam__lijst">
+          <li>Kunstprints van mijn aquarellen, op groot formaat</li>
+          <li>Kleine originele aquarellen</li>
+          <li>Kunstkaarten met mijn illustraties</li>
+        </ul>
+      </div>
+      <div class="card">
+        <p class="kennis__soort">Edelstenen</p>
+        <h3>Een stukje natuur om mee te nemen</h3>
+        <ul class="kraam__lijst">
+          <li>Sterrenbeelden die ik zelf maak met echte edelsteentjes</li>
+          <li>Sleutelhangers met een glazen flesje vol edelsteentjes, op een kaartje met mijn eigen aquarel van de steen en de betekenis ervan</li>
+          <li>Kristalboompjes</li>
+          <li>Losse trommelstenen, zoals rozenkwarts en amethist</li>
+        </ul>
+      </div>
+      <div class="card">
+        <p class="kennis__soort">Kleine cadeaus</p>
+        <h3>Voor jezelf of een ander</h3>
+        <ul class="kraam__lijst">
+          <li>Magneten en stickers met mijn illustraties</li>
+          <li>Sleutelhangers op kaartjes met mijn eigen illustraties, zoals 'Voor de crazy cat person'</li>
+          <li>Pins op kaartjes voor gevoelige typjes</li>
+          <li>Pocket Hugs: kleine knuffelcadeautjes op een kaartje</li>
+          <li>Kleine keramieken katjes</li>
+        </ul>
+      </div>
+    </div>
+    <p class="kraam__nieuw">{% include sparkle.html %} Ik werk steeds aan nieuwe producten. In 2027 is mijn aanbod nog groter, dus bezoekers vinden steeds weer iets nieuws op mijn kraam.</p>
+  </div>
+</section>
+
+<section class="section kraam-beeld">
+  <div class="container">
+    <p class="script center">Een kijkje bij mijn kraam</p>
+    <h2 class="center">Zo ziet het eruit</h2>
+    {% include leaf.html class="title-leaf" %}
+    <div class="kraam__beeld">
+      <figure class="kraam__video">
+        <video controls playsinline preload="none" poster="{{ '/assets/img/kraam/kraam-video-poster.jpg' | relative_url }}" aria-label="Filmpje van de kraam van Art by Jorieke met lichtjes, kunstkaarten en cadeautjes">
+          <source src="{{ '/assets/video/kraam.mp4' | relative_url }}" type="video/mp4">
+        </video>
+        <figcaption>Loop even mee langs mijn kraam.</figcaption>
+      </figure>
+      <div class="kraam__galerij">
+{% assign fotos = "sterrenbeelden-edelstenen|Sterrenbeelden met echte edelsteentjes, € 12,50 per stuk|Zelfgemaakte sterrenbeeld-schilderijtjes met echte edelsteentjes in een beschilderd houten display, met een prijsbordje van € 12,50;kraam-lichtjes|Mijn kraam vol lichtjes en zelfbeschilderde displays|Zijaanzicht van de kraam met lichtsnoeren, kerstslingers, een beschilderd display met een eekhoorn en een Japans display met kunstkaarten;kraam-zijkant-cadeautjes|Kleine cadeautjes, keramieken katjes en Pocket Hugs|Tafel met manden vol kleine cadeautjes, blikjes met keramieken katjes, Pocket Hugs en kunstprints op de achtergrond;suncatchers-en-flyer|Suncatchers, kunstkaarten en mijn kennismakingsflyer|Een standaard met suncatchers en kristallen, een display met kunstkaarten, visitekaartjes en een flyer waarop Jorieke zich voorstelt;sleutelhangers-edelsteenflesjes|Sleutelhangers met edelsteenflesjes|Drie sleutelhangers met glazen flesjes vol edelsteentjes in grijs, turquoise en groen, met zilveren bedeltjes;krachtpatsertje-rode-jaspis|Krachtpatsertje: rode jaspis op een kaartje met mijn aquarel|Sleutelhanger met een flesje rode jaspis op een kaartje met een aquarel van een rode kristal met klaprozen en de woorden stabiliteit, kracht en gronding;krachtpatsertje-achterkant|De achterkant vertelt de betekenis van de steen|Achterkant van het kaartje: de kracht van rode jaspis, jouw stevige basis, met een korte tekst en een kleine aquarel;pin-bonus-feelings|Pin op een kaartje: Gevoelig typje|Een pin met de tekst I don't have anxiety, I have bonus feelings op een kaartje met een getekende tas vol buttons;pin-probably-overstimulated|Pin op een kaartje: Probably overstimulated|Een pin met de tekst Probably overstimulated op een kaartje Gevoelig typje met een getekende tas;sleutelhanger-crazy-cat-person|Sleutelhanger Voor de crazy cat person|Twee sleutelhangers met een zilveren kattenbedel op kaartjes met een getekende kat en de tekst altijd een kat bij je;sticker-neuro-sparkly|Holografische sticker Neuro Sparkly|Holografische sticker met de tekst Neuro Sparkly in roze letters met glinsterende sterretjes;keramieken-katjes|Kleine keramieken katjes|Vijf kleine keramieken katjes die slapen en zich uitrekken, op een roze ondergrond" | split: ";" %}
+{% for f in fotos %}{% assign d = f | split: "|" %}        <button class="zoomable" type="button" data-lb="kraam" data-lb-src="{{ '/assets/img/kraam/' | append: d[0] | append: '.jpg' | relative_url }}" data-lb-title="{{ d[1] }}" aria-label="Vergroot foto: {{ d[1] }}"><img src="{{ '/assets/img/kraam/' | append: d[0] | append: '.jpg' | relative_url }}" alt="{{ d[2] }}" loading="lazy"></button>
+{% endfor %}      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section--paper2 kraam-waarom">
+  {% include edge.html variant=2 %}
+  <div class="container narrow">
+    <p class="script center">Wat ik toevoeg aan jouw markt</p>
+    <h2 class="center">Waarom je mij wilt boeken</h2>
+    {% include leaf.html class="title-leaf" %}
+    <ul class="kraam__punten">
+      <li><strong>Een herkenbare eigen stijl.</strong> Aquarel met edelsteenverf en kunst met echte edelstenen zie je niet vaak op een kunstmarkt.</li>
+      <li><strong>Een sfeervolle, verzorgde kraam.</strong> Met lichtjes, kleurrijke displays die ik zelf heb beschilderd en duidelijke prijsbordjes. Mijn kraam trekt de aandacht en nodigt mensen uit om even te blijven kijken.</li>
+      <li><strong>Voor elk budget iets.</strong> Van kleine cadeautjes vanaf € 1 tot kunstprints van € 25, dus iedereen kan iets meenemen.</li>
+      <li><strong>Een persoonlijk verhaal.</strong> Veel bezoekers herkennen zich in mijn werk over gevoeligheid en rust. Dat zorgt voor mooie gesprekken bij de kraam.</li>
+      <li><strong>Ervaring.</strong> Ik sta al een aantal jaren op markten, ook op grotere evenementen zoals kerstmarkten, en weet hoe ik een kraam goed en op tijd opbouw.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container narrow center">
+    <p class="script">Past mijn kraam bij jouw markt?</p>
+    <h2>Ik kom graag langs</h2>
+    <p>Stuur me een berichtje met de datum, de plek en wat voor markt het is. Dan hoor je snel van me. Op Instagram <a href="https://www.instagram.com/{{ site.instagram }}/">@{{ site.instagram }}</a> vind je nog veel meer foto's en filmpjes van mijn werk en mijn kraam.</p>
+    <a class="button button--terra" href="{{ '/contact/' | relative_url }}">Boek mijn kraam</a>
+    <p style="margin-top:1rem"><a href="{{ '/markten/' | relative_url }}">Bekijk waar ik binnenkort sta</a></p>
+  </div>
+</section>
