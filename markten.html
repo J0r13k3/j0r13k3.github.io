@@ -42,14 +42,25 @@ permalink: /markten/
         Volg me op <a href="https://www.instagram.com/{{ site.instagram }}/">Instagram</a>, daar laat ik als eerste weten waar ik binnenkort sta.</p>
     </div>
 
-    {% if site.nieuwsbrief %}<div style="margin-top:2.5rem">{% include newsletter.html compact=true tekst="Wil je weten waar ik binnenkort sta? Schrijf je in voor mijn nieuwsbrief, dan hoor je het als eerste. Met af en toe een nieuwe print erbij." %}</div>{% endif %}
 
   </div>
 </section>
 
+<section class="section section--paper2">
+  {% include edge.html variant=2 %}
+  <div class="container narrow center">
+    <p class="script">Organiseer je zelf een markt of expositie?</p>
+    <h2>Nodig me uit</h2>
+    <p>Organiseer je een creatieve markt, fair of open atelier, of zoek je kunst voor een expositie? Past mijn werk erbij, dan kom ik graag langs.</p>
+    <div class="kraam__knoppen">
+      <a class="button button--terra" href="{{ '/contact/' | relative_url }}">Neem contact op</a>
+      <a class="button button--ghost" href="{{ '/markten/mijn-kraam/' | relative_url }}">Bekijk mijn kraam</a>
+    </div>
+  </div>
+</section>
+
 {% assign terug = markten | reverse %}
-<section class="section section--paper2 terugblik" id="geweest">
-  {% include edge.html variant=1 %}
+<section class="section terugblik" id="geweest">
   <div class="container narrow">
     <p class="script center">Terugblik</p>
     <h2 class="center">Waar ik ben geweest</h2>
@@ -71,7 +82,8 @@ permalink: /markten/
 </section>
 
 {% if site.data.exposities %}{% assign exposities = site.data.exposities | sort: "datum" | reverse %}{% else %}{% assign exposities = "" | split: "," %}{% endif %}
-<section class="section exposities" id="exposities">
+<section class="section section--paper2 exposities" id="exposities">
+  {% include edge.html variant=1 %}
   <div class="container narrow">
     <p class="script center">Aan de muur</p>
     <h2 class="center">Exposities</h2>
@@ -100,18 +112,13 @@ permalink: /markten/
   </div>
 </section>
 
-<section class="section section--paper2">
-  {% include edge.html variant=2 %}
-  <div class="container narrow center">
-    <p class="script">Organiseer je zelf een markt of expositie?</p>
-    <h2>Nodig me uit</h2>
-    <p>Organiseer je een creatieve markt, fair of open atelier, of zoek je kunst voor een expositie? Past mijn werk erbij, dan kom ik graag langs.</p>
-    <div class="kraam__knoppen">
-      <a class="button button--terra" href="{{ '/contact/' | relative_url }}">Neem contact op</a>
-      <a class="button button--ghost" href="{{ '/markten/mijn-kraam/' | relative_url }}">Bekijk mijn kraam</a>
-    </div>
+{% if site.nieuwsbrief %}
+<section class="section">
+  <div class="container narrow">
+    {% include newsletter.html compact=true tekst="Wil je weten waar ik binnenkort sta? Schrijf je in voor mijn nieuwsbrief, dan hoor je het als eerste. Met af en toe een nieuwe print erbij." %}
   </div>
 </section>
+{% endif %}
 
 {% include cta.html %}
 
