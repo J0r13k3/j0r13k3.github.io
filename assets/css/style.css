@@ -994,7 +994,13 @@ details.woorden[open] > summary::after { transform: rotate(-135deg) translateY(-
   .werk-card__klik .klik-video__knop:focus-visible .klik-video__badge { opacity: 1; transform: none; pointer-events: auto; }
   .werk-card:hover .werk-card__klik.is-playing .klik-video__badge { opacity: .85; }
 }
-@media (max-width: 600px) { .werk-card__klik .klik-video__tekst { display: none; } .werk-card__klik .klik-video__badge { padding: .6rem; } }
+/* Op de kaartjes alleen een rond play-knopje linksonder, altijd zichtbaar (geen tekst: die staat één keer bovenaan) */
+.werk-card__klik .klik-video__knop { place-items: end start; padding: .6rem; }
+.werk-card__klik .klik-video__badge { padding: .5rem; }
+.werk-card__klik.is-playing .klik-video__knop { place-items: end start; }
+@media (hover: hover) and (pointer: fine) {
+  .werk-card__klik .klik-video__badge { opacity: .92; transform: none; pointer-events: auto; }
+}
 /* Speelse, getekende icoontjes: zachte aquarelvlek erachter en accenten in terracotta */
 .icon .vlek { fill: var(--peach); stroke: none; opacity: .8; }
 .icon .accent { stroke: var(--terra); }
