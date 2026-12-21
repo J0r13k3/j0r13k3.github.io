@@ -1055,5 +1055,8 @@ details.woorden[open] > summary::after { transform: rotate(-135deg) translateY(-
 .voorbeeld__extra { display: flex; align-items: center; gap: .8rem; margin-top: .9rem; padding: 0; border: 0; background: none; cursor: zoom-in; font: inherit; font-size: .9rem; color: var(--terra); text-align: left; }
 .voorbeeld__extra img { width: 84px; height: 63px; object-fit: cover; border-radius: 8px; box-shadow: 0 8px 18px -10px rgba(31,71,68,.6); }
 .voorbeeld__extra:hover span, .voorbeeld__extra:focus-visible span { text-decoration: underline; }
+.voorbeeld__logos { display: grid; grid-template-columns: 1fr 1fr; gap: .6rem; }
+.voorbeeld__logos button { padding: 0; border: 0; background: #fff; border-radius: var(--radius); overflow: hidden; box-shadow: 0 18px 36px -24px rgba(31,71,68,.6); cursor: zoom-in; }
+.voorbeeld__logos img { display: block; width: 100%; height: auto; }
 @media (max-width: 1000px) { .voorbeelden__grid { columns: 2; } }
 @media (max-width: 640px) { .voorbeelden__grid { columns: 1; } }
