@@ -192,6 +192,17 @@ p { margin: 0 0 1.1em; }
 }
 .site-nav a:hover { color: var(--peach); }
 .site-nav a[aria-current="page"] { border-bottom-color: var(--terra); }
+/* Klein linkje naar de coaching (joriekedejong.nl): apart van de gewone menupagina's */
+.site-nav a { white-space: nowrap; }
+@media (min-width: 1181px) and (max-width: 1360px) {
+  .site-nav ul { gap: 1.05rem; }
+  .site-nav a { letter-spacing: .08em; }
+  .site-nav__extern { padding-left: .9rem; }
+  .logo__tag { white-space: nowrap; }
+}
+.site-nav__extern { display: flex; align-items: center; padding-left: 1.2rem; border-left: 1px solid rgba(248,240,227,.3); }
+.site-nav .site-nav__extern a { font-family: var(--font-display); font-style: italic; font-weight: 600; font-size: 1rem; letter-spacing: 0; text-transform: none; color: var(--peach); }
+.site-nav .site-nav__extern a:hover { color: var(--paper); }
 .etsy-badge {
   flex: none; display: grid; place-items: center; text-align: center;
   width: 92px; height: 92px; border-radius: 50%;
@@ -232,6 +243,8 @@ p { margin: 0 0 1.1em; }
   .site-nav ul { flex-direction: column; align-items: center; gap: 1.3rem; }
   .site-nav a { font-family: var(--font-display); font-size: 2.1rem; font-weight: 600; letter-spacing: 0; text-transform: none; }
   .nav-open { overflow: hidden; }
+  .site-nav__extern { padding: 1rem 0 0; border-left: 0; border-top: 1px solid rgba(248,240,227,.3); margin-top: .4rem; }
+  .site-nav .site-nav__extern a { font-size: 1.3rem; }
 }
 @media (max-width: 420px) { .logo__name { font-size: 1.35rem; } }
 

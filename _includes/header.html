@@ -21,6 +21,7 @@
           {% endif %}
           <li><a href="{{ item.url | relative_url }}"{% if active %} aria-current="page"{% endif %}>{{ item.title }}</a></li>
         {% endfor %}
+        <li class="site-nav__extern"><a href="https://www.joriekedejong.nl/" title="Mijn coaching voor hoogsensitieve mensen, op joriekedejong.nl">Coaching <span aria-hidden="true">&#8599;</span></a></li>
       </ul>
     </nav>
     <a class="etsy-badge" href="{% include etsy-url.html %}">
