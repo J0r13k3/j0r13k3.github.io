@@ -22,7 +22,7 @@ sitemap: false
 <p>Hoogsensitief zijn betekent dat je de wereld dieper binnenlaat. Dat gaat niet alleen om emoties, maar ook om lichamelijke signalen. Waar een ander misschien alleen moe is na een drukke dag, kan een HSP daar bovenop hoofdpijn, spierpijn of buikklachten krijgen.</p>
 <p>Ik merk zelf hoe snel mijn systeem volloopt. Geluiden, gesprekken, spanning… het stapelt zich op. En als ik niet genoeg rust neem, laat mijn lijf dat duidelijk merken. Soms zacht, met gespannen schouders. Soms hard, met hoofdpijn of die chronische ontstekingen.</p>
 </div>
-<p><img src="/assets/img/blog/als-je-lijf-genoeg-zegt-1.jpg" alt="" loading="lazy"></p>
+<p><img src="/assets/img/blog/als-je-lijf-genoeg-zegt-1.jpg" alt="Cirkel van overprikkeling van Annek Tol: de fasen van relaxatie via dagelijkse, extra, periodieke en langdurige overprikkeling, met de klachten die bij elke fase horen" loading="lazy"></p>
 <div>
 <p><strong>De prikkelemmer: inzicht in overprikkeling</strong></p>
 <p>De cirkel van overprikkeling van Annek Tol laat mooi zien hoe dat werkt. Je begint ontspannen (de emmer leeg). Dan vullen de dagelijkse prikkels hem beetje bij beetje. Komt er iets extra’s bij: een deadline, zorgen thuis, een ziek kind, dan loopt de emmer sneller vol.</p>
