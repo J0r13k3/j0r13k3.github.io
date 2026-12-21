@@ -1044,12 +1044,13 @@ details.woorden[open] > summary::after { transform: rotate(-135deg) translateY(-
 
 /* Maatwerk: eerdere opdrachten */
 .voorbeelden .title-leaf { margin-inline: auto; }
-.voorbeelden__grid { display: grid; grid-template-columns: 4fr 3fr 4.5fr; gap: 2rem; margin-top: 2.2rem; align-items: start; }
-.voorbeeld { margin: 0; }
+.voorbeelden__grid { columns: 3; column-gap: 2rem; margin-top: 2.2rem; }
+.voorbeeld { margin: 0 0 2.4rem; break-inside: avoid; }
 .voorbeeld__img { border-radius: var(--radius); overflow: hidden; box-shadow: 0 30px 60px -30px rgba(31,71,68,.6); }
 .voorbeeld__img img { display: block; width: 100%; height: auto; }
 .voorbeeld figcaption { padding: 1.1rem .2rem 0; }
 .voorbeeld__soort { margin: 0 0 .2rem; font-size: .78rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--terra); }
 .voorbeeld h3 { margin: 0 0 .4rem; }
 .voorbeeld figcaption p:last-child { margin: 0; color: var(--ink-soft); }
-@media (max-width: 1000px) { .voorbeelden__grid { grid-template-columns: 1fr; gap: 2.5rem; max-width: 640px; margin-inline: auto; } }
+@media (max-width: 1000px) { .voorbeelden__grid { columns: 2; } }
+@media (max-width: 640px) { .voorbeelden__grid { columns: 1; } }
