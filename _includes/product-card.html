@@ -1,12 +1,17 @@
 {% assign p = include.product %}
 <article class="product-card">
-  <a href="{% include etsy-url.html url=p.etsy %}">
+  <a href="{% if p.bestellen == "contact" %}{{ '/contact/' | relative_url }}{% else %}{% include etsy-url.html url=p.etsy %}{% endif %}">
     <div class="product-card__img"><img src="{{ p.foto | relative_url }}" alt="{{ p.titel | split: ' | ' | first }}{% if p.categorie == 'Kaarten' %}, aquarel-kaart van Art by Jorieke{% endif %}" loading="lazy"></div>
     <div class="product-card__body">
       <h3>{{ p.titel | split: ' | ' | first }}</h3>
       {% assign sub = p.titel | split: ' | ' %}{% if sub.size > 1 %}<p class="product-card__sub">{{ sub | last }}</p>{% endif %}
       {% if include.tekst %}<p>{{ p.tekst }}</p>{% endif %}
+      {% if p.bestellen == "contact" %}
+      <p class="product-card__foot">{% if p.prijs != "" %}<span class="product-card__price">€ {{ p.prijs }}</span>{% endif %}</p>
+      <div class="product-card__bestel"><p>Bestellen? Stuur me een berichtje</p><span class="button button--terra button--small">Stuur een bericht</span></div>
+      {% else %}
       <p class="product-card__foot">{% if p.prijs != "" %}<span class="product-card__price">€ {{ p.prijs }}</span>{% endif %}<span class="product-card__more">{% if p.etsy == "" and site.etsy_url == "" %}Binnenkort op Etsy{% else %}Bekijk op Etsy &rarr;{% endif %}</span></p>
+      {% endif %}
     </div>
   </a>
 </article>

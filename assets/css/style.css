@@ -561,7 +561,7 @@ p { margin: 0 0 1.1em; }
   .site-footer__tag { justify-content: center; }
   .quote__inner { flex-direction: column; text-align: center; }
   .product-row { grid-template-columns: 1fr 1fr; gap: .8rem; }
-  .product-card p:not(.product-card__foot):not(.product-card__sub) { display: none; }
+  .product-card p:not(.product-card__foot):not(.product-card__sub):not(.product-card__bestel p) { display: none; }
 }
 .kraam-note { margin: 1.4rem 0 0; color: var(--ink-soft); }
 @media (min-width: 801px) { .werk-grid--3 { grid-template-columns: repeat(3, 1fr); gap: 2.2rem 1.8rem; } }
@@ -1017,3 +1017,8 @@ details.woorden[open] > summary::after { transform: rotate(-135deg) translateY(-
 .kaart-extra__blok h3 .sparkle { width: .9em; height: .9em; color: var(--terra); vertical-align: -.05em; }
 .kaart-extra__blok p { margin-bottom: .9rem; }
 .kaart-extra__blok--maat { background: var(--peach, #f6dcc8); }
+
+/* Product dat (nog) niet op Etsy staat: bestellen via een berichtje */
+.product-card__bestel { margin-top: .8rem; padding-top: .8rem; border-top: 1px dashed rgba(0,0,0,.15); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .6rem; }
+.product-card__bestel p { margin: 0; font-size: .9rem; font-weight: 600; }
+.product-card__bestel .button { pointer-events: none; }

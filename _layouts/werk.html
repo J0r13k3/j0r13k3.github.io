@@ -38,7 +38,7 @@ layout: default
       {{ content }}
       {% if page.vraag %}<p class="werk-detail__vraag">{{ page.vraag }}</p>{% endif %}
       <p class="button-row" style="margin-top:2rem">
-        {% if page.shop %}<a class="button button--terra" href="{% include etsy-url.html %}">{% if site.etsy_url == "" %}Bekijk de print in de shop{% else %}Bekijk de print op Etsy{% endif %}</a>{% endif %}
+        {% if page.shop %}<a class="button button--terra" href="{{ '/shop/' | relative_url }}#kunstprints">Bekijk de print in de shop</a>{% endif %}
         <a class="button button--ghost" href="{{ '/portfolio/' | relative_url }}">&larr; Alle werk</a>
       </p>
       <nav class="werk-nav" aria-label="Vorig en volgend werk">
