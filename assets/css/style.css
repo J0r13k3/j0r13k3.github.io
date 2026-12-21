@@ -1041,3 +1041,15 @@ details.woorden[open] > summary::after { transform: rotate(-135deg) translateY(-
 .product-card__bestel { margin-top: .8rem; padding-top: .8rem; border-top: 1px dashed rgba(0,0,0,.15); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .6rem; }
 .product-card__bestel p { margin: 0; font-size: .9rem; font-weight: 600; }
 .product-card__bestel .button { pointer-events: none; }
+
+/* Maatwerk: eerdere opdrachten */
+.voorbeelden .title-leaf { margin-inline: auto; }
+.voorbeelden__grid { display: grid; grid-template-columns: 4fr 3fr; gap: 2rem; margin-top: 2.2rem; align-items: start; }
+.voorbeeld { margin: 0; }
+.voorbeeld__img { border-radius: var(--radius); overflow: hidden; box-shadow: 0 30px 60px -30px rgba(31,71,68,.6); }
+.voorbeeld__img img { display: block; width: 100%; height: auto; }
+.voorbeeld figcaption { padding: 1.1rem .2rem 0; }
+.voorbeeld__soort { margin: 0 0 .2rem; font-size: .78rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--terra); }
+.voorbeeld h3 { margin: 0 0 .4rem; }
+.voorbeeld figcaption p:last-child { margin: 0; color: var(--ink-soft); }
+@media (max-width: 800px) { .voorbeelden__grid { grid-template-columns: 1fr; gap: 2.5rem; } }
