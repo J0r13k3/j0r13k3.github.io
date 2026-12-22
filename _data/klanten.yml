@@ -1,0 +1,29 @@
+# Opdrachtgevers op de portfoliopagina ("Met plezier gemaakt voor").
+# voorbeeld = het stukje achter #voorbeeld- op de Maatwerk-pagina.
+# Heb je een reactie van een klant? Voeg dan een regel toe, dan verschijnt die op het kaartje:
+#   reactie: "Wat de klant schreef"
+- naam: Sanjessafari
+  soort: Wandontwerp en illustraties
+  tekst: Een eland in het bos op de toiletdeuren, en illustraties bij de attracties.
+  foto: toiletdeuren-ontwerp-bos.jpg
+  voorbeeld: toiletdeuren
+- naam: Basisschool De Steltloper
+  soort: Muurschildering
+  tekst: Vier vrolijke vriendjes op een schommel in de schoolgarderobe.
+  foto: muurschildering-school-garderobe.jpg
+  voorbeeld: muurschildering
+- naam: Rajiv Riccardo
+  soort: Boekomslag
+  tekst: De omslag voor het boek Saving Howard.
+  foto: boekomslag-saving-howard.jpg
+  voorbeeld: saving-howard
+- naam: Fernanda Sucharski Matzenbacher
+  soort: Boekomslag
+  tekst: De omslag voor de roman O dia em que a morte morreu de confusão.
+  foto: boekomslag-o-dia-em-que-a-morte.jpg
+  voorbeeld: o-dia
+- naam: Kettle Café
+  soort: Logo-ontwerp
+  tekst: Een logo met een theeketeltje.
+  foto: logo-kettle-cafe.jpg
+  voorbeeld: logos

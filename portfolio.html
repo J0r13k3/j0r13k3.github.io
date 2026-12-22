@@ -33,4 +33,34 @@ permalink: /portfolio/
   </div>
 </section>
 
+<section class="section klanten">
+  {% include edge.html variant=3 %}
+  <div class="container">
+    <p class="script center">In opdracht gemaakt</p>
+    <h2 class="center">Met plezier gemaakt voor</h2>
+    <p class="center narrow" style="margin-inline:auto">Naast mijn eigen verhalen maak ik ook <strong>illustraties op maat</strong>: van een schoolmuur tot een boekomslag. Klik op een opdracht om hem groot te bekijken.</p>
+    <div class="klanten__grid">
+      {% for k in site.data.klanten %}
+      <a class="klant" href="{{ '/maatwerk/' | relative_url }}#voorbeeld-{{ k.voorbeeld }}">
+        <img src="{{ '/assets/img/maatwerk/' | append: k.foto | relative_url }}" alt="{{ k.soort }} voor {{ k.naam }}" loading="lazy" width="600" height="450">
+        <span class="klant__tekst">
+          <span class="klant__soort">{{ k.soort }}</span>
+          <strong class="klant__naam">{{ k.naam }}</strong>
+          <span>{{ k.tekst }}</span>
+          {% if k.reactie %}<q class="klant__reactie">{{ k.reactie }}</q>{% endif %}
+        </span>
+      </a>
+      {% endfor %}
+      <a class="klant klant--jij" href="{{ '/contact/' | relative_url }}">
+        <span class="klant__tekst">
+          <span class="klant__soort">Jouw idee</span>
+          <strong class="klant__naam">Sta jij hier straks tussen?</strong>
+          <span>Een geboortekaartje, een muur, een logo of iets heel anders. Vertel me wat je in gedachten hebt.</span>
+        </span>
+      </a>
+    </div>
+    <p class="center" style="margin-top:2rem"><a class="button" href="{{ '/maatwerk/' | relative_url }}">Bekijk alle opdrachten</a></p>
+  </div>
+</section>
+
 {% include cta.html title="Een verhaal dat bij jou past?" text="Wil je een illustratie op maat, met jouw eigen verhaal erin? Vertel me wat je in gedachten hebt." %}
