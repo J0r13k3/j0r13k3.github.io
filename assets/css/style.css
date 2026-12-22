@@ -1111,3 +1111,13 @@ details.woorden[open] > summary::after { transform: rotate(-135deg) translateY(-
   .kraam__video { position: static; max-width: 360px; margin-inline: auto; }
   .kraam__galerij { grid-template-columns: repeat(2, 1fr); }
 }
+
+/* Over mij */
+.over-taal .title-leaf { margin-inline: auto; }
+.over-taal__kaarten { grid-template-columns: repeat(3, 1fr); margin-top: 2.2rem; }
+.over-taal__kaarten .card { overflow: hidden; }
+.over-taal__kaarten img { display: block; width: calc(100% + 3.2rem); max-width: none; margin: -1.8rem -1.6rem 1.3rem; aspect-ratio: 4 / 3; object-fit: cover; }
+.over-taal__kaarten .card p:last-child { margin-bottom: 0; }
+@media (max-width: 900px) {
+  .over-taal__kaarten { grid-template-columns: 1fr; max-width: 30rem; margin-inline: auto; }
+}
