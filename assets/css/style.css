@@ -1081,8 +1081,12 @@ details.woorden[open] > summary::after { transform: rotate(-135deg) translateY(-
 .kraam-aanbod .title-leaf, .kraam-beeld .title-leaf, .kraam-waarom .title-leaf { margin-inline: auto; }
 .kraam__intro { max-width: 40rem; margin: 1.4rem auto 2.2rem; text-align: center; font-size: 1.08rem; }
 .kraam__groepen { grid-template-columns: repeat(3, 1fr); }
-.kraam__mini { display: grid; grid-template-columns: repeat(3, 1fr); gap: .5rem; margin: .8rem 0 1rem; }
+.kraam__mini { display: grid; grid-template-columns: repeat(6, 1fr); gap: .5rem; margin: .8rem 0 1rem; }
 .kraam__mini button { padding: 0; border: 0; border-radius: 10px; overflow: hidden; aspect-ratio: 1; cursor: zoom-in; background: var(--paper-2); }
+.kraam__mini button { grid-column: span 2; }
+/* 4 foto's: twee rijen van twee. 5 foto's: drie boven, twee onder. */
+.kraam__mini button:first-child:nth-last-child(4), .kraam__mini button:first-child:nth-last-child(4) ~ button,
+.kraam__mini button:nth-child(4):nth-last-child(2), .kraam__mini button:nth-child(5):last-child { grid-column: span 3; aspect-ratio: 1.54; }
 .kraam__mini img { display: block; width: 100%; height: 100%; object-fit: cover; transition: transform .4s ease; }
 .kraam__mini button:hover img, .kraam__mini button:focus-visible img { transform: scale(1.05); }
 .kraam__lijst { margin: .6rem 0 0; padding-left: 1.1rem; }
