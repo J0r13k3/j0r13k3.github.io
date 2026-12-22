@@ -1081,15 +1081,19 @@ details.woorden[open] > summary::after { transform: rotate(-135deg) translateY(-
 .kraam-aanbod .title-leaf, .kraam-beeld .title-leaf, .kraam-waarom .title-leaf { margin-inline: auto; }
 .kraam__intro { max-width: 40rem; margin: 1.4rem auto 2.2rem; text-align: center; font-size: 1.08rem; }
 .kraam__groepen { grid-template-columns: repeat(3, 1fr); }
+.kraam__mini { display: grid; grid-template-columns: repeat(3, 1fr); gap: .5rem; margin: .8rem 0 1rem; }
+.kraam__mini button { padding: 0; border: 0; border-radius: 10px; overflow: hidden; aspect-ratio: 1; cursor: zoom-in; background: var(--paper-2); }
+.kraam__mini img { display: block; width: 100%; height: 100%; object-fit: cover; transition: transform .4s ease; }
+.kraam__mini button:hover img, .kraam__mini button:focus-visible img { transform: scale(1.05); }
 .kraam__lijst { margin: .6rem 0 0; padding-left: 1.1rem; }
 .kraam__lijst li { margin-bottom: .45rem; }
 .kraam__nieuw { max-width: 40rem; margin: 2rem auto 0; text-align: center; font-style: italic; color: var(--ink-soft); }
 .kraam__nieuw svg { width: 1em; height: 1em; vertical-align: -.1em; color: var(--terra); }
-.kraam__beeld { display: grid; grid-template-columns: minmax(240px, 1fr) 2.4fr; gap: 2rem; margin-top: 2.2rem; align-items: start; }
+.kraam__beeld { display: grid; grid-template-columns: 1fr 1.5fr; gap: 2rem; margin-top: 2.2rem; align-items: start; }
 .kraam__video { margin: 0; position: sticky; top: 6rem; }
 .kraam__video video { display: block; width: 100%; aspect-ratio: 9 / 16; object-fit: cover; border-radius: var(--radius); background: #111; box-shadow: 0 30px 60px -30px rgba(31,71,68,.6); }
 .kraam__video figcaption { margin-top: .7rem; text-align: center; font-size: .9rem; color: var(--ink-soft); }
-.kraam__galerij { display: grid; grid-template-columns: repeat(3, 1fr); gap: .8rem; }
+.kraam__galerij { display: grid; grid-template-columns: repeat(2, 1fr); gap: .8rem; }
 .kraam__galerij button { padding: 0; border: 0; border-radius: 12px; overflow: hidden; aspect-ratio: 3 / 4; cursor: zoom-in; box-shadow: 0 14px 30px -20px rgba(31,71,68,.6); }
 .kraam__galerij img { display: block; width: 100%; height: 100%; object-fit: cover; transition: transform .4s ease; }
 .kraam__galerij button:hover img, .kraam__galerij button:focus-visible img { transform: scale(1.04); }
