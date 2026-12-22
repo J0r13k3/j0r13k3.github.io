@@ -1195,3 +1195,4 @@ details.woorden[open] > summary::after { transform: rotate(-135deg) translateY(-
 .leestijd { display: inline-flex; align-items: center; gap: .4rem; margin: 0 0 1rem; padding: .3rem .85rem; border-radius: 99px; background: var(--paper-2); color: var(--ink-soft); font-size: .88rem; font-weight: 600; }
 .leestijd svg { width: 1.1em; height: 1.1em; color: var(--terra); }
 .post-hero .title-leaf { margin-inline: auto; }
+@media (min-width: 561px) { .klanten__grid .klant--jij { grid-column: span 2; } }
