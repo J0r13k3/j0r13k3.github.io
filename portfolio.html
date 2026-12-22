@@ -43,8 +43,10 @@ permalink: /portfolio/
       {% for k in site.data.klanten %}
       <a class="klant" href="{{ '/maatwerk/' | relative_url }}#voorbeeld-{{ k.voorbeeld }}">
         <span class="klant__tekst">
-          <span class="klant__soort">{{ k.soort }}</span>
-          <strong class="klant__naam">{{ k.naam }}</strong>
+          <span class="klant__kop">
+            <img src="{{ '/assets/img/maatwerk/' | append: k.foto | relative_url }}" alt="{{ k.soort }} voor {{ k.naam }}" loading="lazy" width="76" height="76">
+            <span><span class="klant__soort">{{ k.soort }}</span><strong class="klant__naam">{{ k.naam }}</strong></span>
+          </span>
           <span>{{ k.tekst }}</span>
           {% if k.reactie %}<q class="klant__reactie">{{ k.reactie }}</q>{% endif %}
           <span class="klant__link">Bekijk het werk →</span>

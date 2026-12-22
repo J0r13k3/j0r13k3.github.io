@@ -1161,3 +1161,6 @@ details.woorden[open] > summary::after { transform: rotate(-135deg) translateY(-
 .klant--jij { background: var(--peach-soft, #fbe7da); }
 @media (max-width: 900px) { .klanten__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 560px) { .klanten__grid { grid-template-columns: 1fr; } }
+.klant__kop { display: flex; align-items: center; gap: 1rem; margin-bottom: .5rem; }
+.klant__kop > span { display: flex; flex-direction: column; gap: .2rem; min-width: 0; }
+.klant__kop img { flex: none; width: 76px; height: 76px; object-fit: cover; border-radius: 12px; background: #fff; box-shadow: 0 10px 20px -14px rgba(31,71,68,.6); }
