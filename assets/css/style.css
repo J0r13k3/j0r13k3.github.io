@@ -1044,7 +1044,7 @@ details.woorden[open] > summary::after { transform: rotate(-135deg) translateY(-
 
 /* Maatwerk: eerdere opdrachten */
 .voorbeelden .title-leaf { margin-inline: auto; }
-.voorbeelden__grid { columns: 3; column-gap: 2rem; margin-top: 2.2rem; }
+.voorbeelden__grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0 2rem; margin-top: 2.2rem; }
 .voorbeeld { margin: 0 0 2.4rem; break-inside: avoid; }
 .voorbeeld__img { border-radius: var(--radius); overflow: hidden; box-shadow: 0 30px 60px -30px rgba(31,71,68,.6); }
 .voorbeeld__img--tweede { margin-top: .6rem; }
@@ -1059,8 +1059,12 @@ details.woorden[open] > summary::after { transform: rotate(-135deg) translateY(-
 .voorbeeld__logos { display: grid; grid-template-columns: 1fr 1fr; gap: .6rem; }
 .voorbeeld__logos button { padding: 0; border: 0; background: #fff; border-radius: var(--radius); overflow: hidden; box-shadow: 0 18px 36px -24px rgba(31,71,68,.6); cursor: zoom-in; }
 .voorbeeld__logos img { display: block; width: 100%; height: auto; }
-@media (max-width: 1000px) { .voorbeelden__grid { columns: 2; } }
-@media (max-width: 640px) { .voorbeelden__grid { columns: 1; } }
+@media (max-width: 1000px) { .voorbeelden__grid { display: block; columns: 2; column-gap: 2rem; } .voorbeelden__kolom { display: contents; } }
+@media (max-width: 640px) {
+  .voorbeelden__grid { display: flex; flex-direction: column; columns: auto; }
+  .voorbeelden__kolom > :nth-child(1) { order: 1; } .voorbeelden__kolom > :nth-child(2) { order: 2; }
+  .voorbeelden__kolom > :nth-child(3) { order: 3; } .voorbeelden__kolom > :nth-child(4) { order: 4; }
+}
 
 /* Maatwerk: technieken en kennis */
 .kennis .title-leaf { margin-inline: auto; }
