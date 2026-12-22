@@ -4,6 +4,7 @@ layout: default
 <article>
   <header class="post-hero container">
     <p class="meta"><time datetime="{{ page.date | date_to_xmlschema }}">{% include date-nl.html date=page.date %}</time>{% if page.categorie %} · <a href="{{ '/blog/' | relative_url }}?onderwerp={{ page.categorie | slugify }}">{{ page.categorie }}</a>{% endif %}</p>
+    <p class="leestijd"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.2 2"/></svg>{% include leestijd.html tekst=content %}</p>
     <h1>{{ page.title }}</h1>
     {% include leaf.html class="title-leaf" %}
     {% if page.intro %}<p class="post-hero__intro">{{ page.intro }}</p>{% endif %}

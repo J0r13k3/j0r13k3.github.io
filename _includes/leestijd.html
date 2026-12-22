@@ -1,0 +1,4 @@
+{%- comment -%}Leestijd van een blog: 200 woorden per minuut, naar boven afgerond. Gebruik: {% raw %}{% include leestijd.html tekst=content %}{% endraw %}{%- endcomment -%}
+{%- assign lees_woorden = include.tekst | replace: "<", " <" | strip_html | number_of_words -%}
+{%- assign lees_min = lees_woorden | plus: 199 | divided_by: 200 -%}
+{%- if lees_min < 2 -%}1 minuut lezen{%- else -%}{{ lees_min }} minuten lezen{%- endif -%}
