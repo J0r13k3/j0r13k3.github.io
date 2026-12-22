@@ -1121,3 +1121,10 @@ details.woorden[open] > summary::after { transform: rotate(-135deg) translateY(-
 @media (max-width: 900px) {
   .over-taal__kaarten { grid-template-columns: 1fr; max-width: 30rem; margin-inline: auto; }
 }
+.over-japan .title-leaf { color: var(--peach); }
+.over-japan .photo-frame { box-shadow: 0 0 0 6px rgba(255,255,255,.08), 0 24px 50px -20px rgba(0,0,0,.6); max-width: 27rem; width: 100%; margin-inline: auto; }
+@media (max-width: 800px) {
+  /* Tekst eerst, zodat er nooit twee illustraties direct onder elkaar staan. */
+  .over-japan .photo-frame { order: 2; }
+  .split > .photo-frame { width: 100%; max-width: 22rem; margin-inline: auto; }
+}
