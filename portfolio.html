@@ -38,16 +38,16 @@ permalink: /portfolio/
   <div class="container">
     <p class="script center">In opdracht gemaakt</p>
     <h2 class="center">Met plezier gemaakt voor</h2>
-    <p class="center narrow" style="margin-inline:auto">Naast mijn eigen verhalen maak ik ook <strong>illustraties op maat</strong>: van een schoolmuur tot een boekomslag. Klik op een opdracht om hem groot te bekijken.</p>
+    <p class="center narrow" style="margin-inline:auto">Naast mijn eigen verhalen maak ik ook <strong>illustraties op maat</strong>: van een schoolmuur tot een boekomslag. Klik op een opdracht om het werk te bekijken.</p>
     <div class="klanten__grid">
       {% for k in site.data.klanten %}
       <a class="klant" href="{{ '/maatwerk/' | relative_url }}#voorbeeld-{{ k.voorbeeld }}">
-        <img src="{{ '/assets/img/maatwerk/' | append: k.foto | relative_url }}" alt="{{ k.soort }} voor {{ k.naam }}" loading="lazy" width="600" height="450">
         <span class="klant__tekst">
           <span class="klant__soort">{{ k.soort }}</span>
           <strong class="klant__naam">{{ k.naam }}</strong>
           <span>{{ k.tekst }}</span>
           {% if k.reactie %}<q class="klant__reactie">{{ k.reactie }}</q>{% endif %}
+          <span class="klant__link">Bekijk het werk →</span>
         </span>
       </a>
       {% endfor %}
@@ -56,6 +56,7 @@ permalink: /portfolio/
           <span class="klant__soort">Jouw idee</span>
           <strong class="klant__naam">Sta jij hier straks tussen?</strong>
           <span>Een geboortekaartje, een muur, een logo of iets heel anders. Vertel me wat je in gedachten hebt.</span>
+          <span class="klant__link">Stuur een bericht →</span>
         </span>
       </a>
     </div>
