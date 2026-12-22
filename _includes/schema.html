@@ -4,7 +4,7 @@
 {% endcomment %}
 {% assign basis = site.url | append: site.baseurl %}
 {% capture organisatie %}{"@type":"Organization","@id":"{{ basis }}/#art-by-jorieke","name":{{ site.title | jsonify }},"url":"{{ basis }}/","logo":"{{ '/assets/img/logo.png' | absolute_url }}","description":{{ site.description | strip | jsonify }},"email":{{ site.email | jsonify }},"telephone":{{ site.phone | remove: " " | jsonify }},"address":{"@type":"PostalAddress","addressLocality":"De Wilp","addressRegion":"Groningen","addressCountry":"NL"},"areaServed":"NL","sameAs":["https://www.instagram.com/{{ site.instagram }}/"],"founder":{"@id":"{{ basis }}/#jorieke"}}{% endcapture %}
-{% capture persoon %}{"@type":"Person","@id":"{{ basis }}/#jorieke","name":{{ site.author | jsonify }},"jobTitle":"Illustrator","url":"{{ '/over-mij/' | absolute_url }}","image":"{{ '/assets/img/over/jorieke-middel.jpg' | absolute_url }}","worksFor":{"@id":"{{ basis }}/#art-by-jorieke"},"knowsAbout":["Aquarel","Illustratie","Hoogsensitiviteit"],"sameAs":["https://www.instagram.com/{{ site.instagram }}/"]}{% endcapture %}
+{% capture persoon %}{"@type":"Person","@id":"{{ basis }}/#jorieke","name":{{ site.author | jsonify }},"jobTitle":"Illustrator","url":"{{ '/over-mij/' | absolute_url }}","image":"{{ '/assets/img/over/jorieke-middel.jpg' | absolute_url }}","worksFor":{"@id":"{{ basis }}/#art-by-jorieke"},"knowsAbout":["Aquarel","Illustratie","Hoogsensitiviteit"],"sameAs":["https://www.instagram.com/{{ site.instagram }}/","https://www.linkedin.com/in/{{ site.linkedin }}/"]}{% endcapture %}
 
 {% if page.url == "/" %}
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{{ organisatie }},{{ persoon }}]}</script>
