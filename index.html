@@ -15,7 +15,7 @@ body_class: home
     <div class="hero__text">
       <p class="script hero__hello">Kunst met een verhaal</p>
       <h1>Ik maak kunst die je raakt <span class="script hero__script">en een plekje krijgt in je hart.</span></h1>
-      <p class="hero__intro">Aquarel-illustraties die beginnen bij een gevoel. Sprookjesachtig, soms een beetje donker, altijd met een kern van troost. Voor dromers, HSP'ers en iedereen die schoonheid ziet in kleine, stille momenten.</p>
+      <p class="hero__intro">Aquarel-illustraties die beginnen bij een gevoel. Sprookjesachtig, soms een beetje donker, altijd <strong>met een kern van troost</strong>. Voor dromers, HSP'ers en iedereen die schoonheid ziet in kleine, stille momenten.</p>
       <div class="button-row">
         <a class="button" href="{{ '/portfolio/' | relative_url }}">Bekijk mijn werk <span aria-hidden="true">&rarr;</span></a>
         <a class="button button--ghost" href="{% include etsy-url.html %}">{% if site.etsy_url == "" %}Naar de shop{% else %}Naar de Etsy-shop{% endif %}</a>
@@ -39,7 +39,7 @@ body_class: home
       <div class="hello-card__img"><img src="{{ '/assets/img/over/jorieke-klein.jpg' | relative_url }}" alt="Jorieke de Jong" loading="lazy" width="560" height="517"></div>
       <div>
         <h2>Hoi, ik ben Jorieke {% include leaf.html class="inline-leaf" %}</h2>
-        <p>Hoogsensitief, ADD en hoogbegaafd: mijn brein staat eigenlijk nooit stil. Ik vertaal emoties naar het doek, van donker naar licht, van chaos naar kalmte. Gelukkig ziet het er ook nog mooi uit.</p>
+        <p>Hoogsensitief, ADD en hoogbegaafd: mijn brein staat eigenlijk nooit stil. Ik vertaal emoties naar het doek, <strong>van donker naar licht, van chaos naar kalmte</strong>. Gelukkig ziet het er ook nog mooi uit.</p>
         <a class="button button--small button--terra" href="{{ '/over-mij/' | relative_url }}">Meer over mij</a>
       </div>
     </div>
@@ -97,7 +97,7 @@ body_class: home
   {% include edge.html variant=2 %}
   <div class="container">
     <h2 class="center">{% include leaf.html class="inline-leaf flip" %} Maatwerk, zo werkt het {% include leaf.html class="inline-leaf" %}</h2>
-    <p class="center process__intro">Kaarten op maat, boekillustraties, muurschilderingen of jouw eigen idee in beeld. Persoonlijk en met de hand gemaakt, ik maak het in mijn eigen stijl: ergens tussen folklore en dromenland. Met een vos erin als het even kan.</p>
+    <p class="center process__intro"><strong>Kaarten op maat, boekillustraties, muurschilderingen</strong> of jouw eigen idee in beeld. Persoonlijk en met de hand gemaakt, ik maak het in mijn eigen stijl: ergens tussen folklore en dromenland. Met een vos erin als het even kan.</p>
     <ol class="steps">
       {% for s in site.data.proces %}
         <li class="step">
@@ -119,7 +119,7 @@ body_class: home
     <div class="shop-teaser__intro">
       <h2>Kleine dingen voor jouw wereld</h2>
       {% include leaf.html class="title-leaf" %}
-      <p>Aquarel kunstprints en kaarten. Te koop in mijn Etsy-shop, en aan <a href="{{ '/markten/' | relative_url }}">mijn kraam</a>.</p>
+      <p><strong>Aquarel kunstprints en kaarten</strong>. Te koop in mijn Etsy-shop, en aan <a href="{{ '/markten/' | relative_url }}">mijn kraam</a>.</p>
       <a class="button button--terra" href="{% include etsy-url.html %}">Bezoek de shop</a>
     </div>
     <div class="product-row">
@@ -135,7 +135,7 @@ body_class: home
   <div class="container">
     <p class="script center">Uit het atelier</p>
     <h2 class="center">Verhalen & inspiratie</h2>
-    <p class="center journal__intro">Voor iedereen die te veel voelt en te veel denkt. Blogs over creativiteit, sensitiviteit en hoe je daar gewoon mee leeft.</p>
+    <p class="center journal__intro">Voor iedereen die <strong>te veel voelt en te veel denkt</strong>. Blogs over creativiteit, sensitiviteit en hoe je daar gewoon mee leeft.</p>
     <div class="post-grid">
       {% for post in site.posts limit:3 %}{% include post-card.html post=post intro=true %}{% endfor %}
     </div>
