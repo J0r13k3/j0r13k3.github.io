@@ -1,6 +1,8 @@
 ---
 title: "De vos die haar droeg"
-description: "De vos die haar droeg: aquarel-illustratie met een verhaal van Art by Jorieke. Er was eens een vrouw die alles voelde."
+seo_titel: "De vos die haar droeg: aquarel van een vos"
+description: "Aquarel-illustratie van een vos die een slapende vrouw door een roze bos draagt. Een verhaal over grenzen, loslaten en jezelf laten dragen."
+image_alt: "Aquarel van een rode vos die een slapende vrouw met paarse haren door een roze bos vol lichtjes draagt"
 categorie: Verhalen
 jaar: 2026
 order: 8

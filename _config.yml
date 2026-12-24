@@ -60,6 +60,10 @@ footer_navigation:
     url: /portfolio/
   - title: Maatwerk
     url: /maatwerk/
+  - title: Geboortekaartje op maat
+    url: /maatwerk/geboortekaartje/
+  - title: Muurschildering
+    url: /maatwerk/muurschildering/
   - title: Shop
     url: /shop/
   - title: Markten
@@ -113,6 +117,7 @@ exclude:
   - banner
   - flyer
   - drieluik-coaching
+  - linkedin
   - nieuwsbrief-mail
 
 # Doorverwijzingen vanaf de oude Shopify-adressen

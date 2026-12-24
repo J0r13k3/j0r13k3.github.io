@@ -1,0 +1,13 @@
+---
+layout: null
+sitemap: false
+---
+{%- comment -%} Vertelt Google Afbeeldingen welke illustraties bij welke pagina horen. Vult zichzelf. {%- endcomment -%}
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+{%- for w in site.werk %}
+  <url><loc>{{ w.url | absolute_url }}</loc><image:image><image:loc>{{ w.image | absolute_url }}</image:loc></image:image></url>
+{%- endfor %}
+  <url><loc>{{ '/shop/' | absolute_url }}</loc>{% for p in site.data.producten %}<image:image><image:loc>{{ p.foto | absolute_url }}</image:loc></image:image>{% endfor %}</url>
+  <url><loc>{{ '/maatwerk/' | absolute_url }}</loc>{% for f in site.static_files %}{% if f.path contains '/assets/img/maatwerk/' %}{% unless f.path contains '/klein/' or f.path contains '/middel/' %}<image:image><image:loc>{{ f.path | absolute_url }}</image:loc></image:image>{% endunless %}{% endif %}{% endfor %}</url>
+</urlset>

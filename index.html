@@ -3,6 +3,7 @@ layout: default
 title: Aquarel-illustraties met een verhaal
 seo_titel: "Art by Jorieke | Illustrator in Groningen, aquarel & maatwerk"
 body_class: home
+description: "Aquarel-illustraties met een verhaal van illustrator Jorieke de Jong uit Groningen. Kunstprints, kaarten, geboortekaartjes en muurschilderingen op maat."
 ---
 
 <!-- Hero -->
@@ -15,7 +16,7 @@ body_class: home
     <div class="hero__text">
       <p class="script hero__hello">Kunst met een verhaal</p>
       <h1>Ik maak kunst die je raakt <span class="script hero__script">en een plekje krijgt in je hart.</span></h1>
-      <p class="hero__intro">Aquarel-illustraties die beginnen bij een gevoel. Sprookjesachtig, soms een beetje donker, altijd <strong>met een kern van troost</strong>. Voor dromers, HSP'ers en iedereen die schoonheid ziet in kleine, stille momenten.</p>
+      <p class="hero__intro">Ik ben Jorieke, <strong>illustrator uit Groningen</strong>. Mijn aquarel-illustraties beginnen bij een gevoel. Sprookjesachtig, soms een beetje donker, altijd <strong>met een kern van troost</strong>. Voor dromers, HSP'ers en iedereen die schoonheid ziet in kleine, stille momenten.</p>
       <div class="button-row">
         <a class="button" href="{{ '/portfolio/' | relative_url }}">Bekijk mijn werk <span aria-hidden="true">&rarr;</span></a>
         <a class="button button--ghost" href="{% include etsy-url.html %}">{% if site.etsy_url == "" %}Naar de shop{% else %}Naar de Etsy-shop{% endif %}</a>
@@ -97,7 +98,7 @@ body_class: home
   {% include edge.html variant=2 %}
   <div class="container">
     <h2 class="center">{% include leaf.html class="inline-leaf flip" %} Maatwerk, zo werkt het {% include leaf.html class="inline-leaf" %}</h2>
-    <p class="center process__intro"><strong>Kaarten op maat, boekillustraties, muurschilderingen</strong> of jouw eigen idee in beeld. Persoonlijk en met de hand gemaakt, ik maak het in mijn eigen stijl: ergens tussen folklore en dromenland. Met een vos erin als het even kan.</p>
+    <p class="center process__intro"><a href="{{ '/maatwerk/geboortekaartje/' | relative_url }}">Geboortekaartjes op maat</a>, boekillustraties, <a href="{{ '/maatwerk/muurschildering/' | relative_url }}">muurschilderingen</a> of jouw eigen idee in beeld. Persoonlijk en met de hand gemaakt, ik maak het in mijn eigen stijl: ergens tussen folklore en dromenland. Met een vos erin als het even kan.</p>
     <ol class="steps">
       {% for s in site.data.proces %}
         <li class="step">

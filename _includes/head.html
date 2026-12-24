@@ -11,9 +11,11 @@
   {% capture seo_tag %}{% seo title=false %}{% endcapture %}
   {% if page.collection == "werk" %}{% assign seo_tag = seo_tag | split: '<script type="application/ld+json">' | first %}{% endif %}
   {{ seo_tag }}
+  <meta name="robots" content="{% if page.url == '/404.html' %}noindex{% else %}index, follow, max-image-preview:large, max-snippet:-1{% endif %}">
   {% include schema.html %}
   {% feed_meta %}
   <link rel="icon" href="{{ '/assets/img/favicon.svg' | relative_url }}" type="image/svg+xml">
+  {% if page.url == "/" %}<link rel="preload" as="image" href="{{ '/assets/img/werk/vos-met-negen-staarten-hero.jpg' | relative_url }}" fetchpriority="high">{% endif %}
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   {% comment %} Lettertypes laden zonder de pagina op te houden {% endcomment %}

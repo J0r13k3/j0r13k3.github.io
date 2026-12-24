@@ -1,6 +1,8 @@
 ---
 title: "Het witte hert van het treurwilgenbos"
-description: "Het witte hert van het treurwilgenbos: aquarel-illustratie met een verhaal van Art by Jorieke."
+seo_titel: "Het witte hert: aquarel over verdriet en troost"
+description: "Aquarel-illustratie van een vrouw met een bol van licht onder twee treurwilgen, met een verhaal over verdriet, troost en een wit hert."
+image_alt: "Aquarel van een vrouw met een bol van licht aan het water, onder twee treurwilgen vol lichtjes en een doorschijnend wit hert"
 categorie: Verhalen
 jaar: 2026
 order: 1

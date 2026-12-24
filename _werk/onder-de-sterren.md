@@ -1,6 +1,8 @@
 ---
 title: "Onder de Sterren"
-description: "Onder de Sterren: aquarel-illustratie met een verhaal van Art by Jorieke. Een meisje en een vos, samen onder een zachte sterrenhemel."
+seo_titel: "Onder de Sterren: kunstprint meisje en vos"
+description: "Aquarel kunstprint van een meisje en een vos onder een paarse sterrenhemel. 30 × 42 cm, gedrukt op Fedrigoni Tintoretto Gesso papier van 350 gram."
+image_alt: "Aquarel van een meisje met rode haren en een vos, samen onder een paarse sterrenhemel bij een rode boom"
 categorie: Kunstprints
 order: 20
 jaar: 2025

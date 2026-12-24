@@ -1,6 +1,8 @@
 ---
 title: "Waar de vos gaat slapen"
-description: "Waar de vos gaat slapen: aquarel-illustratie met een verhaal van Art by Jorieke. In het oude bos aan de zee leefde een vos."
+seo_titel: "Waar de vos gaat slapen: aquarel over afscheid"
+description: "Aquarel-illustratie van een vos die zich opkrult tussen oude boomwortels aan zee. Een troostend verhaal over ouder worden en afscheid nemen."
+image_alt: "Aquarel van een kleine vos die opgekruld ligt in een herfstbos aan zee, bij een oude blauwe boom met grote wortels"
 categorie: Verhalen
 jaar: 2026
 order: 7

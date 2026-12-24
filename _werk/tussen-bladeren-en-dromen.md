@@ -1,6 +1,8 @@
 ---
 title: "Tussen Bladeren en Dromen"
-description: "Tussen Bladeren en Dromen: aquarel-illustratie met een verhaal van Art by Jorieke. Diep in het bos ligt een konijn te slapen, opgerold tussen bladeren en…"
+seo_titel: "Tussen Bladeren en Dromen: kunstprint konijn"
+description: "Aquarel kunstprint van een slapend wit konijn in een stil, groen bos. 30 × 42 cm, gedrukt op Fedrigoni Tintoretto Gesso papier van 350 gram."
+image_alt: "Aquarel van een wit konijn dat opgerold ligt te slapen tussen de bladeren in een groen bos"
 categorie: Kunstprints
 order: 21
 jaar: 2025

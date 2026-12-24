@@ -1,3 +1,7 @@
+/* Vervangletters met dezelfde breedte, zodat de tekst niet verspringt als de echte letters laden */
+@font-face { font-family: "Cormorant vervang"; src: local("Georgia"); size-adjust: 76.2%; ascent-override: 121%; descent-override: 38%; line-gap-override: 0%; }
+@font-face { font-family: "Cormorant vervang"; font-style: italic; src: local("Georgia Italic"), local("Georgia"); size-adjust: 68.1%; ascent-override: 135%; descent-override: 42.6%; line-gap-override: 0%; }
+@font-face { font-family: "Montserrat vervang"; src: local("Arial"); size-adjust: 113%; ascent-override: 85.8%; descent-override: 22%; line-gap-override: 0%; }
 /* =========================================================
    Art by Jorieke
    Kleuren en lettertypes staan hieronder bij :root.
@@ -21,9 +25,9 @@
   --line: rgba(46, 38, 32, 0.14);
 
   /* Lettertypes uit het logo: Montserrat (ART) en Cormorant Garamond (by Jorieke) */
-  --font-display: "Cormorant Garamond", Garamond, Georgia, serif;
-  --font-body: "Montserrat", system-ui, sans-serif;
-  --font-script: "Cormorant Garamond", Garamond, Georgia, serif;
+  --font-display: "Cormorant Garamond", "Cormorant vervang", Garamond, Georgia, serif;
+  --font-body: "Montserrat", "Montserrat vervang", system-ui, sans-serif;
+  --font-script: "Cormorant Garamond", "Cormorant vervang", Garamond, Georgia, serif;
   --brown: #5b4334;
 
   --container: 1180px;
@@ -1196,3 +1200,8 @@ details.woorden[open] > summary::after { transform: rotate(-135deg) translateY(-
 .leestijd svg { width: 1.1em; height: 1.1em; color: var(--terra); }
 .post-hero .title-leaf { margin-inline: auto; }
 @media (min-width: 561px) { .klanten__grid .klant--jij { grid-column: span 2; } }
+
+/* Pagina's Geboortekaartje op maat en Muurschildering */
+.maat-duo { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 2.5rem; max-width: 980px; margin: 2rem auto 0; align-items: start; }
+.process__intro a { color: inherit; font-weight: 700; text-underline-offset: 3px; }
+.faq .title-leaf { display: block; margin-inline: auto; }

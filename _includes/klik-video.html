@@ -5,7 +5,7 @@
 <div class="klik-video" data-klik-video>
   <video muted loop playsinline preload="none" poster="{{ include.poster | relative_url }}" aria-label="Bewegende versie van {{ include.titel }}">
     <source src="{{ include.video | relative_url }}" type="video/mp4">
-    <img src="{{ include.poster | relative_url }}" alt="{{ include.alt | default: include.titel }}">
+    <img src="{{ include.poster | relative_url }}" alt="{{ include.alt | default: include.titel | escape }}">
   </video>
   <button class="klik-video__knop" type="button" data-klik-knop aria-label="Laat {{ include.titel }} bewegen" aria-pressed="false">
     <span class="klik-video__badge">

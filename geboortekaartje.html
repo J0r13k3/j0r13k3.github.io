@@ -1,0 +1,86 @@
+---
+layout: default
+title: Geboortekaartje op maat
+seo_titel: "Geboortekaartje op maat laten maken"
+description: "Een uniek geboortekaartje op maat laten maken? Handgeschilderd in dromerige aquarelstijl, met dieren, bossen en jullie eigen verhaal. Illustrator uit Groningen."
+permalink: /maatwerk/geboortekaartje/
+image: /assets/img/maatwerk/geboortekaartje-herfstbos-binnenkant.jpg
+dienst: Geboortekaartje op maat
+vragen:
+  - vraag: "Wat kost een geboortekaartje op maat?"
+    antwoord: "Ik werk voor <strong>€ 70 per uur, inclusief btw</strong>. De totale prijs hangt af van hoe groot en hoe gedetailleerd het wordt. Na ons kennismakingsgesprek krijg je een duidelijke prijsopgave, zodat je vooraf weet waar je aan toe bent. Om te starten vraag ik 50% aanbetaling."
+  - vraag: "Hoe kan ik het ontwerp nog aanpassen?"
+    antwoord: "Er zijn <strong>1 tot 2 revisierondes</strong> inbegrepen. Zo stemmen we het kaartje samen af tot het klopt. Extra aanpassingen daarna reken ik op uurbasis."
+  - vraag: "Wat krijg ik als het klaar is?"
+    antwoord: "Je ontvangt de illustratie <strong>digitaal in hoge resolutie</strong>, klaar om te laten drukken."
+  - vraag: "Wanneer moet ik contact opnemen?"
+    antwoord: "Liefst zo vroeg mogelijk in de zwangerschap, dan is er rust om samen iets moois te maken. In het eerste gesprek bespreken we meteen de uitgerekende datum en de planning."
+  - vraag: "Maak je ook andere kaarten op maat?"
+    antwoord: "Ja, ook <strong>trouwkaarten, rouwkaarten en uitnodigingen</strong>. Op de pagina Maatwerk zie je er een paar voorbeelden van."
+---
+{% include page-hero.html kicker="Voor een nieuw klein mens" title="Geboortekaartje op maat" intro="Een geboortekaartje dat net zo bijzonder is als dit moment: zacht, dromerig en helemaal van jullie." %}
+
+<section class="section" style="padding-top:1rem">
+  <div class="container narrow">
+    <h2>Een kaartje met jullie eigen verhaal</h2>
+    <p>Misschien is er een dier dat bij jullie hoort. Een bos waar jullie graag wandelen, een land dat jullie hart heeft, of drie katten die straks hun mandje moeten delen. Ik maak er een <strong>illustratie op maat</strong> van, in mijn dromerige aquarelstijl, ergens tussen folklore en dromenland.</p>
+    <p>Je hoeft niet precies te weten wat je wilt. Vertel me wat jullie mooi vinden en wat dit kindje voor jullie betekent. Dan ga ik schetsen, en stemmen we het samen af tot het klopt.</p>
+  </div>
+</section>
+
+<section class="section voorbeelden" style="padding-top:0">
+  <div class="container">
+    <h2 class="center">Voorbeelden van geboortekaartjes</h2>
+    {% include leaf.html class="title-leaf" %}
+    <div class="maat-duo">
+      <figure class="voorbeeld">
+        <button class="zoomable voorbeeld__img" type="button" data-lb="geboorte" data-lb-src="{{ '/assets/img/maatwerk/geboortekaartje-herfstbos-reekalf.jpg' | relative_url }}" data-lb-title="Geboortekaartje met herfstbos en reekalf" aria-label="Vergroot foto: Geboortekaartje met herfstbos en reekalf">
+          <img src="{{ '/assets/img/maatwerk/middel/geboortekaartje-herfstbos-reekalf.jpg' | relative_url }}" alt="Handgemaakt geboortekaartje met een herfstbos in aquarel, waarin een reekalf over een slapende baby waakt" loading="lazy" width="938" height="1400">
+          <span class="zoomable__hint" aria-hidden="true">{% include icon.html name="zoom" %}</span>
+        </button>
+        <figcaption><h3>Herfstbos met reekalf</h3><p>Rode en gouden bomen, een nieuwsgierig eekhoorntje en een reekalf dat over een slapende baby waakt. Binnenin speelt een hele familie katten tussen de heuvels.</p></figcaption>
+      </figure>
+      <figure class="voorbeeld">
+        <button class="zoomable voorbeeld__img" type="button" data-lb="geboorte" data-lb-src="{{ '/assets/img/maatwerk/geboortekaartje-sem.jpg' | relative_url }}" data-lb-title="Geboortekaartje voor Sem" aria-label="Vergroot foto: Geboortekaartje voor Sem">
+          <img src="{{ '/assets/img/maatwerk/middel/geboortekaartje-sem.jpg' | relative_url }}" alt="Uniek geboortekaartje voor Sem met een kookaburra op een tak tussen eucalyptus, varens en gele bloemen" loading="lazy" width="1400" height="1400">
+          <span class="zoomable__hint" aria-hidden="true">{% include icon.html name="zoom" %}</span>
+        </button>
+        <figcaption><h3>Welkom, Sem</h3><p>Een kookaburra tussen eucalyptus, varens en zonnige gele bloemen. Zacht groen, met kleine gouden hartjes.</p></figcaption>
+      </figure>
+    </div>
+    <p class="center narrow" style="margin:2.5rem auto 0">Zoek je een kant-en-klare kaart voor een geboorte? In <a href="{{ '/shop/' | relative_url }}#kaarten">mijn shop</a> vind je onder andere <strong>Mama beer</strong> en <strong>Slapend konijn</strong>.</p>
+  </div>
+</section>
+
+<section class="section section--olive process">
+  {% include edge.html variant=2 %}
+  <div class="container">
+    <h2 class="center">Zo werkt het</h2>
+    <ol class="steps" style="margin-top:2.5rem">
+      {% for s in site.data.proces %}
+        <li class="step">
+          <span class="step__num">{{ forloop.index }}</span>
+          <span class="round-icon round-icon--paper">{% include icon.html name=s.icoon %}</span>
+          <h3>{{ s.titel }}</h3>
+          <p>{{ s.tekst }}</p>
+        </li>
+      {% endfor %}
+    </ol>
+  </div>
+  {% include edge.html variant=1 position="bottom" %}
+</section>
+
+<section class="section faq">
+  <div class="container narrow">
+    <h2 class="center">Veelgestelde vragen</h2>
+    {% include leaf.html class="title-leaf" %}
+    <div class="faq-group">
+      {% for q in page.vragen %}
+      <details><summary>{{ q.vraag }}</summary><p>{{ q.antwoord }}</p></details>
+      {% endfor %}
+    </div>
+    <p class="center" style="margin-top:2rem"><a class="link-more" href="{{ '/maatwerk/' | relative_url }}">&larr; Alles over maatwerk en eerdere opdrachten</a></p>
+  </div>
+</section>
+
+{% include cta.html title="Komt er een kleintje aan?" text="Gefeliciteerd! Vertel me over jullie idee, dan plannen we een gratis en vrijblijvend gesprek." %}

@@ -1,6 +1,8 @@
 ---
 title: "De draad naar binnen"
-description: "De draad naar binnen: aquarel-illustratie met een verhaal van Art by Jorieke. In een land waar de nachten paars kleurden en de sterren laag hingen, woonde…"
+seo_titel: "De draad naar binnen: aquarel over stilte"
+description: "Aquarel-illustratie van een mediterende vrouw onder de sterren, met een verhaal over een draadje dat naar binnen loopt. Voor wie veel voelt."
+image_alt: "Aquarel van een mediterende vrouw onder een sterrenhemel, met lange groene haren die als heuvels vol takjes uitwaaieren"
 categorie: Verhalen
 jaar: 2026
 order: 4

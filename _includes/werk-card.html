@@ -1,7 +1,7 @@
 {% assign w = include.werk %}
 <article class="werk-card" data-cat="{{ w.categorie | slugify }}">
   <a href="{{ w.url | relative_url }}">
-    <div class="werk-card__img"><img src="{{ w.thumb | relative_url }}" alt="{{ w.title }}, aquarel-illustratie" loading="lazy"{% if w.thumb_pos %} style="object-position: {{ w.thumb_pos }}"{% endif %}></div>
+    <div class="werk-card__img"><img src="{{ w.thumb | relative_url }}" alt="{{ w.image_alt | default: w.title | escape }}" loading="lazy"{% if w.thumb_pos %} style="object-position: {{ w.thumb_pos }}"{% endif %}></div>
     <h3>{{ w.title }}</h3>
     <p>{{ w.categorie }}{% if w.collectie %} · {{ w.collectie }}{% elsif w.jaar %} · {{ w.jaar }}{% endif %}</p>
   </a>

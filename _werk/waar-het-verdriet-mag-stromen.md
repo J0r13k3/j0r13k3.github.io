@@ -1,6 +1,8 @@
 ---
 title: "Waar het verdriet mag stromen"
-description: "Waar het verdriet mag stromen: aquarel-illustratie met een verhaal van Art by Jorieke. Er was eens een vosje dat haar geliefde verloor."
+seo_titel: "Waar het verdriet mag stromen: aquarel over rouw"
+description: "Aquarel-illustratie van een vosje aan een heldere beek in het bos, met een zacht verhaal over rouw, tranen en verdriet dat mag stromen."
+image_alt: "Aquarel van een opgekruld rood vosje aan een blauwe beek in een lichtgroen bos"
 categorie: Verhalen
 order: 9
 jaar: 2025

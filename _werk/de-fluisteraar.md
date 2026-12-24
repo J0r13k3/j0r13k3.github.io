@@ -1,6 +1,8 @@
 ---
 title: "De Fluisteraar"
-description: "De Fluisteraar: aquarel-illustratie met een verhaal van Art by Jorieke. Toen ze werd geboren, kreeg ze een gouden kom."
+seo_titel: "De Fluisteraar: aquarel met een verhaal"
+description: "Aquarel-illustratie van een vrouw bij een bosmeer in de avondzon, met een verhaal over de stem die zegt dat je niet genoeg bent."
+image_alt: "Aquarel van een vrouw in een bosmeer bij zonsondergang, tussen hoge oranje en paarse bomen"
 categorie: Verhalen
 jaar: 2026
 order: 6

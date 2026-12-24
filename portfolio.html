@@ -2,10 +2,11 @@
 layout: default
 title: Portfolio
 seo_titel: "Portfolio aquarel-illustraties"
-description: Aquarel-illustraties met een verhaal. Sprookjesachtig, soms een beetje donker, altijd met een kern van troost.
+description: "Bekijk de aquarel-illustraties van Jorieke de Jong: vossen, bossen en sterrenhemels, elk met een eigen verhaal. Sprookjesachtig, met een kern van troost."
 permalink: /portfolio/
+image: "/assets/img/werk/de-vos-die-haar-droeg.jpg"
 ---
-{% include page-hero.html kicker="Portfolio" title="Kunst met een verhaal" intro="Elke illustratie die ik maak, begint bij een gevoel. Soms is dat verdriet, soms verlangen, soms juist dat zachte moment waarop alles even stil wordt. Ik schilder wat ik voel, en daarna komen de woorden vanzelf." %}
+{% include page-hero.html kicker="Aquarel-illustraties" title="Kunst met een verhaal" intro="Elke illustratie die ik maak, begint bij een gevoel. Soms is dat verdriet, soms verlangen, soms juist dat zachte moment waarop alles even stil wordt. Ik schilder wat ik voel, en daarna komen de woorden vanzelf." %}
 
 <section class="section" style="padding-top:1rem">
   <div class="container narrow center">
@@ -44,7 +45,7 @@ permalink: /portfolio/
       <a class="klant" href="{{ '/maatwerk/' | relative_url }}#voorbeeld-{{ k.voorbeeld }}">
         <span class="klant__tekst">
           <span class="klant__kop">
-            <img src="{{ '/assets/img/maatwerk/' | append: k.foto | relative_url }}" alt="{{ k.soort }} voor {{ k.naam }}" loading="lazy" width="76" height="76">
+            <img src="{{ '/assets/img/maatwerk/klein/' | append: k.foto | relative_url }}" alt="{{ k.soort }} voor {{ k.naam }}" loading="lazy" width="76" height="76">
             <span><span class="klant__soort">{{ k.soort }}</span><strong class="klant__naam">{{ k.naam }}</strong></span>
           </span>
           <span>{{ k.tekst }}</span>

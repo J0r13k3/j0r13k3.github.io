@@ -1,6 +1,8 @@
 ---
 title: "De vos met negen staarten"
-description: "De vos met negen staarten: aquarel-illustratie met een verhaal van Art by Jorieke. Ze zeggen dat een vos elke honderd jaar een staart krijgt."
+seo_titel: "De vos met negen staarten: Japanse kitsune"
+description: "Illustratie van een witte vos met negen staarten, de kitsune uit Japanse verhalen, onder een roze kersenboom. Met een verhaal over geven en grenzen."
+image_alt: "Witte vos met negen staarten op een heuvel onder een roze kersenboom, met een volle maan en Japanse pagodes"
 categorie: Verhalen
 jaar: 2026
 order: 2
