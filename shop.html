@@ -2,7 +2,7 @@
 layout: default
 title: "Shop: aquarel kunstprints en kaarten"
 seo_titel: "Aquarel kunstprints en kaarten kopen"
-description: "Aquarel kunstprints van € 35 en kaarten van € 3,95, gedrukt op luxe Italiaans aquarelpapier. Met vossen, konijnen en dromerige bossen. Bestel via Etsy."
+description: "Aquarel kunstprints van € 35 en kaarten van € 3,95, gedrukt op luxe Italiaans aquarelpapier. Ook originele schilderijen te koop."
 permalink: /shop/
 categorieen:
   - naam: Kunstprints
@@ -38,6 +38,7 @@ image: "/assets/img/prints/onder-de-sterren.jpg"
 <nav class="shop-nav" aria-label="Categorieën">
   <ul>
     {% for c in page.categorieen %}<li><a href="#{{ c.naam | slugify }}">{{ c.naam }}</a></li>{% endfor %}
+    <li><a href="#originelen">Originelen</a></li>
   </ul>
 </nav>
 
@@ -74,6 +75,16 @@ image: "/assets/img/prints/onder-de-sterren.jpg"
     </section>
     {% endif %}
   {% endfor %}
+  <section class="shop-cat" id="originelen">
+    <div class="shop-origineel">
+      <div>
+        <p class="script shop-cat__kop">Er is er maar één van</p>
+        <h2>Originele schilderijen</h2>
+        <p>Ook mijn <strong>originele schilderijen</strong> zijn te koop, <strong>ingelijst met passe-partout of op canvas</strong>. Vraag naar de mogelijkheden.</p>
+      </div>
+      <a class="button button--terra" href="{{ '/contact/' | relative_url }}">Stuur me een bericht</a>
+    </div>
+  </section>
   <p class="center" style="margin:3rem 0 4rem">Vragen over verzenden, papier of cadeauverpakking? Kijk bij de <a href="{{ '/veelgestelde-vragen/' | relative_url }}">veelgestelde vragen</a>.</p>
 </div>
 
