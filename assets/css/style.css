@@ -1089,7 +1089,7 @@ details.woorden[open] > summary::after { transform: rotate(-135deg) translateY(-
 /* Kraampagina voor marktorganisatoren */
 .kraam__hoofdfoto { display: block; padding: 0; border: 0; border-radius: var(--radius); overflow: hidden; box-shadow: 0 30px 60px -30px rgba(31,71,68,.6); cursor: zoom-in; }
 .kraam__hoofdfoto img { display: block; width: 100%; height: auto; }
-.kraam-aanbod .title-leaf, .kraam-beeld .title-leaf, .kraam-waarom .title-leaf { margin-inline: auto; }
+.kraam-aanbod .title-leaf, .kraam-beeld .title-leaf { margin-inline: auto; }
 .kraam__intro { max-width: 40rem; margin: 1.4rem auto 2.2rem; text-align: center; font-size: 1.08rem; }
 .kraam__groepen { grid-template-columns: repeat(3, 1fr); }
 .kraam__mini { display: grid; grid-template-columns: repeat(6, 1fr); gap: .5rem; margin: .8rem 0 1rem; }
@@ -1104,17 +1104,14 @@ details.woorden[open] > summary::after { transform: rotate(-135deg) translateY(-
 .kraam__lijst li { margin-bottom: .45rem; }
 .kraam__nieuw { max-width: 40rem; margin: 2rem auto 0; text-align: center; font-style: italic; color: var(--ink-soft); }
 .kraam__nieuw svg { width: 1em; height: 1em; vertical-align: -.1em; color: var(--terra); }
-.kraam__beeld { display: grid; grid-template-columns: 1fr 1.5fr; gap: 2rem; margin-top: 2.2rem; align-items: start; }
-.kraam__video { margin: 0; position: sticky; top: 6rem; }
+.kraam__beeld { display: grid; grid-template-columns: 1fr 2fr; gap: 1.4rem; max-width: 960px; margin: 2.2rem auto 0; align-items: start; }
+.kraam__video { margin: 0; }
 .kraam__video video { display: block; width: 100%; aspect-ratio: 9 / 16; object-fit: cover; border-radius: var(--radius); background: #111; box-shadow: 0 30px 60px -30px rgba(31,71,68,.6); }
 .kraam__video figcaption { margin-top: .7rem; text-align: center; font-size: .9rem; color: var(--ink-soft); }
-.kraam__galerij { display: grid; grid-template-columns: repeat(2, 1fr); gap: .8rem; }
+.kraam__galerij { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.4rem; }
 .kraam__galerij button { padding: 0; border: 0; border-radius: 12px; overflow: hidden; aspect-ratio: 3 / 4; cursor: zoom-in; box-shadow: 0 14px 30px -20px rgba(31,71,68,.6); }
 .kraam__galerij img { display: block; width: 100%; height: 100%; object-fit: cover; transition: transform .4s ease; }
 .kraam__galerij button:hover img, .kraam__galerij button:focus-visible img { transform: scale(1.04); }
-.kraam__punten { list-style: none; padding: 0; margin: 2rem 0 0; }
-.kraam__punten li { position: relative; padding: 0 0 0 1.8rem; margin-bottom: 1.1rem; }
-.kraam__punten li::before { content: "\2726"; position: absolute; left: 0; top: .1rem; color: var(--terra); }
 .kraam__knoppen { display: flex; flex-wrap: wrap; gap: .8rem; justify-content: center; }
 @media (max-width: 900px) {
   .kraam__groepen { grid-template-columns: 1fr; }
@@ -1205,3 +1202,21 @@ details.woorden[open] > summary::after { transform: rotate(-135deg) translateY(-
 .maat-duo { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 2.5rem; max-width: 980px; margin: 2rem auto 0; align-items: start; }
 .process__intro a { color: inherit; font-weight: 700; text-underline-offset: 3px; }
 .faq .title-leaf { display: block; margin-inline: auto; }
+
+/* Kraampagina: "Dit breng ik mee naar jouw markt" */
+.kraam__start { display: flex; flex-wrap: wrap; align-items: center; gap: .8rem 1.4rem; margin-top: 1.4rem; }
+.kraam-waarom .script, .kraam-waarom .title-leaf { color: var(--peach); }
+.kraam__galerij button { aspect-ratio: 9 / 16; border-radius: var(--radius); }
+.kraam-waarom__vlak { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.7fr); gap: 3.5rem; align-items: center; }
+.kraam-waarom__foto { width: 100%; aspect-ratio: 3 / 4; object-fit: cover; object-position: 55% 40%; border-radius: var(--radius); box-shadow: 0 26px 50px -30px rgba(0,0,0,.7); }
+.kraam-waarom__lijst { list-style: none; margin: 1.4rem 0 0; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 1.6rem 2.4rem; }
+.kraam-waarom__lijst li:last-child { grid-column: 1 / -1; }
+.kraam-waarom__lijst h3 { margin: 0 0 .3rem; font-size: 1.35rem; color: var(--peach); }
+.kraam-waarom__lijst p { margin: 0; }
+@media (max-width: 900px) {
+  .kraam__galerij { gap: .8rem; max-width: 520px; margin-inline: auto; width: 100%; }
+  .kraam__galerij button { aspect-ratio: 3 / 4; }
+  .kraam-waarom__vlak { grid-template-columns: 1fr; gap: 2rem; }
+  .kraam-waarom__foto { width: 200px; aspect-ratio: 1; border-radius: 50%; margin-inline: auto; }
+}
+@media (max-width: 600px) { .kraam-waarom__lijst { grid-template-columns: 1fr; } }
