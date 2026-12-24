@@ -7,11 +7,6 @@
   tekst: Een eland in het bos op de toiletdeuren, en illustraties bij de attracties.
   foto: toiletdeuren-ontwerp-bos.jpg
   voorbeeld: toiletdeuren
-- naam: Basisschool De Steltloper
-  soort: Muurschildering
-  tekst: Vier vrolijke vriendjes op een schommel in de schoolgarderobe.
-  foto: muurschildering-school-garderobe.jpg
-  voorbeeld: muurschildering
 - naam: Fernanda Sucharski Matzenbacher
   soort: Boekomslag
   tekst: De omslag voor de roman O dia em que a morte morreu de confusão.
@@ -22,3 +17,8 @@
   tekst: Een logo met een theeketeltje.
   foto: logo-kettle-cafe.jpg
   voorbeeld: logos
+- naam: Basisschool De Steltloper
+  soort: Muurschildering
+  tekst: Vier vrolijke vriendjes op een schommel in de schoolgarderobe.
+  foto: muurschildering-school-garderobe.jpg
+  voorbeeld: muurschildering
