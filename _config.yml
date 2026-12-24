@@ -66,6 +66,8 @@ footer_navigation:
     url: /shop/
   - title: Markten
     url: /markten/
+  - title: Mijn kraam
+    url: /markten/mijn-kraam/
   - title: Blog
     url: /blog/
   - title: Veelgestelde vragen

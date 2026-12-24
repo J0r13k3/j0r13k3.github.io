@@ -47,17 +47,23 @@ image: "/assets/img/kraam/kraam-overzicht.jpg"
   </div>
 </section>
 
-<section class="section section--paper2">
+<section class="section section--forest kraam-licht">
   {% include edge.html variant=2 %}
-  <div class="container narrow center">
-    <p class="script">Organiseer je zelf een markt of expositie?</p>
-    <h2>Nodig me uit</h2>
-    <p>Organiseer je een <strong>creatieve markt, fair of open atelier</strong>, of zoek je <strong>kunst voor een expositie</strong>? Past mijn werk erbij, dan kom ik graag langs.</p>
-    <div class="kraam__knoppen">
-      <a class="button button--terra" href="{{ '/contact/' | relative_url }}">Neem contact op</a>
-      <a class="button button--ghost" href="{{ '/markten/mijn-kraam/' | relative_url }}">Bekijk mijn kraam</a>
+  <div class="container kraam-licht__vlak">
+    <a class="kraam-licht__foto" href="{{ '/markten/mijn-kraam/' | relative_url }}" aria-label="Bekijk mijn kraam">
+      <img src="{{ '/assets/img/kraam/kraam-overzicht-kaart.jpg' | relative_url }}" alt="De kraam van Art by Jorieke op een kerstmarkt, vol lichtjes, kunstkaarten en cadeautjes" loading="lazy" width="1000" height="750">
+    </a>
+    <div>
+      <p class="script">Organiseer je zelf een markt of expositie?</p>
+      <h2>Nodig me uit</h2>
+      <p>Organiseer je een <strong>creatieve markt, fair of open atelier</strong>, of zoek je <strong>kunst voor een expositie</strong>? Past mijn werk erbij, dan kom ik graag langs.</p>
+      <div class="kraam-licht__knoppen">
+        <a class="button button--terra" href="{{ '/markten/mijn-kraam/' | relative_url }}">Bekijk mijn kraam</a>
+        <a class="button button--paper" href="{{ '/contact/' | relative_url }}">Neem contact op</a>
+      </div>
     </div>
   </div>
+  {% include edge.html variant=1 position="bottom" %}
 </section>
 
 {% assign terug = markten | reverse %}
