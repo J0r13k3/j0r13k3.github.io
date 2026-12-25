@@ -3,8 +3,8 @@
 # Heb je een reactie van een klant? Voeg dan een regel toe, dan verschijnt die op het kaartje:
 #   reactie: "Wat de klant schreef"
 - naam: Sanjessafari
-  soort: Wandontwerp en illustraties
-  tekst: Een eland in het bos op de toiletdeuren, en illustraties bij de attracties.
+  soort: Wandontwerp
+  tekst: Een eland in het bos op de toiletdeuren.
   foto: toiletdeuren-ontwerp-bos.jpg
   voorbeeld: toiletdeuren
 - naam: Fernanda Sucharski Matzenbacher
@@ -12,11 +12,6 @@
   tekst: De omslag voor de roman O dia em que a morte morreu de confusão.
   foto: boekomslag-o-dia-em-que-a-morte.jpg
   voorbeeld: o-dia
-- naam: Kettle Café
-  soort: Logo-ontwerp
-  tekst: Een logo met een theeketeltje.
-  foto: logo-kettle-cafe.jpg
-  voorbeeld: logos
 - naam: Basisschool De Steltloper
   soort: Muurschildering
   tekst: Vier vrolijke vriendjes op een schommel in de schoolgarderobe.
