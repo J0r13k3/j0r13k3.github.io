@@ -32,6 +32,7 @@ formspree_id: ""
 # Geen embedcode? Vul dan bij mailerlite_formulier_url de link naar je MailerLite-formulierpagina in;
 # de site toont dan een knop daarnaartoe.
 nieuwsbrief: true
+nieuwsbrief_cadeau: true   # false = de fact sheet als welkomstcadeau niet noemen op de site
 mailerlite_formulier_url: ""
 
 # Menu

@@ -10,14 +10,18 @@
 {% if heeft_embed or site.mailerlite_formulier_url != "" %}
 <div class="letter{% if include.compact %} letter--compact{% endif %}">
   {% unless include.compact %}
+  {% if site.nieuwsbrief_cadeau %}
+  <img class="letter__vel" src="{{ '/assets/img/nieuwsbrief/fact-sheet-hsp.jpg' | relative_url }}" alt="Getekende fact sheet over hoogsensitiviteit door Jorieke de Jong" loading="lazy" width="537" height="760">
+  {% else %}
   <div class="letter__stamp" aria-hidden="true">
     <img src="{{ '/assets/img/werk/het-witte-hert-klein.jpg' | relative_url }}" alt="Het witte hert van het treurwilgenbos, aquarel-illustratie van Art by Jorieke" loading="lazy">
   </div>
+  {% endif %}
   {% endunless %}
   <div class="letter__body">
     <p class="script">Post uit het atelier</p>
-    <h2>Blijf op de hoogte</h2>
-    <p>{{ include.tekst | default: "Ontvang af en toe een brief in je inbox, met nieuwe prints, de verhalen achter mijn illustraties en de markten waar je me kunt vinden." }}</p>
+    <h2>{% if site.nieuwsbrief_cadeau %}Een getekend cadeautje in je inbox{% else %}Blijf op de hoogte{% endif %}</h2>
+    <p>{{ include.tekst | default: "Ontvang af en toe een brief in je inbox, met nieuwe prints, de verhalen achter mijn illustraties en de markten waar je me kunt vinden." }}{% if site.nieuwsbrief_cadeau %} Als welkom krijg je mijn <strong>getekende fact sheet over hoogsensitiviteit</strong>.{% endif %}</p>
     {% if heeft_embed %}
       <div class="letter__embed">{{ embed }}</div>
     {% else %}

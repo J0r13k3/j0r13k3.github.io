@@ -1,0 +1,16 @@
+{% comment %}
+  Smalle strook die naar de nieuwsbriefpagina verwijst.
+  Gebruik: {% include nieuwsbrief-strook.html %}  met eigen woorden: titel="..." tekst="..."
+  Cadeau niet meer noemen? Zet nieuwsbrief_cadeau op false in _config.yml.
+{% endcomment %}
+{% if site.nieuwsbrief %}
+<aside class="post-strook" aria-label="Nieuwsbrief">
+  {% if site.nieuwsbrief_cadeau %}<img class="post-strook__vel" src="{{ '/assets/img/nieuwsbrief/fact-sheet-hsp.jpg' | relative_url }}" alt="Getekende fact sheet over hoogsensitiviteit door Jorieke de Jong" loading="lazy" width="537" height="760">{% endif %}
+  <div class="post-strook__tekst">
+    <p class="script">Post uit het atelier</p>
+    <h2>{{ include.titel | default: "Een getekend cadeautje in je inbox" }}</h2>
+    <p>{{ include.tekst | default: "Schrijf je in voor mijn nieuwsbrief." }}{% if site.nieuwsbrief_cadeau %} Als welkom krijg je mijn <strong>getekende fact sheet over hoogsensitiviteit</strong>.{% endif %}</p>
+  </div>
+  <a class="button button--terra" href="{{ '/nieuwsbrief/' | relative_url }}">Ja, stuur maar op</a>
+</aside>
+{% endif %}
