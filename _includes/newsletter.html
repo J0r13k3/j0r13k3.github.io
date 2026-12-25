@@ -20,7 +20,7 @@
   {% endunless %}
   <div class="letter__body">
     <p class="script">Post uit het atelier</p>
-    <h2>{% if site.nieuwsbrief_cadeau %}Een getekend cadeautje in je inbox{% else %}Blijf op de hoogte{% endif %}</h2>
+    <h2>{% if include.titel %}{{ include.titel }}{% elsif site.nieuwsbrief_cadeau %}Een getekend cadeautje in je inbox{% else %}Blijf op de hoogte{% endif %}</h2>
     <p>{{ include.tekst | default: "Ontvang af en toe een brief in je inbox, met nieuwe prints, de verhalen achter mijn illustraties en de markten waar je me kunt vinden." }}{% if site.nieuwsbrief_cadeau %} Als welkom krijg je mijn <strong>getekende fact sheet over hoogsensitiviteit</strong>.{% endif %}</p>
     {% if heeft_embed %}
       <div class="letter__embed">{{ embed }}</div>

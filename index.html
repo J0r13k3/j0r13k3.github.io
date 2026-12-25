@@ -82,11 +82,6 @@ description: "Aquarel-illustraties met een verhaal van illustrator Jorieke de Jo
   </div>
 </section>
 
-<!-- Nieuwsbrief, korte strook -->
-<section class="section section--strook">
-  <div class="container">{% include nieuwsbrief-strook.html tekst="Af en toe een brief met nieuwe illustraties en de verhalen erachter." %}</div>
-</section>
-
 <!-- Citaat -->
 <section class="quote">
   <div class="container quote__inner">
@@ -168,7 +163,7 @@ description: "Aquarel-illustraties met een verhaal van illustrator Jorieke de Jo
 <!-- Nieuwsbrief (verschijnt als nieuwsbrief: true in _config.yml) -->
 {% if site.nieuwsbrief %}
 <section class="section newsletter-section">
-  <div class="container">{% include newsletter.html %}</div>
+  <div class="container">{% include newsletter.html titel="Blijf op de hoogte" %}</div>
 </section>
 {% endif %}
 
