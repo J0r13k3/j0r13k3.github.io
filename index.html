@@ -119,18 +119,15 @@ description: "Aquarel-illustraties met een verhaal van illustrator Jorieke de Jo
   {% include edge.html variant=1 position="bottom" %}
 </section>
 
-<!-- Shop -->
-<section class="section shop-teaser">
-  <div class="container shop-teaser__grid">
-    <div class="shop-teaser__intro">
-      <h2>Kleine dingen voor jouw wereld</h2>
-      {% include leaf.html class="title-leaf" %}
-      <p><strong>Aquarel kunstprints en kaarten</strong>. Te koop in mijn Etsy-shop, en aan <a href="{{ '/markten/' | relative_url }}">mijn kraam</a>.</p>
-      <a class="button button--terra" href="{% include etsy-url.html %}">Bezoek de shop</a>
-    </div>
-    <div class="product-row">
-      {% assign uitgelicht = site.data.producten | where: "uitgelicht", true %}
-      {% for p in uitgelicht limit:4 %}{% include product-card.html product=p %}{% endfor %}
+<!-- Shop: alleen tekst met link naar Etsy, geen producten of prijzen -->
+<section class="section koop">
+  <div class="container">
+    <div class="koop__vlak">
+      <span class="round-icon">{% include icon.html name="etsy" %}</span>
+      <p class="script">Iets van mij in huis?</p>
+      <h2>Kopen doe je in mijn Etsy-shop</h2>
+      <p>Wil je <strong>werk van mij kopen</strong>? Dat gaat via Etsy. Daar zie je wat er nu te koop is en reken je veilig af. Zoek je een <strong>origineel schilderij</strong>? <a href="{{ '/contact/' | relative_url }}">Stuur me een bericht</a>.</p>
+      <a class="button button--terra" href="{% include etsy-url.html %}">Naar mijn Etsy-shop</a>
     </div>
   </div>
 </section>

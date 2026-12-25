@@ -2,14 +2,8 @@
 layout: default
 title: "Shop: aquarel kunstprints en kaarten"
 seo_titel: "Aquarel kunstprints en kaarten kopen"
-description: "Aquarel kunstprints van € 35 en kaarten van € 3,95, gedrukt op luxe Italiaans aquarelpapier. Ook originele schilderijen te koop."
+description: "Aquarelkaarten van Art by Jorieke koop je in mijn Etsy-shop. Voor kunstprints en originele schilderijen stuur je me een bericht."
 permalink: /shop/
-categorieen:
-  - naam: Kunstprints
-    tekst: Handgemaakte aquarel-illustraties, gedrukt op <strong>luxe Fedrigoni Tintoretto Gesso papier</strong> (350 gr) met een zachte aquareltextuur.
-  - naam: Kaarten
-    kop: Kaarten die je niet weggooit
-    tekst: Een kaart die je stuurt omdat je iemand écht ziet. Elke illustratie is <strong>met de hand geschilderd</strong> en gedrukt op stevig Italiaans aquarelpapier van 350 grams. Zo mooi dat hij na het lezen gewoon op de vensterbank blijft staan.
 image: "/assets/img/prints/onder-de-sterren.jpg"
 ---
 {% include page-hero.html kicker="Aquarel kunstprints en kaarten" title="Kleine dingen voor jouw wereld" intro="Kunst die je raakt: aquarel kunstprints en kaarten voor HSP'ers, dromers en iedereen die schoonheid zoekt." %}
@@ -27,7 +21,7 @@ image: "/assets/img/prints/onder-de-sterren.jpg"
     {% else %}
     <div>
       <h2>Bestellen gaat via Etsy</h2>
-      <p>Klik op een product om het te bekijken en te <strong>bestellen in mijn Etsy-shop</strong>. Betalen en verzenden regelt Etsy veilig voor je.</p>
+      <p>In <strong>mijn Etsy-shop</strong> zie je wat er nu te koop is. Je bestelt en betaalt daar veilig.</p>
     </div>
     <a class="button button--terra" href="{% include etsy-url.html %}">Naar mijn Etsy-shop</a>
     {% endif %}
@@ -35,46 +29,28 @@ image: "/assets/img/prints/onder-de-sterren.jpg"
   <p class="center kraam-note">{% include leaf.html class="inline-leaf flip" %} <strong>Liever in het echt bekijken?</strong> Kom langs bij <a href="{{ '/markten/' | relative_url }}">mijn kraam</a>. {% include leaf.html class="inline-leaf" %}</p>
 </div>
 
-<nav class="shop-nav" aria-label="Categorieën">
-  <ul>
-    {% for c in page.categorieen %}<li><a href="#{{ c.naam | slugify }}">{{ c.naam }}</a></li>{% endfor %}
-    <li><a href="#originelen">Originelen</a></li>
-  </ul>
-</nav>
-
-<div class="container">
-  {% for c in page.categorieen %}
-    {% assign items = site.data.producten | where: "categorie", c.naam %}
-    {% if items.size > 0 or c.binnenkort %}
-    <section class="shop-cat" id="{{ c.naam | slugify }}">
-      <div class="shop-cat__head">
-        <div>{% if c.kop %}<p class="script shop-cat__kop">{{ c.kop }}</p>{% endif %}<h2>{{ c.naam }}</h2></div>
-        <p>{{ c.tekst }}</p>
+<div class="container shop-kort">
+  <section class="shop-cat" id="kaarten">
+    <div class="shop-origineel">
+      <div>
+        <p class="script shop-cat__kop">Kaarten die je niet weggooit</p>
+        <h2>Kaarten</h2>
+        <p>Een kaart die je stuurt omdat je iemand écht ziet. Elke illustratie is <strong>met de hand geschilderd</strong> en gedrukt op stevig Italiaans aquarelpapier van 350 grams.</p>
       </div>
-      {% if items.size > 0 %}
-      <div class="product-grid{% if c.naam == 'Kaarten' %} product-grid--kaarten{% endif %}">
-        {% for p in items %}{% include product-card.html product=p tekst=true %}{% endfor %}
+      <a class="button button--terra" href="{% include etsy-url.html %}">Bekijk ze op Etsy</a>
+    </div>
+  </section>
+  {% comment %} Staan de kunstprints op Etsy? Zet dan bij de knop hieronder dezelfde Etsy-link als bij Kaarten. {% endcomment %}
+  <section class="shop-cat" id="kunstprints">
+    <div class="shop-origineel">
+      <div>
+        <p class="script shop-cat__kop">Voor aan de muur</p>
+        <h2>Kunstprints</h2>
+        <p>Aquarel-illustraties op <strong>luxe Fedrigoni Tintoretto Gesso papier</strong> (350 gr), met een zachte aquareltextuur. Bestellen? Stuur me een berichtje.</p>
       </div>
-      {% if c.naam == "Kaarten" %}
-      <div class="kaart-extra">
-        <div class="kaart-extra__blok">
-          <h3>{% include sparkle.html %} Elke kaart heeft een verhaal</h3>
-          <p>Wat je ziet is pas het begin. Bij elke illustratie hoort een verhaal over hoe hij ontstond en wat hij voor mij betekent. Je leest ze op Instagram. Kom gerust even kijken!</p>
-          <a class="link-more" href="https://www.instagram.com/{{ site.instagram }}/" rel="noopener">@{{ site.instagram }} &rarr;</a>
-        </div>
-        <div class="kaart-extra__blok kaart-extra__blok--maat">
-          <h3>Een kaart op maat?</h3>
-          <p>Geen kaart die past? <strong>Dan maak ik hem voor je</strong>. Een eigen illustratie voor een geboorte, een bruiloft of dat ene bijzondere moment.</p>
-          <a class="button button--terra" href="{{ '/maatwerk/geboortekaartje/' | relative_url }}">Geboortekaartje op maat</a>
-        </div>
-      </div>
-      {% endif %}
-      {% else %}
-      <p class="shop-cat__soon">{% include sparkle.html %} {{ c.binnenkort }} <a href="{{ '/contact/' | relative_url }}">Neem contact op</a></p>
-      {% endif %}
-    </section>
-    {% endif %}
-  {% endfor %}
+      <a class="button button--terra" href="{{ '/contact/' | relative_url }}">Stuur me een bericht</a>
+    </div>
+  </section>
   <section class="shop-cat" id="originelen">
     <div class="shop-origineel">
       <div>
@@ -83,6 +59,16 @@ image: "/assets/img/prints/onder-de-sterren.jpg"
         <p>Ook mijn <strong>originele schilderijen</strong> zijn te koop, <strong>ingelijst met passe-partout of op canvas</strong>. Vraag naar de mogelijkheden.</p>
       </div>
       <a class="button button--terra" href="{{ '/contact/' | relative_url }}">Stuur me een bericht</a>
+    </div>
+  </section>
+  <section class="shop-cat" id="op-maat">
+    <div class="shop-origineel">
+      <div>
+        <p class="script shop-cat__kop">Speciaal voor jou</p>
+        <h2>Een kaart op maat?</h2>
+        <p>Zit er geen kaart tussen die past? <strong>Dan maak ik hem voor je</strong>, voor een geboorte, een bruiloft of dat ene bijzondere moment.</p>
+      </div>
+      <a class="button button--terra" href="{{ '/maatwerk/' | relative_url }}">Bekijk maatwerk</a>
     </div>
   </section>
   <p class="center" style="margin:3rem 0 4rem">Vragen over verzenden, papier of cadeauverpakking? Kijk bij de <a href="{{ '/veelgestelde-vragen/' | relative_url }}">veelgestelde vragen</a>.</p>

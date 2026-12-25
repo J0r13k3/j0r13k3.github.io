@@ -47,8 +47,3 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{% for q in page.vragen %}{"@type":"Question","name":{{ q.vraag | jsonify }},"acceptedAnswer":{"@type":"Answer","text":{{ q.antwoord | strip_html | jsonify }}}}{% unless forloop.last %},{% endunless %}{% endfor %}]}</script>
 {% endif %}
 
-{% comment %} Producten die nu op Etsy te koop zijn (niet: "bestellen: contact") {% endcomment %}
-{% if page.url == "/shop/" %}
-{% assign tekoop = "" | split: "" %}{% for p in site.data.producten %}{% if p.etsy != "" and p.prijs != "" and p.bestellen != "contact" %}{% assign tekoop = tekoop | push: p %}{% endif %}{% endfor %}
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"ItemList","name":"Aquarel kunstprints en kaarten","itemListElement":[{% for p in tekoop %}{"@type":"ListItem","position":{{ forloop.index }},"item":{"@type":"Product","name":{{ p.titel | split: " | " | first | append: ", aquarelkaart" | jsonify }},"image":"{{ p.foto | absolute_url }}","description":{{ p.tekst | strip_html | jsonify }},"brand":{"@type":"Brand","name":"Art by Jorieke"},"offers":{"@type":"Offer","price":"{{ p.prijs | replace: ",", "." }}","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":{{ p.etsy | jsonify }}}}}{% unless forloop.last %},{% endunless %}{% endfor %}]}</script>
-{% endif %}

@@ -1262,3 +1262,11 @@ details.woorden[open] > summary::after { transform: rotate(-135deg) translateY(-
 @media (max-width: 640px) { .letter__vel { width: 130px; margin: 0 auto; } }
 .script.center + h2.center + .title-leaf { margin-inline: auto; }
 .letter h2, .post-strook h2 { hyphens: none; -webkit-hyphens: none; text-wrap: balance; }
+
+/* Kopen via Etsy, zonder productvoorbeelden */
+.koop__vlak { max-width: 720px; margin: 0 auto; padding: clamp(1.8rem, 4vw, 2.8rem); text-align: center; background: var(--paper-2); border-radius: var(--radius); }
+.koop__vlak .round-icon { margin: 0 auto .8rem; }
+.koop__vlak .script { margin: 0; }
+.koop__vlak h2 { margin: 0 0 .6rem; text-wrap: balance; }
+.koop__vlak p:not(.script) { margin: 0 auto 1.5rem; max-width: 54ch; }
+.shop-kort .shop-cat { padding: .8rem 0; }
