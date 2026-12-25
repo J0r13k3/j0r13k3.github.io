@@ -72,5 +72,5 @@ sitemap: false
 <p>Samen werken aan balans</p>
 <p>Mijn ervaring met gezondheid en hoogsensitiviteit neem ik mee in mijn werk als creatief HSP-coach. Ik weet hoe uitdagend het kan zijn om steeds maar door te gaan terwijl je lichaam signalen geeft dat het genoeg is. In mijn coaching help ik je om die signalen te leren herkennen, beter je grenzen te bewaken en manieren te vinden om écht op te laden.</p>
 <p>Wil je ontdekken hoe creatieve coaching jou kan helpen meer rust, balans en energie te vinden? Je bent van harte welkom om contact met me op te nemen. Samen kijken we wat jij nodig hebt en welke stappen bij jou passen.<br></p>
-<p><em>Een zachte herinnering voor jezelf thuis kan helpen vertragen. Bekijk mijn <a href="/shop/#kunstprints"><strong>rustgevende kunstprints</strong></a> — kleine visuele ankertjes die je helpen bij herstel.</em></p>
+<p><em>Een zachte herinnering voor jezelf thuis kan helpen vertragen. Bekijk mijn <a href="/portfolio/"><strong>rustgevende kunstprints</strong></a> — kleine visuele ankertjes die je helpen bij herstel.</em></p>
 </div>

@@ -117,4 +117,4 @@ sitemap: false
 <p>People-pleasing laat zien dat je zorgzaam bent, dat je harmonie belangrijk vindt en dat je oog hebt voor anderen. Maar er is een verschil tussen vriendelijk zijn en jezelf wegcijferen.</p>
 <p>Voor mij was het een proces van bewustwording: leren dat mijn gevoelens en behoeften er óók toe doen. En dat grenzen stellen niet betekent dat ik minder lief of behulpzaam ben, maar juist dat ik ook goed zorg voor mezelf.</p>
 <p>Misschien herken jij jezelf hierin. Weet dan: je bent niet alleen. Stap voor stap kun je leren om naast anderen óók jezelf een plek te geven. </p>
-<p><em>Soms begint zelfzorg met kleine keuzes — zoals een <a href="/shop/#kunstprints"><strong>kunstprint voor thuis</strong></a> die je eraan herinnert dat jij er ook toe doet.</em></p>
+<p><em>Soms begint zelfzorg met kleine keuzes — zoals een <a href="/portfolio/"><strong>kunstprint voor thuis</strong></a> die je eraan herinnert dat jij er ook toe doet.</em></p>

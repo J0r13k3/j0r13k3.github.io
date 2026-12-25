@@ -39,13 +39,13 @@ sitemap: false
 <p><em>8. Stel duidelijke grenzen</em></p>
 <p>Om overprikkeling te voorkomen, is het belangrijk om grenzen te stellen en jezelf te beschermen. Dit kan betekenen dat je soms nee zegt tegen sociale verplichtingen of jezelf toestaat om je terug te trekken in een rustige omgeving. Wees ook duidelijk als iemand over je grens gaat.</p>
 <p><em>9. Mediteer en ga yoga doen</em></p>
-<p>Meditatie en yoga kunnen je ontzettend goed helpen om in contact te komen met je lichaam en emoties. Door op deze manier te luisteren naar je lichaam, kan je belangrijke signalen over wat je voelt en nodig hebt sneller herkennen. Er zijn talloze meditatie-apps die je kunnen begeleiden (bijvoorbeeld HeadSpace en Insight Timer).</p>
+<p>Meditatie en yoga kunnen je ontzettend goed helpen om in contact te komen met je lichaam en emoties. Door op deze manier te luisteren naar je lichaam, kan je belangrijke signalen over wat je voelt en nodig hebt sneller herkennen. Er zijn talloze meditatie-apps die je kunnen begeleiden (bijvoorbeeld Headspace en Insight Timer).</p>
 <p><em>10. Wees bewust van je voeding</em></p>
 <p>Let op hoe voeding je humeur beïnvloedt. Sommige voedingsmiddelen, zoals suikers, kunnen een groot negatief effect hebben op je emotionele toestand.</p>
 <p>Het is mogelijk om je intense emoties beter te begrijpen en ermee om te gaan door jezelf te kennen, steun te zoeken en balans te vinden. Door de hierboven genoemde tips en strategieën toe te passen, kun je leren om je sensitiviteit meer als kracht te ervaren en een betere balans te vinden in het omgaan met je emoties. Emoties horen bij het leven en door ze te accepteren en te reguleren, kun je een rijker en gebalanceerder leven leiden.</p>
 
 <p>(Bronnen: femkedegrijs.com | desteven.nl | hspcoachmaaike.nl | withjoy.nl)</p>
 
-<p><strong>Als mede-HSP weet ik precies hoe het voelt om intense emoties te ervaren. Met mijn coaching, gebaseerd op eigen ervaring en expertise, help ik je op weg naar zelfacceptatie en balans. Samen ontdekken we creatieve manieren om overprikkeling te beheersen en je gevoelsleven beter te begrijpen. Voor een gratis kennismakingsgesprek of neem contact op via social media.</strong></p>
-<p><em>Creativiteit is een van de krachtigste manieren om emoties te verwerken. Mijn <a href="/shop/#kunstprints">aquarel illustraties</a> ontstaan precies zo — en kunnen jou helpen om even bij jezelf te blijven.</em></p>
+<p><strong>Als mede-HSP weet ik precies hoe het voelt om intense emoties te ervaren. Met mijn coaching, gebaseerd op eigen ervaring en expertise, help ik je op weg naar zelfacceptatie en balans. Samen ontdekken we creatieve manieren om overprikkeling te beheersen en je gevoelsleven beter te begrijpen. Neem voor een gratis kennismakingsgesprek contact op via social media.</strong></p>
+<p><em>Creativiteit is een van de krachtigste manieren om emoties te verwerken. Mijn <a href="/portfolio/">aquarel illustraties</a> ontstaan precies zo — en kunnen jou helpen om even bij jezelf te blijven.</em></p>
 </div>

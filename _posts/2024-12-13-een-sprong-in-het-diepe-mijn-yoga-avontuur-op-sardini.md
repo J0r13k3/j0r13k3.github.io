@@ -35,5 +35,5 @@ sitemap: false
 <p>Wat een luxe om mijn eigen plekje te hebben, midden in de natuur. Het bood precies de rust en privacy die ik nodig had na een intensieve dag. Het voelde als een belofte: dit wordt een bijzondere week, vol inspiratie, uitdagingen en momenten om tot mezelf te komen.</p>
 <h3><em>Wat ik meenam naar huis: meer dan ik verwachtte</em></h3>
 <p>De retraite op Sardinië was een ervaring die mijn leven heeft veranderd, op manieren die ik nog steeds aan het ontdekken ben. Voor nu wil ik zeggen dat het goed voelt om weer te schrijven en mijn ervaringen te delen.</p>
-<p><em>De natuur en stilte van Sardinië inspireerden ook mijn werk. Bekijk mijn <a href="/shop/#kunstprints"><strong>dromerige illustraties</strong> </a>— gemaakt voor mensen die verlangen naar rust en ruimte.</em></p>
+<p><em>De natuur en stilte van Sardinië inspireerden ook mijn werk. Bekijk mijn <a href="/portfolio/"><strong>dromerige illustraties</strong> </a>— gemaakt voor mensen die verlangen naar rust en ruimte.</em></p>
 </div>

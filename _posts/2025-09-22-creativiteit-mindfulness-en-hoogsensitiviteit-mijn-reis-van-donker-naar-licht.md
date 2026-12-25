@@ -16,13 +16,13 @@ sitemap: false
 </div>
 <div>
 <p><strong>De sluier van depressie en angst</strong></p>
-<p>Depressie voelde voor mij als een dikke mist. Alles werd vlak; weinig dingen leken nog van waarde. Angst was de tegenpool: een constante spanning in mijn lijf, een sluimerende paniek die zich uitte in hartkloppingen, piekergedachten en slapeloze nachten. Dat is een bekend patroon bij HSP’s: we analyseren alles, voelen intens en raken daardoor makkelijk overprikkeld. Praten over mijn gevoelens hielp, maar al snel merkte ik dat woorden tekort schoten om mijn innerlijke wereld te begrijpen.</p>
+<p>Depressie voelde voor mij als een dikke mist. Alles werd vlak; weinig dingen leken nog van waarde. Angst was de tegenpool: een constante spanning in mijn lijf, een sluimerende paniek die zich uitte in hartkloppingen, piekergedachten en slapeloze nachten. Dat is een bekend patroon bij HSP’s: we analyseren alles, voelen intens en raken daardoor makkelijk overprikkeld. Praten over mijn gevoelens hielp, maar al snel merkte ik dat woorden tekortschoten om mijn innerlijke wereld te begrijpen.</p>
 <p><strong>Ontdekken dat creativiteit mag helen</strong></p>
 <p>Op een dag pakte ik mijn oude schetsboek uit een verloren doos op zolder. Terwijl ik ging schetsen en met kleurpotloden speelde, gebeurde er iets bijzonders: ik voelde een vorm van rust.</p>
-<p>Ik begon thuis te experimenteren. In plaats van mijn gedachten te analyseren, zette ik ze op papier in vorm van een symbool. Frustratie werd fel rood ; gemis kleurde ik blauw. Door te tekenen gaf ik letterlijk ruimte aan wat er in mij leefde. Het hoefde niet mooi te zijn; het was puur, eerlijk en bevrijdend.</p>
+<p>Ik begon thuis te experimenteren. In plaats van mijn gedachten te analyseren, zette ik ze op papier in vorm van een symbool. Frustratie werd fel rood; gemis kleurde ik blauw. Door te tekenen gaf ik letterlijk ruimte aan wat er in mij leefde. Het hoefde niet mooi te zijn; het was puur, eerlijk en bevrijdend.</p>
 <p><strong>Mindfulness: terug naar het hier en nu</strong></p>
 <p>Tegelijkertijd ontdekte ik mindfulness. Ik had eerst twijfels: stilzitten terwijl mijn hoofd vol was? Dat ging tegen mijn gevoel in. Toch besloot ik het een kans te geven. Ik begon met een mindfulness cursus. Dat was veel mediteren, maar langzaamaan merkte ik dat mijn piekergedachten minder grip kregen. Mindfulness hielp mij om mijn gevoelens te observeren zonder oordeel; ze mochten er zijn zonder mij te overspoelen. </p>
-<p>Uit onderzoek blijkt dat mindfulness de hersenstructuur verandert en de stressreactie verminderd. Maar wat me vooral opviel was een nieuw gevoel van vrijheid in mijn hoofd.</p>
+<p>Uit onderzoek blijkt dat mindfulness de hersenstructuur verandert en de stressreactie vermindert. Maar wat me vooral opviel was een nieuw gevoel van vrijheid in mijn hoofd.</p>
 <p><strong>Emoties in het lichaam ontmoeten</strong></p>
 <p>De derde manier om van mijn depressie af te komen werd yin yoga. Waar hatha of vinyasa yoga dynamisch en actief zijn, is yin yoga traag en meditatief. Je blijft drie tot tien minuten in een houding, zakt dieper in je bindweefsel en spieren. Ik vond het eerst ongemakkelijk: emoties kwamen los die ik niet verwachtte. Soms rolden tranen over mijn wangen zonder aanleiding. Maar precies dat bleek helend. Yin yoga gaf me toegang tot opgeslagen spanning en hielp die vrij te maken. Na meerdere sessies voelde ik me lichter en mijn creativiteit ging nog meer stromen.</p>
 <p><strong>Hoe creatieve mindfulness mijn werk als coach beïnvloedt</strong></p>
@@ -44,5 +44,5 @@ sitemap: false
 <p><strong>Tot slot</strong></p>
 <p>Ik deel dit verhaal omdat ik hoop dat het jou kan inspireren. Misschien herken je je in mijn worsteling, misschien sta je nog aan het begin van je ontdekkingstocht. Weet dat je geen kunstenaar hoeft te zijn om kunst als therapie te gebruiken en dat mindfulness niet zweverig hoeft te zijn. Het gaat om aanwezig zijn bij jezelf, met al je kleuren en schaduwen. Creativiteit en mindfulness hebben mij geholpen om van overleven naar leven te gaan.</p>
 <p>Ik wens jou hetzelfde.</p>
-<p><em>Vanuit diezelfde creativiteit maak ik ook <a href="/shop/#kunstprints"><strong>aquarel kunstprints</strong></a> — rustgevende illustraties die je kunnen helpen om even bij jezelf te komen.</em></p>
+<p><em>Vanuit diezelfde creativiteit maak ik ook <a href="/portfolio/"><strong>aquarel kunstprints</strong></a> — rustgevende illustraties die je kunnen helpen om even bij jezelf te komen.</em></p>
 </div>

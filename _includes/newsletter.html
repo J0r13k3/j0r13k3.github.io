@@ -27,7 +27,7 @@
     {% else %}
       <a class="button button--terra" href="{{ site.mailerlite_formulier_url }}">Schrijf je in {% include icon.html name="mail" class="icon--btn" %}</a>
     {% endif %}
-    <p class="letter__small">{% unless include.compact %}Geen mail gezien? Kijk even bij <strong>Reclame of Spam</strong>, daar verstopt hij zich soms.<br>{% endunless %}Uitschrijven kan altijd, met één klik.</p>
+    {% unless include.compact %}<p class="letter__small">Geen mail gezien? Kijk even bij <strong>Reclame of Spam</strong>, daar verstopt hij zich soms.</p>{% endunless %}
   </div>
 </div>
 {% endif %}

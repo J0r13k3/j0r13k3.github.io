@@ -1,11 +1,11 @@
 ---
 title: "The Backrooms, liminal spaces en je comfortzone: wat een horrorfilm me leerde over groeien als HSP"
 seo_titel: "The Backrooms en je comfortzone: groeien als HSP"
-description: "Ik ben overprikkeld van een drukke supermarkt, maar lig ‘s avonds vrijwillig te griezelen van een urban legend."
+description: "Ik ben overprikkeld van een drukke supermarkt, maar lig ’s avonds vrijwillig te griezelen van een urban legend."
 categorie: "Hoogsensitiviteit"
 woorden: ["groeien", "patronen", "overprikkeling"]
 date: 2026-07-15T11:03:54+02:00
-intro: "Ik ben overprikkeld van een drukke supermarkt, maar lig ‘s avonds vrijwillig te griezelen van een urban legend. Na The Backrooms (2026) snapte ik eindelijk waarom. Over liminal spaces, HSP’s en horror, patronen doorbreken, en waarom groeien soms betekent dat je het raam kiest in plaats van de deur."
+intro: "Ik ben overprikkeld van een drukke supermarkt, maar lig ’s avonds vrijwillig te griezelen van een urban legend. Na The Backrooms (2026) snapte ik eindelijk waarom. Over liminal spaces, HSP’s en horror, patronen doorbreken, en waarom groeien soms betekent dat je het raam kiest in plaats van de deur."
 image: /assets/img/blog/the-backrooms-liminal-spaces-en-je-comfortzone-wat-een-horrorfilm-me-leerde-over-groeien-als-hsp.jpg
 permalink: /blogs/blog/the-backrooms-liminal-spaces-en-je-comfortzone-wat-een-horrorfilm-me-leerde-over-groeien-als-hsp/
 canonical_url: "https://joriekedejong.nl/blogs/blog/the-backrooms-liminal-spaces-en-je-comfortzone-wat-een-horrorfilm-me-leerde-over-groeien-als-hsp/"

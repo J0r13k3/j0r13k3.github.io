@@ -14,7 +14,7 @@ permalink: /blogs/blog/preview-nieuwe-items-iets-kleins-dat-je-hart-zal-herkenne
 <p>Geen groot gebaar.<br>Geen luid statement.<br>Maar een zacht herinnerinkje… dat je met je mee kunt dragen.</p>
 <p>Wat als een object meer kan zijn?<br>Wat als iets kleins je even terug kan brengen naar jezelf?<br>Wat als een simpel gebaar kan zeggen: <em>“ik zie je”</em>, <em>“je mag er zijn”</em>, <em>“je bent niet alleen”</em>?</p>
 <p>Dit nieuwe product is precies dat.<br>Een klein stukje magie, verstopt in iets alledaags.</p>
-<p>Een vleugje steen, een beetje ziel… een energetisch object<br>Met zorgvuldig gekozen half edelstenen, elk met hun eigen energie, hun eigen verhaal, draagt elk item een eigen gevoel met zich mee.</p>
+<p>Een vleugje steen, een beetje ziel… een energetisch object<br>Met zorgvuldig gekozen halfedelstenen, elk met hun eigen energie, hun eigen verhaal, draagt elk item een eigen gevoel met zich mee.</p>
 <p>Sommige fluisteren rust.<br>Andere geven kracht.<br>En weer andere openen iets zachts in je hart.</p>
 <p>Je hoeft het niet te begrijpen.<br>Alleen te voelen.</p>
 <p>Voor de voelers en dromers…<br>Voor wie de wereld nét iets intenser ervaart.<br>Voor wie betekenis zoekt in kleine dingen.<br>Voor wie soms even iets nodig heeft om zich aan vast te houden.</p>

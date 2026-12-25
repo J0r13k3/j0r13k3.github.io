@@ -1270,3 +1270,14 @@ details.woorden[open] > summary::after { transform: rotate(-135deg) translateY(-
 .koop__vlak h2 { margin: 0 0 .6rem; text-wrap: balance; }
 .koop__vlak p:not(.script) { margin: 0 auto 1.5rem; max-width: 54ch; }
 .shop-kort .shop-cat { padding: .8rem 0; }
+
+/* Nagelopen: rustiger verdeling op laptop en telefoon */
+@media (min-width: 1025px) {
+  .split--aanbod { grid-template-columns: minmax(0, .75fr) minmax(0, 1.6fr); align-items: start; }
+  .split--aanbod > .photo-frame { position: sticky; top: 7rem; }
+  .werk-grid:not(.werk-grid--3) { grid-template-columns: repeat(4, 1fr); }
+}
+@media (max-width: 480px) {
+  .filters { gap: .4rem; }
+  .filters .filter { padding-inline: .85rem; letter-spacing: .06em; }
+}

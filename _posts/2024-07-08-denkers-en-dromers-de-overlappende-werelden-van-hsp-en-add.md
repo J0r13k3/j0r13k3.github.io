@@ -45,7 +45,7 @@ sitemap: false
 <p><em>Prikkels:</em> HSP’s worden vooral beïnvloed door externe prikkels, terwijl mensen met ADD/ADHD ook last hebben van interne onrust en prikkels.</p>
 </li>
 <li>
-<p><em>Ontspanning:</em> HSP’s kunnen relatief gemakkelijk ontspannen met ontspanningsoefeningen, terwijl mensen met ADD/ADHD hier vaak meer moeite mee hebben en dat het meer tijd kost om ontspannen te voelen.</p>
+<p><em>Ontspanning:</em> HSP’s kunnen relatief gemakkelijk ontspannen met ontspanningsoefeningen, terwijl mensen met ADD/ADHD hier vaak meer moeite mee hebben en het hun meer tijd kost om zich ontspannen te voelen.</p>
 </li>
 <li>
 <p><em>Concentratie:</em> HSP’s kunnen zich goed concentreren als de omgeving rustig is, terwijl mensen met ADD/ADHD constant moeite hebben om zich te focussen.</p>
@@ -69,5 +69,5 @@ sitemap: false
 <p>Zowel hoogsensitieve personen (HSP’s) als mensen met ADD/ADHD hebben unieke kwaliteiten. HSP’s blinken uit in empathie, creativiteit en aandacht voor detail. Mensen met ADD/ADHD zijn vaak innovatieve denkers, hebben een sterke hyperfocus en zijn flexibel. Ondanks hun verschillen, delen ze ook veel overlap. Door deze te herkennen en ermee om te gaan, kun je uitdagingen omzetten in sterke punten.</p>
 <p><strong>Als creatief HSP-coach help ik je graag bij het ontdekken en benutten van jouw unieke kwaliteiten. Met mijn achtergrond en ervaring bied ik op maat gemaakte begeleiding om je hoogsensitiviteit en eventuele ADD/ADHD-uitdagingen in balans te brengen. Samen werken we aan het ontwikkelen van praktische vaardigheden en creatieve technieken die je helpen om beter om te gaan met prikkels en je energie te beheren.</strong></p>
 <p><strong>Neem contact met me op voor een gratis kennismakingsgesprek. </strong></p>
-<p><em>Voor de denkers én dromers onder ons: mijn <a href="/shop/#kunstprints">illustraties voor dromers</a> zijn gemaakt voor mensen die de wereld dieper ervaren dan de meeste.</em></p>
+<p><em>Voor de denkers én dromers onder ons: mijn <a href="/portfolio/">illustraties voor dromers</a> zijn gemaakt voor mensen die de wereld dieper ervaren dan de meesten.</em></p>
 </div>

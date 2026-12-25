@@ -62,7 +62,7 @@ sitemap: false
 </li>
 </ul>
 <p>Het gaat niet om het perfecte antwoord. Het gaat om het contact maken.</p>
-<h3><strong>Ruimte geven aan rust: <em>Hoe ontprikkelt je zenuwstelsel sneller?"</em></strong></h3>
+<h3><strong>Ruimte geven aan rust: <em>Hoe ontprikkelt je zenuwstelsel sneller?</em></strong></h3>
 <p>Iets wat voor mij echt verschil heeft gemaakt, is bewust momenten van rust inbouwen.</p>
 <p>En dan bedoel ik niet afleiding, maar echte rust.</p>
 <p>Gewoon even liggen. Op een matje, op bed of op de bank. Zonder telefoon. Soms met natuurgeluiden op de achtergrond.</p>
@@ -101,4 +101,4 @@ sitemap: false
 <p>______________________________________________________________<br><br>Vanuit mijn eigen ervaring weet ik hoe het is om te leven met een overprikkeld zenuwstelsel. Hoe het voelt als je eigenlijk niet meer goed weet wat rust is, en hoe overweldigend alles soms binnen kan komen. Juist daardoor is dit ook de basis geworden van mijn werk als creatieve HSP coach.</p>
 <p>In mijn begeleiding werk ik niet alleen met praten, maar juist ook met voelen en creativiteit. Omdat ik heb ervaren dat daar vaak de echte beweging ontstaat: op een laag die je met alleen woorden niet altijd bereikt. Op een zachte manier weer leren luisteren naar je lichaam, naar wat jij nodig hebt.</p>
 <p>Mocht je voelen dat je hier wat ondersteuning in kunt gebruiken, dan ben je altijd welkom om een kijkje te nemen op mijn website (<a href="http://www.joriekedejong.nl/"><u>www.joriekedejong.nl</u></a>) of contact met me op te nemen. </p>
-<p><em>Wil je een rustgevend anker in huis? In mijn <strong>shop vind je <a href="/shop/#kunstprints">handgemaakte kunstprints</a> </strong>die zijn gemaakt voor wie diep voelt — zachte illustraties voor een prikkelarme plek thuis.</em></p>
+<p><em>Wil je een rustgevend anker in huis? In mijn <strong>portfolio vind je <a href="/portfolio/">handgemaakte kunstprints</a> </strong>die zijn gemaakt voor wie diep voelt — zachte illustraties voor een prikkelarme plek thuis.</em></p>
