@@ -20,11 +20,11 @@ Het is nu eind december. Ik heb dit blog aangevuld met wat er daarna kwam, want 
 
 ## Rouw bij ziekte begint bij het eerste slechte nieuws
 
-Ik dacht altijd dat rouw pas komt als iemand er niet meer is. Bij mij begon het al bij het nieuws dat hij ziek was. Daarna kwam de onzekerheid over wat het precies was. Toen de pijnlijke onderzoeken. Toen het besef dat het niet meer goed kwam en dat ik dit niet kon tegenhouden. Dat ik hem ging missen. En de angst over hoe het zou lopen.
+Ik dacht altijd dat rouw pas komt als iemand er niet meer is. **Bij mij begon het al bij het nieuws dat hij ziek was.** Daarna kwam de onzekerheid over wat het precies was. Toen de pijnlijke onderzoeken. Toen het besef dat het niet meer goed kwam en dat ik dit niet kon tegenhouden. Dat ik hem ging missen. En de angst over hoe het zou lopen.
 
 Elk van die dingen voelde als een eigen verlies, en ik voelde ze allemaal tegelijk. Ik ben hoogsensitief, dus alles komt extra diep binnen. Ik neem ook snel [de emoties van anderen over](/blogs/blog/emoties-overnemen-van-anderen-als-hsp-herken-je-dit/) als ik zelf niet stevig genoeg sta. Soms was ik gewoon bezig met de dag, en dan overspoelde het me ineens weer. Als golven.
 
-Bovenop dit alles zit ik in een levensfase waarin veel dingen aan het veranderen zijn. Peri-menopause, ik word ouder, mijn ouders worden ouder, mijn kind wordt ouder en krijgt meer dingen door. Zelfs [de overgang naar de herfst](/blogs/blog/hsp-en-seizoensverandering-dit-gebeurt-er-in-jouw-brein-en-lijf/) had impact. Voor een HSP’er kan dat een enorme berg zijn. Ik voel me tussen twee versies van mezelf in: de oude Jorieke en de nieuwe. Daartussen is geen vaste grond. Alleen twijfel, onzekerheid en emoties die me iets proberen te zeggen.
+Bovenop dit alles zit ik in een levensfase waarin veel dingen aan het veranderen zijn. Perimenopauze, ik word ouder, mijn ouders worden ouder, mijn kind wordt ouder en krijgt meer dingen door. Zelfs [de overgang naar de herfst](/blogs/blog/hsp-en-seizoensverandering-dit-gebeurt-er-in-jouw-brein-en-lijf/) had impact. Voor een HSP’er kan dat een enorme berg zijn. Ik voel me **tussen twee versies van mezelf** in: de oude Jorieke en de nieuwe. Daartussen is geen vaste grond. Alleen twijfel, onzekerheid en emoties die me iets proberen te zeggen.
 
 ## Afscheid nemen: mijn gevoel laten zien
 
@@ -32,7 +32,7 @@ Ineens ging het heel snel slechter met hem.
 
 We gingen bij hem op bezoek. Er waren ook mensen die ik niet kende. Normaal laat ik mijn emoties dan niet zo snel zien. Die dag deed ik dat wel. Achteraf vond ik dat best knap van mezelf.
 
-Mijn dochter en ik maakten samen een schilderij voor hem. Hij was niet zo van “ik hou van je”, dus had ik iets anders bedacht om te zeggen: dank je wel voor alles. Dat paste bij hem.
+Mijn dochter en ik maakten samen een schilderij voor hem. Hij was niet zo van “ik hou van je”, dus had ik iets anders bedacht om te zeggen: **dank je wel voor alles**. Dat paste bij hem.
 
 ## Eén afscheid raakt ook oude rouw aan
 
@@ -40,11 +40,11 @@ De uitvaart was emotioneel en ook mooi, precies zoals hij het wilde.
 
 Ik kende hem twintig jaar, net zo lang als ik mijn man ken. Hij was ook een soort vaderfiguur voor mij. Logisch dat ik hier veel verdriet van heb.
 
-Wat ik niet had verwacht: toen ik hem zag liggen, kwamen ook mijn oma’s terug. Ineens was ik weer dat kleine meisje bij oma in de keuken. Zij met haar sigaretje, ik die riep dat het vies was, en de geur van kruidkoek. Ze zei niet zoveel, maar ze knuffelde je altijd heel hard. Mooi om dat weer te voelen, en ook verdrietig.
+Wat ik niet had verwacht: toen ik hem zag liggen, **kwamen ook mijn oma’s terug**. Ineens was ik weer dat kleine meisje bij oma in de keuken. Zij met haar sigaretje, ik die riep dat het vies was, en de geur van kruidkoek. Ze zei niet zoveel, maar ze knuffelde je altijd heel hard. Mooi om dat weer te voelen, en ook verdrietig.
 
 ## Rouw na het overlijden: de golven kwamen pas echt
 
-Ik had al zoveel gehuild vóór het afscheid. Toch werd het na de uitvaart juist heftiger.
+Ik had al zoveel gehuild vóór het afscheid. Toch werd het **na de uitvaart juist heftiger**.
 
 Er kwam een vast patroon in. De ochtend viel mee. Maar rond het moment dat ik mijn dochter uit school haalde, begon de angst. Rond half vier moest ik huilen, en dan nam ik een uur tot anderhalf uur voor mezelf. Daarna ging de avond weer.
 
@@ -60,11 +60,11 @@ Dat had ik inmiddels vaak genoeg meegemaakt om erop te vertrouwen.
 
 ## Omgaan met verdriet: waarom een mentale pleister niet werkt
 
-Mijn eerste reactie op zo’n zwaar gevoel is: weg ermee, en het liefst snel. Een mentale pleister erop en door. Maar ik weet inmiddels dat dat niet kan. Verdriet en zwaarte zijn een proces, geen probleem dat je oplost, en een proces heeft tijd en veel ruimte nodig.
+Mijn eerste reactie op zo’n zwaar gevoel is: weg ermee, en het liefst snel. Een mentale pleister erop en door. Maar ik weet inmiddels dat dat niet kan. Verdriet en zwaarte zijn een proces, **geen probleem dat je oplost**, en een proces heeft tijd en veel ruimte nodig.
 
 Ik ben aan het leren om het anders te doen. Zachter, in kleine stapjes, zonder dat ik alles meteen hoef te kunnen. Dat is moeilijk. Als een gevoel heel diep gaat, laat ik het er zijn en huil ik alles eruit. Dat voelt rot en het neemt me helemaal in beslag. Toch heeft juist dat gevoel liefde nodig, ook als het zo pijn doet. Na zulke momenten weet ik ook weer waarvoor ik het doe: om mezelf meer liefde te geven.
 
-Ik zie mezelf op zulke dagen als een zaadje diep onder de modder. Je geeft het elke dag een beetje water, licht en voeding. Je ziet er niets van, maar onder de grond groeit het. Op een dag verschijnt het eerste blaadje, dan het tweede. Ik weet nog niet welke bloem ik word. Dat hoort erbij: aan het begin van een proces ken je de uitkomst niet.
+Ik zie mezelf op zulke dagen als **een zaadje diep onder de modder**. Je geeft het elke dag een beetje water, licht en voeding. Je ziet er niets van, maar onder de grond groeit het. Op een dag verschijnt het eerste blaadje, dan het tweede. Ik weet nog niet welke bloem ik word. Dat hoort erbij: aan het begin van een proces ken je de uitkomst niet.
 
 ## Echte zelfzorg: de 4 principes van Pooja Lakshmin die ik nu zelf leef
 
@@ -72,11 +72,11 @@ Een tijdje geleden las ik in Happinez (nummer 3, 2023) een interview met psychia
 
 ### 1. Grenzen bewaken
 
-Je hebt drie antwoorden: ja, nee en onderhandelen. Wij HSP’ers [zeggen vaak overal ja op](/blogs/blog/people-pleasing-en-hoogsensitiviteit-mijn-zoektocht-naar-balans/), omdat we bang zijn voor de gevolgen van een nee. Onderhandelen is de weg ertussenin, met ruimte voor een compromis. Dat kost vaak meer dan één gesprek, en dat mag.
+Je hebt drie antwoorden: **ja, nee en onderhandelen**. Wij HSP’ers [zeggen vaak overal ja op](/blogs/blog/people-pleasing-en-hoogsensitiviteit-mijn-zoektocht-naar-balans/), omdat we bang zijn voor de gevolgen van een nee. Onderhandelen is de weg ertussenin, met ruimte voor een compromis. Dat kost vaak meer dan één gesprek, en dat mag.
 
 ### 2. Zelfcompassie
 
-Liefdevol zijn voor jezelf is voor veel van ons moeilijk. Dan kan nieuwsgierigheid een zachtere ingang zijn: wat is dit nu eigenlijk? Waarom denk ik dit? [Waar voel ik het in mijn lijf?](/blogs/blog/je-lichaam-als-kompas-hoogsensitief-leren-luisteren-naar-je-emoties/)
+Liefdevol zijn voor jezelf is voor veel van ons moeilijk. Dan kan **nieuwsgierigheid** een zachtere ingang zijn: wat is dit nu eigenlijk? Waarom denk ik dit? [Waar voel ik het in mijn lijf?](/blogs/blog/je-lichaam-als-kompas-hoogsensitief-leren-luisteren-naar-je-emoties/)
 
 Ik teken mijn gevoel wel eens in mijn dagboek, als body map. Het zit in mijn buik. Zo krijgt het bestaansrecht en voelt het zich gehoord. Gevoelens die steeds terugkomen willen iets vertellen. Ik zie het ook als een gekwetst kind in mij dat aandacht nodig heeft, zoals je een kind zou troosten.
 
@@ -89,11 +89,11 @@ Wat wil ik écht, los van wat anderen of de maatschappij van me verwachten? Dat 
 * Ik ben gedoemd te mislukken als...
 * Ik weet dat ik niet ... kan en tegelijk ... kan zijn.
 
-Mijn antwoorden: ik ben het meest gelukkig als ik voor mezelf kies en in creatieve flow ben. Ik voel me het meest mezelf als ik eerst met mezelf verbind en daarna met anderen, in een sfeer waar alle emoties er mogen zijn, ook de moeilijke. Ik ben gedoemd te mislukken als ik te veel hooi op mijn vork neem en meega met het tempo van de maatschappij. En ik kan niet veel doen en tegelijk ontspannen zijn. Mijn kernwaarden zijn dus creativiteit, verbinding, openheid en rust.
+Mijn antwoorden: ik ben het meest gelukkig als ik voor mezelf kies en in creatieve flow ben. Ik voel me het meest mezelf als ik eerst met mezelf verbind en daarna met anderen, in een sfeer waar alle emoties er mogen zijn, ook de moeilijke. Ik ben gedoemd te mislukken als ik te veel hooi op mijn vork neem en meega met het tempo van de maatschappij. En ik kan niet veel doen en tegelijk ontspannen zijn. Mijn kernwaarden zijn dus **creativiteit, verbinding, openheid en rust**.
 
 ### 4. Verandering brengen met je keuzes
 
-Het probleem zit niet in jou, maar in grote sociale structuren. Ook je innerlijke criticus is vaak niet jouw stem, maar die van bijvoorbeeld je ouders. (Daar schrijf ik een andere keer over, met schematherapie.) Kies je vanuit je kernwaarden, dan heeft dat effect op het grotere geheel. Daarom is zelfzorg niet egoïstisch.
+Het probleem zit niet in jou, maar in grote sociale structuren. Ook je innerlijke criticus is vaak niet jouw stem, maar die van bijvoorbeeld je ouders. (Daar schrijf ik een andere keer over, met schematherapie.) Kies je vanuit je kernwaarden, dan heeft dat effect op het grotere geheel. Daarom is **zelfzorg niet egoïstisch**.
 
 ## Zelfzorg bij verdriet: kleine rituelen als het te veel wordt
 
@@ -110,7 +110,7 @@ Hiermee los ik niets op, maar het geeft me lucht.
 
 ## Een altaar maken: een plek voor je verdriet
 
-Thuis hebben we op de kast een klein altaar. Dat klinkt misschien groot of plechtig, maar het is gewoon een plek waar het gemis mag zijn.
+Thuis hebben we op de kast een klein altaar. Dat klinkt misschien groot of plechtig, maar het is gewoon **een plek waar het gemis mag zijn**.
 
 <figure class="prose__foto">
   <img src="/assets/img/blog/rouwen-voor-en-na-het-afscheid-altaar.jpg" alt="Het altaar op de kast: een brandend lichtje in een paarse steen, foto’s van familie, kaarten, bloemen, edelstenen en een houten Boeddha" width="1400" height="1050" loading="lazy">
@@ -142,13 +142,13 @@ Bij yin yoga blijf je lang in elke houding en laat je de zwaartekracht het werk 
 5. **Sphinx (3 min).** Op je buik, op je onderarmen, ellebogen onder je schouders. Voel je druk in je onderrug, ga dan wat lager liggen.
 6. **Savasana met ademhaling.** Vijf minuten: 4 tellen in, 3 vasthouden, 6 uit, 3 vasthouden. Laat daarna alles los en blijf liggen, vijf tot twintig minuten, zolang als je nodig hebt.
 
-Een houding mag intens zijn, maar nooit pijnlijk.
+Een houding mag intens zijn, maar **nooit pijnlijk**.
 
 ## Hoogsensitief en verdriet: je hoeft het niet alleen te dragen
 
 Toen ik aan dit blog begon, miste ik iemand die er nog was. Nu mis ik iemand die er niet meer is.
 
-Ik heb nog steeds geen oplossing voor de zwaarte. Wel heb ik geleerd dat ik er niet tegen hoef te vechten. Het mag er zijn, en ik mag er zacht voor mezelf bij zijn.
+Ik heb nog steeds geen oplossing voor de zwaarte. Wel heb ik geleerd dat ik er niet tegen hoef te vechten. **Het mag er zijn**, en ik mag er zacht voor mezelf bij zijn.
 
 Houdt het te lang aan of wordt het te veel, zoek dan iemand die je vertrouwt of een professional. Dat is ook zelfzorg.
 

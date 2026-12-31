@@ -9,10 +9,10 @@ image: /assets/img/blog/de-shop-is-open-en-ik-ga-even-liggen.jpg
 permalink: /blogs/blog/de-shop-is-open-en-ik-ga-even-liggen/
 ---
 <p>Daar is hij dan. Na een periode die ik alleen maar kan omschrijven als een emotionele en fysieke rollercoaster, staat mijn webshop eindelijk online. Als ik terugkijk op de afgelopen maanden, voelt het bijna onwerkelijk.</p>
-<p>Als HSP is het opzetten van een eigen bedrijf al een intense reis, maar dit combineren met een burn-out en het herstel van een galblaasoperatie? Dat was de ultieme uitdaging. Er waren dagen dat mijn hoofd wilde, maar mijn lichaam luidkeels 'stop' riep. En toch, stapje voor stapje, schets voor schets, is het gelukt.</p>
+<p>Als HSP is het opzetten van een eigen bedrijf al een intense reis, maar dit combineren met een burn-out en het herstel van een galblaasoperatie? Dat was de ultieme uitdaging. Er waren dagen dat mijn hoofd wilde, maar mijn lichaam luidkeels 'stop' riep. En toch, <strong>stapje voor stapje</strong>, schets voor schets, is het gelukt.</p>
 <p>Ik ben ontzettend trots, maar ik ga eerlijk met jullie zijn: ik ben ook uitgeput. De shop staat, de droom is tastbaar. Nu is het tijd voor mij om even op te laden.</p>
 <h2>Kunst voor de Dromers en Voelers (met een Hoofdletter)</h2>
-<p>Ik heb heel bewust gekozen voor een specifieke niche. Mijn kunst is er voor de Dromers, de Voelers en de Mensen die zich vaak 'anders dan anders' voelen. In een wereld die soms hard en snel is, wil ik met mijn werk een veilige haven bieden.</p>
+<p>Ik heb heel bewust gekozen voor een specifieke niche. Mijn kunst is er voor <strong>de Dromers, de Voelers</strong> en de Mensen die zich vaak 'anders dan anders' voelen. In een wereld die soms hard en snel is, wil ik met mijn werk een veilige haven bieden.</p>
 <p>Dit is een ode aan jou, de persoon die de wereld intens beleeft.</p>
 <h2>Waarom kiezen voor 'echte' kunst?</h2>
 <p>In een tijd waarin AI-plaatjes met één klik op de knop verschijnen, kies ik bewust voor het ambacht. Elk werk in de shop heeft een ziel en een verhaal:</p>
@@ -32,5 +32,5 @@ permalink: /blogs/blog/de-shop-is-open-en-ik-ga-even-liggen/
 <li>Schrijf je in voor de nieuwsbrief (zo ben je als eerste op de hoogte).</li>
 <li>Houd de blogs hier op de site in de gaten.</li>
 </ul>
-<p>Voor nu neem ik even een moment van rust, zodat ik daarna weer met frisse energie verder kan bouwen. Bedankt dat je er bent en dat je deel uitmaakt van deze reis.</p>
+<p>Voor nu neem ik <strong>even een moment van rust</strong>, zodat ik daarna weer met frisse energie verder kan bouwen. Bedankt dat je er bent en dat je deel uitmaakt van deze reis.</p>
 <p><em>Bekijk alle <a href="/shop/#kunstprints"><strong>handgemaakte kunstprints</strong></a> in de shop en ontdek wat er bij jou past.</em></p>
