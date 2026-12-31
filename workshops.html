@@ -14,10 +14,23 @@ image: /assets/img/workshops/folklore.jpg
 
 <section class="section" style="padding-top:1rem">
   <div class="container">
+    <div class="ws-aanvraag">
+      <div>
+        <h2>Deze workshops kun je aanvragen</h2>
+        <p>Voor jezelf, met vriendinnen, je team of je school. In mijn atelier in De Wilp of bij jullie op locatie.</p>
+      </div>
+      <a class="button button--paper" href="{{ '/workshops/aanvragen/' | relative_url }}">Workshop aanvragen <span aria-hidden="true">&rarr;</span></a>
+    </div>
     <ul class="ws-keuze">
-      {% for w in ws.lijst %}{% case w.id %}{% when "art-journal" %}{% assign ic = "book" %}{% when "folklore" %}{% assign ic = "penseel" %}{% when "dreamboard" %}{% assign ic = "heart" %}{% else %}{% assign ic = "chat" %}{% endcase %}<li><a href="#{{ w.id }}"><span class="round-icon">{% include icon.html name=ic %}</span><strong>{{ w.kort }}</strong></a></li>
+      {% for w in ws.lijst %}{% case w.id %}{% when "art-journal" %}{% assign ic = "book" %}{% when "folklore" %}{% assign ic = "penseel" %}{% when "dreamboard" %}{% assign ic = "heart" %}{% else %}{% assign ic = "chat" %}{% endcase %}<li><a href="#{{ w.id }}"><span class="round-icon">{% include icon.html name=ic %}</span><strong>{{ w.kort }}</strong><span class="ws-keuze__meer">Bekijk en vraag aan</span></a></li>
       {% endfor %}
     </ul>
+    <h2 class="center ws-stappen__kop">Zo vraag je een workshop aan</h2>
+    <ol class="ws-stappen">
+      <li><strong>Kies een workshop</strong>En vertel met hoeveel personen je komt, en waar.</li>
+      <li><strong>Vul het formulier in</strong>Je hoort binnen 2 werkdagen van me. Je zit nog nergens aan vast.</li>
+      <li><strong>We kiezen samen een dag</strong>Pas als jij akkoord bent, maken we het definitief.</li>
+    </ol>
   </div>
 </section>
 

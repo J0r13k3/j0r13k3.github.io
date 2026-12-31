@@ -1320,7 +1320,19 @@ details.woorden[open] > summary::after { transform: rotate(-135deg) translateY(-
 .ws__meer { margin-top: 2rem; }
 @media (max-width: 900px) { .ws__boven, .ws__groepen { grid-template-columns: 1fr; } .ws__foto { max-width: 460px; } .ws-keuze { grid-template-columns: 1fr 1fr; } }
 @media (max-width: 640px) { .ws__onder { grid-template-columns: 1fr; } }
-@media (max-width: 480px) { .ws-keuze a { padding: 1.1rem .7rem; } .ws-keuze strong { font-size: 1.15rem; } }
+@media (max-width: 480px) { .ws-keuze a { padding: 1.1rem .4rem; } .ws-keuze .ws-keuze__meer { font-size: .78rem; } .ws-keuze strong { font-size: 1.15rem; } }
+
+.ws-aanvraag { display: flex; align-items: center; justify-content: space-between; gap: 1.2rem 2rem; margin-bottom: 1.4rem; padding: 1.6rem 2rem; border-radius: var(--radius); background: var(--forest); color: var(--paper); }
+.ws-aanvraag h2 { margin: 0 0 .3rem; font-size: 1.9rem; color: var(--paper); text-wrap: balance; }
+.ws-aanvraag p { margin: 0; }
+.ws-aanvraag .button { flex: none; }
+.ws-keuze__meer { margin-top: auto; font-size: .85rem; font-weight: 600; color: var(--terra-dark); text-decoration: underline; text-underline-offset: 3px; }
+.ws-stappen__kop { text-wrap: balance; margin: 3rem 0 1.4rem; font-size: 1.9rem; }
+.ws-stappen { list-style: none; counter-reset: stap; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.4rem 2rem; }
+.ws-stappen li { counter-increment: stap; position: relative; padding-left: 3.4rem; }
+.ws-stappen li::before { content: counter(stap); position: absolute; left: 0; top: .1rem; display: grid; place-items: center; width: 2.5rem; height: 2.5rem; border-radius: 50%; background: var(--terra); color: var(--paper); font-family: var(--font-display); font-size: 1.4rem; font-weight: 600; }
+.ws-stappen strong { display: block; font-family: var(--font-display); font-size: 1.3rem; font-weight: 600; line-height: 1.25; color: var(--forest); }
+@media (max-width: 800px) { .ws-aanvraag { flex-direction: column; align-items: flex-start; padding: 1.4rem; } .ws-stappen { grid-template-columns: 1fr; } }
 
 /* Workshop aanvragen */
 .wa { max-width: 760px; }
