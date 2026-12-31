@@ -1,0 +1,69 @@
+# Kopie van _data/workshop_hsp.yml op joriekedejong.nl. Pas eerst daar iets aan en kopieer het bestand dan hierheen.
+# Pagina Workshop hoogsensitiviteit (/workshops/hoogsensitiviteit/).
+# Titel, leeftijd en 'wat gaan we doen' staan in _data/workshops.yml bij de id 'hoogsensitiviteit'.
+themas:
+  - titel: Wat het is, en wat niet
+    icoon: hart
+    tekst: Hoogsensitiviteit is een eigenschap, geen ziekte. Je hoort hoe je het herkent en welke verhalen erover niet kloppen.
+  - titel: Als het te veel wordt
+    icoon: batterij
+    tekst: Hoe overprikkeling ontstaat, wat je lijf dan doet en welke kleine signalen je eerder kunt leren zien.
+  - titel: Grenzen en opladen
+    icoon: grens
+    tekst: Wat kost energie en wat geeft energie? En hoe zeg je dat, zonder je schuldig te voelen?
+  - titel: Waar het op kan lijken
+    icoon: kompas
+    tekst: Hoogsensitiviteit lijkt soms op ADHD, autisme, angst of een burn-out. Ik vertel wanneer het goed is om met je huisarts te praten.
+  - titel: De mooie kanten
+    icoon: palet
+    tekst: Veel merken, diep nadenken, meevoelen en creatief zijn. Ook daar maken we ruimte voor.
+  - titel: Rekening houden met elkaar
+    icoon: chat
+    tekst: Wat helpt in de klas, thuis of op het werk? Vaak zijn het kleine dingen die veel verschil maken.
+
+groepen:
+  - titel: Middelbare scholieren
+    icoon: boek
+    tekst: Voor een klas, mentorles of projectdag. Over volle gangen, vrienden, je telefoon en erbij horen. Niemand hoeft iets persoonlijks te delen.
+  - titel: Studenten
+    icoon: diploma
+    tekst: Voor mbo, hbo en universiteit. Over studiedruk, drukke dagen, stage en keuzes maken. Ook voor opleidingen in zorg, onderwijs en welzijn.
+  - titel: Volwassenen
+    icoon: huis
+    tekst: Voor jezelf, met een vriendin of met een eigen groep. Met meer verdieping, over werk, gezin, grenzen en opladen na een drukke dag.
+  - titel: Ouders en docenten
+    icoon: chat
+    tekst: Voor een ouderavond of een studiemiddag op de middelbare school. Hoe herken je een gevoelige puber, en wat helpt?
+  - titel: Zorg en welzijn
+    icoon: hart
+    tekst: Voor zorgteams, wijkteams, begeleiders en vrijwilligers die met gevoelige mensen werken.
+  - titel: Bedrijven en teams
+    icoon: batterij
+    tekst: Voor een teamdag of een middag met collega's. Over drukke kantoren, volle agenda's en rekening houden met elkaar.
+
+stappen:
+  - titel: We maken kennis
+    tekst: Je vertelt wat er bij jullie speelt en voor wie de workshop is.
+  - titel: Ik maak hem passend
+    tekst: De uitleg, de voorbeelden en de opdracht sluiten aan bij jullie leeftijd en groep.
+  - titel: Ik kom naar jullie toe
+    tekst: Met alle materialen. Jullie zorgen voor een ruimte met tafels en stoelen, en voor iets te drinken.
+
+prijzen:
+  - titel: School of opleiding
+    contact: true
+    tekst: Een les van 90 minuten, op jullie eigen plek.
+  - titel: Bedrijf, zorg of welzijn
+    contact: true
+    tekst: Een workshop van 2,5 uur met een rustige pauze.
+  - titel: Eigen groep op locatie
+    prijs: "€ 45"
+    per: per persoon
+    tekst: Voor particulieren, vanaf 5 personen. 2,5 uur.
+  - titel: Samen in mijn atelier
+    prijs: "€ 49"
+    per: per persoon
+    tekst: Vanaf 2 en met maximaal 4 personen. 2,5 uur, met thee, koffie en iets lekkers.
+  - titel: Privé in mijn atelier
+    contact: true
+    tekst: Jij en ik, 2,5 uur, met alle aandacht voor jouw vragen.

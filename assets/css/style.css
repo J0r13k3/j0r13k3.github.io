@@ -198,7 +198,7 @@ p { margin: 0 0 1.1em; }
 .site-nav a[aria-current="page"] { border-bottom-color: var(--terra); }
 /* Klein linkje naar de coaching (joriekedejong.nl): apart van de gewone menupagina's */
 .site-nav a { white-space: nowrap; }
-@media (min-width: 1181px) and (max-width: 1360px) {
+@media (min-width: 1301px) and (max-width: 1440px) {
   .site-nav ul { gap: 1.05rem; }
   .site-nav a { letter-spacing: .08em; }
   .site-nav__extern { padding-left: .9rem; }
@@ -221,7 +221,7 @@ p { margin: 0 0 1.1em; }
 .etsy-badge:hover { color: var(--paper); transform: rotate(-4deg) scale(1.05); }
 .nav-toggle { display: none; }
 
-@media (max-width: 1180px) {
+@media (max-width: 1300px) {
   .site-header__inner { gap: 1rem; }
   .etsy-badge { display: none; }
   .nav-toggle {
@@ -796,13 +796,13 @@ h1, h2, h3, .make-card__list strong, .product-card h3 { overflow-wrap: break-wor
   .intro-row__grid, .shop-teaser__grid { grid-template-columns: 1fr; }
   .hello-card { max-width: 720px; }
 }
-@media (max-width: 1180px) {
+@media (max-width: 1300px) {
   /* sluitknop altijd in beeld als het menu open is, ook na scrollen */
   .nav-open .nav-toggle { position: fixed; top: 1rem; right: 1rem; }
   .site-nav { overflow-y: auto; padding: 4.5rem 0 2rem; }
   .site-nav ul { margin: auto 0; }
 }
-@media (max-width: 1180px) and (max-height: 520px) {
+@media (max-width: 1300px) and (max-height: 520px) {
   .site-nav ul { gap: .4rem; }
   .site-nav a { font-size: 1.5rem; }
 }
@@ -1291,3 +1291,34 @@ details.woorden[open] > summary::after { transform: rotate(-135deg) translateY(-
 .prose .post-test:hover { transform: translateY(-2px); }
 .prose .post-test strong { display: block; color: var(--terra-dark); font-weight: 600; }
 .post-test__pijl { flex: none; font-size: 1.3rem; color: var(--terra-dark); }
+
+/* Workshops */
+.ws-keuze { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.2rem; }
+.ws-keuze a { display: flex; flex-direction: column; align-items: center; gap: .8rem; height: 100%; padding: 1.4rem 1rem; text-align: center; text-decoration: none; background: var(--paper-3); border-radius: var(--radius); box-shadow: 0 0 0 1px var(--line); transition: transform .2s; }
+.ws-keuze a:hover { transform: translateY(-3px); }
+.ws-keuze .round-icon { margin: 0; width: 64px; height: 64px; }
+.ws-keuze .round-icon .icon { width: 32px; height: 32px; }
+.ws-keuze strong { font-family: var(--font-display); font-size: 1.3rem; font-weight: 600; line-height: 1.2; color: var(--forest); }
+.ws, #waar, #praktisch, #agenda { scroll-margin-top: 5rem; }
+.ws__boven { grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); }
+.ws__foto { aspect-ratio: 1; }
+.ws__foto img { width: 100%; height: 100%; object-fit: cover; }
+.ws h2 { text-wrap: balance; }
+.ws .script { margin-bottom: .6rem; }
+.ws__feiten { margin: 1.4rem 0 1.6rem; padding-top: 1.2rem; border-top: 1px solid var(--line); }
+.ws__feiten li { margin-bottom: .4rem; }
+.ws__onder { display: grid; grid-template-columns: 1fr 1fr; gap: 1.4rem; margin-top: 2.4rem; }
+.ws__onder ol { margin: 0; padding-left: 1.3em; }
+.ws__onder li { margin-bottom: .5em; }
+.ws__onder li::marker { color: var(--terra); font-weight: 700; }
+.ws .card p:last-child, #waar .card p:last-child, #praktisch .card p:last-child { margin-bottom: 0; }
+.ws__groepkop { margin: 3rem 0 1.4rem; font-size: 1.9rem; }
+.ws__groepen { grid-template-columns: repeat(3, 1fr); margin-top: 1.6rem; }
+.ws__prijs { margin-bottom: .5rem; }
+.ws__prijs strong { font-family: var(--font-display); font-size: 2rem; line-height: 1.1; color: var(--terra); }
+.ws__balk { margin: 1.4rem 0 0; padding: 1.2rem 1.6rem; border-radius: var(--radius); background: var(--paper-2); }
+.ws__meer { margin-top: 2rem; }
+.ws__klein { margin: 0; font-size: .88rem; color: var(--ink-soft); }
+@media (max-width: 900px) { .ws__boven, .ws__groepen { grid-template-columns: 1fr; } .ws__foto { max-width: 460px; } .ws-keuze { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 640px) { .ws__onder { grid-template-columns: 1fr; } }
+@media (max-width: 480px) { .ws-keuze a { padding: 1.1rem .7rem; } .ws-keuze strong { font-size: 1.15rem; } }

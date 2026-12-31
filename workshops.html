@@ -1,0 +1,130 @@
+---
+layout: default
+title: Creatieve workshops
+seo_titel: "Creatieve workshops in Groningen en op locatie"
+description: "Creatieve workshops van illustrator Jorieke de Jong: art journal, je eigen volksverhaal, dreamboard en hoogsensitiviteit. In De Wilp of op locatie."
+permalink: /workshops/
+canonical_url: "https://joriekedejong.nl/workshops/"
+sitemap: false
+image: /assets/img/workshops/folklore.jpg
+---
+{% comment %} Teksten en prijzen: _data/workshops.yml en _data/workshop_hsp.yml. Aanvragen en voorwaarden staan op joriekedejong.nl. {% endcomment %}
+{% assign ws = site.data.workshops %}{% assign p = ws.praktisch %}{% assign cs = "https://joriekedejong.nl" %}
+{% include page-hero.html kicker="Workshops" title="Samen iets maken" intro="Voor volle hoofden, nieuwsgierige handen en iedereen die even wil landen. Je hoeft niets te kunnen." %}
+
+<section class="section" style="padding-top:1rem">
+  <div class="container">
+    <ul class="ws-keuze">
+      {% for w in ws.lijst %}{% case w.id %}{% when "art-journal" %}{% assign ic = "book" %}{% when "folklore" %}{% assign ic = "penseel" %}{% when "dreamboard" %}{% assign ic = "heart" %}{% else %}{% assign ic = "chat" %}{% endcase %}<li><a href="#{{ w.id }}"><span class="round-icon">{% include icon.html name=ic %}</span><strong>{{ w.kort }}</strong></a></li>
+      {% endfor %}
+    </ul>
+  </div>
+</section>
+
+{% if ws.gepland.size > 0 %}
+<section class="section" id="agenda" style="padding-top:0">
+  <div class="container narrow">
+    <p class="script center">Schuif aan</p>
+    <h2 class="center">Geplande workshops</h2>
+    <div class="cards">
+      {% for g in ws.gepland %}{% assign w = ws.lijst | where: "id", g.workshop | first %}<div class="card"><h3>{{ w.kort }}</h3><p><strong>{{ g.datum }}{% if g.tijd %}, {{ g.tijd }}{% endif %}</strong><br>{{ g.plek }}{% if g.prijs %}<br>{{ g.prijs }} per persoon{% endif %}{% if g.plekken %}<br>{{ g.plekken }}{% endif %}</p><a class="button button--small button--terra" href="{{ cs }}/workshops/aanvragen/?workshop={{ w.id }}&amp;datum={{ g.datum | url_encode }}">Meld je aan</a></div>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+{% endif %}
+
+{% for w in ws.lijst %}{% assign vlak = forloop.index | modulo: 2 %}
+<section class="section{% if vlak == 1 %} section--paper2{% endif %} ws" id="{{ w.id }}">
+  {% if vlak == 1 %}{% include edge.html variant=1 %}{% endif %}
+  <div class="container">
+    <div class="split split--top ws__boven">
+      <div class="photo-frame ws__foto"><img src="{{ w.id | prepend: '/assets/img/workshops/' | append: '.jpg' | relative_url }}" alt="{{ w.alt }}" loading="lazy"></div>
+      <div>
+        <p class="script">{{ w.haak }}</p>
+        <h2>{{ w.titel }}</h2>
+        {% if w.extra %}<p><strong>{{ w.extra }}</strong></p>{% endif %}
+        {% for t in w.tekst %}<p>{{ t }}</p>{% endfor %}
+        <ul class="list-arrows ws__feiten">
+          <li><strong>Voor:</strong> {{ w.leeftijd }}</li>
+          <li><strong>Samen, 2 tot 4 personen:</strong> {{ w.prijs }} per persoon</li>
+          {% for f in ws.kort %}<li><strong>{{ f.label }}:</strong> {% if f.contact %}<a href="{{ '/contact/' | relative_url }}">{{ f.tekst }}</a>{% elsif f.locatie and w.prijs_locatie %}{{ w.prijs_locatie }} per persoon{% else %}{{ f.tekst }}{% endif %}</li>
+          {% endfor %}{% if w.apart %}<li><strong>School, zorg of bedrijf:</strong> <a href="{{ '/contact/' | relative_url }}">neem contact op</a></li>{% endif %}
+        </ul>
+        <div class="button-row">
+          <a class="button button--terra" href="{{ cs }}/workshops/aanvragen/?workshop={{ w.id }}">Workshop aanvragen <span aria-hidden="true">&rarr;</span></a>
+          <a class="button button--ghost" href="#praktisch">Alle prijzen</a>
+        </div>
+      </div>
+    </div>
+    <div class="ws__onder">
+      <div class="card">
+        <h3>Wat gaan we doen?</h3>
+        <ol>{% for d in w.doen %}<li>{{ d }}</li>{% endfor %}</ol>
+      </div>
+      <div class="card">
+        <h3>Wat het je kan brengen</h3>
+        <p>{{ w.brengt }}</p>
+        <h3>Voor wie</h3>
+        <p>{{ w.voor }}</p>
+        <h3>Je neemt mee naar huis</h3>
+        <p>{{ w.mee }}</p>
+      </div>
+    </div>
+    {% if w.apart %}
+    <h3 class="center ws__groepkop">Aangepast aan jouw leeftijd en groep</h3>
+    <div class="cards ws__groepen">
+      {% for g in site.data.workshop_hsp.groepen %}<div class="card"><h3>{{ g.titel }}</h3><p>{{ g.tekst }}</p></div>
+      {% endfor %}
+    </div>
+    <p class="center ws__meer"><a class="link-more" href="{{ cs }}/workshops/hoogsensitiviteit/">Lees alles over deze workshop op joriekedejong.nl</a></p>
+    {% endif %}
+  </div>
+  {% if vlak == 1 %}{% include edge.html variant=2 position="bottom" %}{% endif %}
+</section>
+{% endfor %}
+
+<section class="section section--paper2" id="waar">
+  {% include edge.html variant=2 %}
+  <div class="container">
+    <p class="script center">Alleen of met een groep</p>
+    <h2 class="center">Waar en met hoeveel personen?</h2>
+    <div class="cards ws__groepen">
+      <div class="card">
+        <h3>In mijn atelier</h3>
+        <p><strong>Samen met 2 tot 4 personen, of privé</strong></p>
+        <p>Atelier InnerSpark in De Wilp is klein en rustig. Je hebt er alle aandacht en ruimte om in je eigen tempo te werken. Kom je alleen? Dan kan het privé, of je sluit aan op een geplande dag.</p>
+        <p>Er lopen katten rond, dus laat het me vooraf weten als je allergisch bent of ze liever niet tegenkomt.</p>
+      </div>
+      <div class="card">
+        <h3>Op locatie met je eigen groep</h3>
+        <p><strong>Vanaf 5 personen</strong></p>
+        <p>Zijn jullie met meer dan 4? Dan is mijn atelier te klein. Ik kom naar jullie toe, of we zoeken samen iets geschikts. Bijvoorbeeld op het werk, in de bibliotheek of in een dorpshuis.</p>
+      </div>
+      <div class="card">
+        <h3>Op een geplande dag</h3>
+        <p><strong>Ook als je alleen komt</strong></p>
+        <p>Soms organiseer ik zelf een workshop op locatie, op een vaste dag. Dan meld je je los aan en hoef je geen groep te regelen.</p>
+        {% if ws.gepland.size > 0 %}<p><a href="#agenda">Bekijk de geplande workshops</a>.</p>{% else %}<p>Er staat nu nog geen datum. <a href="{{ cs }}/workshops/aanvragen/?waar=gepland">Laat me weten</a> welke workshop je graag wilt doen, dan hoor je van me zodra er een dag gepland is.</p>{% endif %}
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="praktisch">
+  <div class="container">
+    <p class="script center">Goed om te weten</p>
+    <h2 class="center">Prijzen en praktisch</h2>
+    <div class="ws__onder">
+      {% for x in ws.prijzen %}<div class="card"><h3>{{ x.titel }}</h3><p class="ws__prijs">{% if x.contact %}<a href="{{ '/contact/' | relative_url }}">Neem contact op</a>{% else %}<strong>{{ x.prijs }}</strong> {{ x.per }}{% endif %}</p><p>{{ x.tekst }}</p></div>
+      {% endfor %}
+      <div class="card"><h3>Dit zit erbij</h3><p>{{ p.inbegrepen }}</p><p><strong>Duur:</strong> {{ p.duur }}.</p></div>
+    </div>
+    <p class="ws__balk"><strong>Op locatie komt er nog bij:</strong> mijn reiskosten. En de huur van een zaal, als jullie zelf geen plek hebben. Je hoort vooraf precies hoeveel dat is. Koffie, thee en iets lekkers regelen jullie zelf.</p>
+    <p class="center ws__meer">Een workshop is geen therapie of behandeling. Je mag altijd even pauzeren of stoppen.<br>Lees voor je boekt de <a href="{{ cs }}/workshops/voorwaarden/">voorwaarden voor workshops</a>.</p>
+    <p class="center"><a class="button button--terra" href="{{ cs }}/workshops/aanvragen/">Workshop aanvragen <span aria-hidden="true">&rarr;</span></a></p>
+    <p class="center ws__klein">Het aanvraagformulier staat op mijn coachingsite, joriekedejong.nl.</p>
+  </div>
+</section>
+
+{% include cta.html title="Twijfel je nog?" text="Heb je een vraag over een workshop, of een eigen idee voor je groep? Ik hoor graag van je!" %}

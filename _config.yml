@@ -45,6 +45,8 @@ navigation:
     url: /portfolio/
   - title: Maatwerk
     url: /maatwerk/
+  - title: Workshops
+    url: /workshops/
   - title: Shop
     url: /shop/
   - title: Markten
@@ -63,6 +65,8 @@ footer_navigation:
     url: /maatwerk/
   - title: Geboortekaartje op maat
     url: /maatwerk/geboortekaartje/
+  - title: Workshops
+    url: /workshops/
   - title: Shop
     url: /shop/
   - title: Markten
