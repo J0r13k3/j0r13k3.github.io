@@ -78,7 +78,7 @@ Je hebt drie antwoorden: ja, nee en onderhandelen. Wij HSP’ers [zeggen vaak ov
 
 Liefdevol zijn voor jezelf is voor veel van ons moeilijk. Dan kan nieuwsgierigheid een zachtere ingang zijn: wat is dit nu eigenlijk? Waarom denk ik dit? [Waar voel ik het in mijn lijf?](/blogs/blog/je-lichaam-als-kompas-hoogsensitief-leren-luisteren-naar-je-emoties/)
 
-Ik teken mijn gevoel wel eens in mijn dagboek, als body map. Het zit in mijn buik en het ziet eruit zoals dit. Zo krijgt het bestaansrecht en voelt het zich gehoord. Gevoelens die steeds terugkomen willen iets vertellen. Ik zie het ook als een gekwetst kind in mij dat aandacht nodig heeft, zoals je een kind zou troosten.
+Ik teken mijn gevoel wel eens in mijn dagboek, als body map. Het zit in mijn buik. Zo krijgt het bestaansrecht en voelt het zich gehoord. Gevoelens die steeds terugkomen willen iets vertellen. Ik zie het ook als een gekwetst kind in mij dat aandacht nodig heeft, zoals je een kind zou troosten.
 
 ### 3. Kernwaarden
 
