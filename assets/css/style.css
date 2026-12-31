@@ -1367,3 +1367,8 @@ details.woorden[open] > summary::after { transform: rotate(-135deg) translateY(-
 .vw-tabel th, .vw-tabel td { width: 50%; padding: .9rem 1.1rem; text-align: left; vertical-align: top; }
 .vw-tabel th { background: var(--paper-2); color: var(--forest); }
 .vw-tabel tbody tr + tr td { border-top: 1px solid var(--line); }
+
+/* Bedrijfsgegevens in de footer */
+.site-footer__bedrijf { padding-inline: 1.2rem; }
+.site-footer__bedrijf span { white-space: nowrap; }
+.site-footer__bedrijf + .site-footer__copy { margin-top: .5rem; }

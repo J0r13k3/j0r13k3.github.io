@@ -26,7 +26,7 @@ linkedin: joriekedejong
 formspree_id: ""
 # Aanvraagformulier voor workshops (/workshops/aanvragen/): zelfde Formspree-formulier als joriekedejong.nl
 workshop_formspree_id: "meakqylo"
-# Bedrijfsgegevens in de voorwaarden voor workshops
+# Bedrijfsgegevens. KvK en btw-id staan in de footer; het adres alleen klein bij Contact, in de privacyverklaring en in de voorwaarden
 adres: "Oosterweg 8, 9367 RL De Wilp"
 kvk: "68073771"
 btw_id: "NL004857635B34"
