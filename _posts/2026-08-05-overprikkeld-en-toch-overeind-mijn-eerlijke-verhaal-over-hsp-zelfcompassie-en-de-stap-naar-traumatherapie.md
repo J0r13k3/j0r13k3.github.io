@@ -1,15 +1,15 @@
 ---
-title: "Overprikkeld en toch overeind: mijn eerlijke verhaal over HSP, zelfcompassie en de stap naar traumatherapie"
-seo_titel: "Overprikkeld en toch overeind: HSP en traumatherapie"
-description: "Ik deel eerlijk hoe overprikkeling mij als HSP raakt, na een drukke periode met operaties, mijn website en marktvoorbereidingen."
+title: "Overprikkeld en toch overeind: mijn stap naar traumatherapie"
+description: "Mijn eerlijke verhaal over ernstige overprikkeling als HSP, wat zelfcompassie en mindfulness mij geven, en de stap naar traumatherapie."
 categorie: "Mijn verhaal"
 woorden: ["overprikkeling", "zelfcompassie", "mindfulness", "mentale gezondheid", "trauma", "groeien", "patronen"]
 date: 2026-08-05T16:09:55+02:00
-intro: "Ik deel eerlijk hoe overprikkeling mij als HSP raakt, na een drukke periode met operaties, mijn website en marktvoorbereidingen. Rond mijn 39e worstel ik met existentiële vragen: ouder worden, bang om mijn ouders te verliezen, geen tweede kind krijgen. Mindfulness en zelfcompassie (onderbouwd met onderzoek van Neff en Kabat-Zinn) helpen me erdoorheen, al blijft het toepassen op mezelf lastiger dan het aan cliënten leren. Ik sluit af met een grote stap: ik ga eindelijk traumatherapie doen."
+intro: "Twee operaties, grote vragen en een vol hoofd. Dit helpt me erdoorheen, en deze stap durf ik nu eindelijk te zetten."
 image: /assets/img/blog/overprikkeld-en-toch-overeind-mijn-eerlijke-verhaal-over-hsp-zelfcompassie-en-de-stap-naar-traumatherapie.jpg
 permalink: /blogs/blog/overprikkeld-en-toch-overeind-mijn-eerlijke-verhaal-over-hsp-zelfcompassie-en-de-stap-naar-traumatherapie/
 canonical_url: "https://joriekedejong.nl/blogs/blog/overprikkeld-en-toch-overeind-mijn-eerlijke-verhaal-over-hsp-zelfcompassie-en-de-stap-naar-traumatherapie/"
 sitemap: false
+last_modified_at: 2026-12-31
 ---
 <p>Het blijft lastig, om te zijn. Gewoon te zijn, zonder dat er iets moet. Ik merk dat ik daar nog steeds mee worstel. Maar ik heb geleerd dat <strong>kwetsbaarheid tonen mij juist moed geeft</strong>. Houvast. Alsof ik door het hardop te zeggen, weer even kan ademen.<br></p>
 <p>Dus ik ben eerlijk. Ook nu weer.</p>

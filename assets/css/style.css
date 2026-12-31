@@ -1285,3 +1285,9 @@ details.woorden[open] > summary::after { transform: rotate(-135deg) translateY(-
 /* Leestijd bij blogs */
 .post-card .post-card__tijd { display: flex; align-items: center; gap: .35rem; margin: 0 0 .5rem; font-size: .82rem; color: var(--ink-soft); }
 .post-card__tijd svg { width: 1.1em; height: 1.1em; flex: none; color: var(--terra); }
+
+/* Link naar de HSP-test onder elke blog */
+.prose .post-test { display: flex; align-items: center; justify-content: space-between; gap: 1.2rem; margin: 3rem 0 0; padding: 1.2rem 1.6rem; border-radius: var(--radius); background: var(--paper-2); color: var(--ink); text-decoration: none; line-height: 1.55; transition: transform .2s; }
+.prose .post-test:hover { transform: translateY(-2px); }
+.prose .post-test strong { display: block; color: var(--terra-dark); font-weight: 600; }
+.post-test__pijl { flex: none; font-size: 1.3rem; color: var(--terra-dark); }

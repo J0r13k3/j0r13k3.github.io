@@ -1,14 +1,15 @@
 ---
-title: "HSP en seizoensverandering: dit gebeurt er in jouw brein en lijf"
-description: "Iedereen verwacht dat je opleeft als de lente aankomt. En ergens wil je dat ook. Maar als hoogsensitief persoon vraagt elke seizoenswissel veel van je…"
+title: "Moe in de lente? Dit doet een nieuw seizoen met je als HSP"
+description: "Moe of somber als de lente begint? Lees waarom een nieuw seizoen zoveel vraagt van HSP's, met 6 tips voor een zachtere overgang."
 categorie: "Hoogsensitiviteit"
 woorden: ["seizoenen", "natuur", "zenuwstelsel", "lichaam", "ademhaling", "tips"]
 date: 2026-05-04T12:46:25+02:00
-intro: "Iedereen verwacht dat je opleeft als de lente aankomt. En ergens wil je dat ook. Maar als hoogsensitief persoon vraagt elke seizoenswissel veel van je zenuwstelsel: wisselend licht, schommelende temperaturen, een wereld die ineens weer vol lawaai en geuren is. In deze blog lees je waarom jouw lijf zo reageert, én 6 concrete tips om de overgang naar de lente wat zachter te maken."
+intro: "Iedereen leeft op, en jij ligt moe op de bank. Je leest waarom je lijf zo reageert, met 6 tips voor een zachtere overgang."
 image: /assets/img/blog/hsp-en-seizoensverandering-dit-gebeurt-er-in-jouw-brein-en-lijf.jpg
 permalink: /blogs/blog/hsp-en-seizoensverandering-dit-gebeurt-er-in-jouw-brein-en-lijf/
 canonical_url: "https://joriekedejong.nl/blogs/blog/hsp-en-seizoensverandering-dit-gebeurt-er-in-jouw-brein-en-lijf/"
 sitemap: false
+last_modified_at: 2026-12-31
 ---
 <p>Het is maandag en ik kijk naar buiten. Waar is die gele bal in de lucht? Het enige wat ik nu zie is grijs, grijs en nog eens grijs. Mijn mood zakt naar beneden. En ik zit weer met een dekentje op de bank, ontzettend moe.</p>
 <p>Elk jaar is het hetzelfde.</p>

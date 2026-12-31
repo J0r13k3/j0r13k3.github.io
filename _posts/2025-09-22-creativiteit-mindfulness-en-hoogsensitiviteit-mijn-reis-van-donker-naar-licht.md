@@ -1,18 +1,18 @@
 ---
-title: "Creativiteit, mindfulness en hoogsensitiviteit: mijn reis van donker naar licht"
-seo_titel: "Creativiteit, mindfulness en HSP: van donker naar licht"
-description: "Hoogsensitiviteit kan je soms overspoelen, maar het kan ook een bron van kracht zijn. In mijn blog deel ik hoe creativiteit, mindfulness en yin yoga mij…"
+title: "Van donker naar licht: hoe creativiteit mij hielp als HSP"
+description: "Mijn verhaal over angst en depressie als HSP, en hoe creativiteit, mindfulness en yin yoga mij hielpen. Met oefeningen voor thuis."
 categorie: "Creativiteit"
 woorden: ["creativiteit", "mindfulness", "yoga", "mentale gezondheid", "emoties", "lichaam", "tips"]
 date: 2025-09-22T13:52:32+02:00
-intro: "Hoogsensitiviteit kan je soms overspoelen, maar het kan ook een bron van kracht zijn. In mijn blog deel ik hoe creativiteit, mindfulness en yin yoga mij hebben geholpen om angst en depressie te doorbreken. Met praktische tips en eenvoudige oefeningen nodig ik je uit om zelf te ervaren hoe kunst en aanwezigheid je meer balans, helderheid en vreugde kunnen geven."
+intro: "Jarenlang had ik last van angst en sombere periodes. Creativiteit, mindfulness en yin yoga gaven me weer lucht."
 image: /assets/img/blog/creativiteit-mindfulness-en-hoogsensitiviteit-mijn-reis-van-donker-naar-licht.jpg
 permalink: /blogs/blog/creativiteit-mindfulness-en-hoogsensitiviteit-mijn-reis-van-donker-naar-licht/
 canonical_url: "https://joriekedejong.nl/blogs/blog/creativiteit-mindfulness-en-hoogsensitiviteit-mijn-reis-van-donker-naar-licht/"
 sitemap: false
+last_modified_at: 2026-12-31
 ---
 <div>
-<p>Hoogsensitiviteit is <strong>een superkracht én een valkuil</strong>. Als hoogsensitief persoon ben ik iemand die geluiden, geuren en emoties van anderen als een spons opzuigt. Dat maakt mijn leven rijk, maar het kan ook super vermoeiend zijn. Jarenlang worstelde ik met depressieve periodes en angstaanvallen. In deze blog deel ik hoe ik dankzij creativiteit, mindfulness en yin yoga weer ademruimte vond en… hoe jij dit ook kunt toepassen.</p>
+<p>Hoogsensitiviteit is <strong>een superkracht én een valkuil</strong>. Ik zuig geluiden, geuren en <a href="/blogs/blog/emoties-overnemen-van-anderen-als-hsp-herken-je-dit/">emoties van anderen</a> op als een spons. Dat maakt mijn leven rijk, en soms ook super vermoeiend. Dit hielp mij, en misschien jou ook.</p>
 </div>
 <div>
 <p><strong>De sluier van depressie en angst</strong></p>

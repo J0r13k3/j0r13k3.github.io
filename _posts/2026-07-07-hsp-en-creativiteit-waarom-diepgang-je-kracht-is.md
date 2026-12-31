@@ -1,14 +1,15 @@
 ---
 title: "HSP en creativiteit: waarom diepgang je kracht is"
-description: "Inspiratie is voor mij brandstof, geen extraatje. Het overkomt me spontaan, vanuit kleine dingen, en voelt als een fysieke kracht door mijn hele lijf."
+description: "Als HSP verwerk je alles dieper, en juist daar komt creativiteit vandaan. Lees waarom diepgang je kracht is en hoe ik inspiratie vind."
 categorie: "Creativiteit"
 woorden: ["creativiteit", "inspiratie", "kunst", "zelfkennis"]
 date: 2026-07-07T13:49:55+02:00
-intro: "Inspiratie is voor mij brandstof, geen extraatje. Het overkomt me spontaan, vanuit kleine dingen, en voelt als een fysieke kracht door mijn hele lijf. Als HSP verwerk ik alles dieper. Die diepgang is de bron van mijn creativiteit: geïnspireerd zijn voelt als urgentie, niet geïnspireerd voelt vlak. Zo is inspiratie zoeken voor mij een graadmeter voor balans. Meer inspiratie vind ik door open te staan voor nieuwe ervaringen: nieuwe plekken, folklore, films op een dieper niveau, ruimte in mijn hoofd. Ik gebruik het overal: illustraties, recepten, spelletjes met mijn dochter. Een lifestyle, geen luxe."
+intro: "Inspiratie is voor mij brandstof, geen extraatje. Over hoe diep verwerken en creativiteit bij elkaar horen."
 image: /assets/img/blog/hsp-en-creativiteit-waarom-diepgang-je-kracht-is.jpg
 permalink: /blogs/blog/hsp-en-creativiteit-waarom-diepgang-je-kracht-is/
 canonical_url: "https://joriekedejong.nl/blogs/blog/hsp-en-creativiteit-waarom-diepgang-je-kracht-is/"
 sitemap: false
+last_modified_at: 2026-12-31
 ---
 <p>Ken je dat gevoel? Je ziet iets, hoort iets, of loopt gewoon door de tuin en ineens gebeurt er iets vanbinnen. Een vonk. Voor mij is dát inspiratie. En als hoogsensitief persoon en illustrator is het geen leuk extraatje. <strong>Het is brandstof.</strong> Letterlijk.</p>
 
@@ -18,7 +19,7 @@ sitemap: false
 
 <h3>Waarom diepgang zo bij ons hoort</h3>
 <p>Als HSP <strong>verwerken we alles nu eenmaal dieper</strong>. We denken door op wat we zien, voelen en meemaken. We hebben een rijke binnenwereld en dat is precies waarom inspiratie zoeken bij ons hoort als ademhalen. Het is geen bijzaak, het is hoe we in elkaar zitten.<br></p>
-<p>Diegene die de term HSP ooit bedacht, Elaine Aron, noemt die diepgaande verwerking zelfs het belangrijkste kenmerk van hoogsensitiviteit. Meer nog dan overprikkeling, waar we het vaak over hebben. En dat vind ik zo mooi. Want wat vaak als "te veel" wordt gezien, is precies de plek waar onze creativiteit vandaan komt. Wij voelen niet alleen meer, we verwerken ook meer. Daarom zijn diepgang en creativiteit voor ons geen luxe, maar <strong>een basisbehoefte</strong>.</p>
+<p>Diegene die de term HSP ooit bedacht, Elaine Aron, noemt die diepgaande verwerking zelfs het <a href="https://joriekedejong.nl/hsp-test/">belangrijkste kenmerk van hoogsensitiviteit</a>. Meer nog dan <a href="/blogs/blog/hsp-en-een-overprikkeld-zenuwstelsel-zo-kom-je-weer-tot-rust/">overprikkeling</a>, waar we het vaak over hebben. En dat vind ik zo mooi. Want wat vaak als "te veel" wordt gezien, is precies de plek waar onze creativiteit vandaan komt. Wij voelen niet alleen meer, we verwerken ook meer. Daarom zijn diepgang en creativiteit voor ons geen luxe, maar <strong>een basisbehoefte</strong>.</p>
 
 <h3>Hoe weet je dat je geïnspireerd bent?</h3>
 <p>Voor mij is het simpel te herkennen. Het voelt alsof er iets in me stroomt. Een innerlijke urgentie. Ik moet dan echt iets doen met die energie, anders voelt het alsof ik iets tegenhoud.</p>

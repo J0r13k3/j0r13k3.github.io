@@ -12,6 +12,10 @@ layout: default
   {% if page.image %}<div class="post-cover"><img src="{{ page.image | relative_url }}" alt="{{ page.image_alt | default: page.title | escape }}" fetchpriority="high"></div>{% endif %}
   <div class="prose">
     {{ content }}
+      {% comment %} Link naar de HSP-test. Niet bij een blog? Zet hsp_test: false in de front matter {% endcomment %}
+      {% if page.canonical_url and page.hsp_test != false %}
+      <a class="post-test" href="https://joriekedejong.nl/hsp-test/"><span><strong>Herken je jezelf hierin?</strong> Doe de gratis HSP-test en ontdek hoe hoogsensitief jij bent.</span><span class="post-test__pijl" aria-hidden="true">&rarr;</span></a>
+      {% endif %}
     {% if page.woorden %}
     <div class="post-woorden">
       <p class="woorden__label">{% include sparkle.html %} Meer lezen over:</p>

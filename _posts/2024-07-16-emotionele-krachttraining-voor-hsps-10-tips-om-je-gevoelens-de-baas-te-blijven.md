@@ -1,19 +1,19 @@
 ---
-title: "Emotionele krachttraining voor HSP’s: 10 tips om je gevoelens de baas te blijven"
-seo_titel: "Emotionele krachttraining voor HSP’s: 10 tips"
-description: "Ben je hoogsensitief en voelt het leven soms als een emotionele achtbaan? Je bent niet alleen."
+title: "Heftige emoties als HSP: 10 tips om ermee om te gaan"
+description: "Voelt het leven soms als een emotionele achtbaan? Lees waarom emoties bij HSP's zo sterk binnenkomen, met 10 tips die helpen."
 categorie: "Hoogsensitiviteit"
 woorden: ["emoties", "grenzen", "zelfzorg", "tips"]
 date: 2024-07-16T10:42:13+02:00
-intro: "Ben je hoogsensitief en voelt het leven soms als een emotionele achtbaan? Je bent niet alleen. HSP's ervaren emoties intenser door scherpere zintuigen en diepere verwerking van prikkels, wat kan leiden tot overweldiging en uitputting. Ontdek hoe je deze emoties beter kunt begrijpen en reguleren en hoe je balans kunt vinden tussen de pieken en dalen."
+intro: "Voelt het leven soms als een emotionele achtbaan? Je leest waarom emoties bij jou zo sterk binnenkomen, en 10 tips die helpen."
 image: /assets/img/blog/emotionele-krachttraining-voor-hsps-10-tips-om-je-gevoelens-de-baas-te-blijven.jpg
 permalink: /blogs/blog/emotionele-krachttraining-voor-hsps-10-tips-om-je-gevoelens-de-baas-te-blijven/
 canonical_url: "https://joriekedejong.nl/blogs/blog/emotionele-krachttraining-voor-hsps-10-tips-om-je-gevoelens-de-baas-te-blijven/"
 sitemap: false
+last_modified_at: 2026-12-31
 ---
 <div>
 <h3><em>Waarom emotionele krachttraining essentieel is voor HSP's</em></h3>
-<p>Als je hoogsensitief bent, voelt het leven soms als een emotionele achtbaan. Je ervaart emoties veel intenser dan de meeste mensen om je heen. Waar anderen stabiel en kalm lijken, kun jij je van het ene moment op het andere overweldigd voelen. Als HSP leef je vaak op <strong>standje flow of low</strong>: alles is geweldig of juist helemaal niets. Dit kan behoorlijk vermoeiend en verwarrend zijn.</p>
+<p>Als je <a href="https://joriekedejong.nl/hsp-test/">hoogsensitief bent</a>, voelt het leven soms als een emotionele achtbaan. Je ervaart emoties veel intenser dan de meeste mensen om je heen. Waar anderen stabiel en kalm lijken, kun jij je van het ene moment op het andere overweldigd voelen. Als HSP leef je vaak op <strong>standje flow of low</strong>: alles is geweldig of juist helemaal niets. Dit kan behoorlijk vermoeiend en verwarrend zijn.</p>
 <p><strong>De Flow en de Low</strong></p>
 <p>Wanneer je in de flow zit, voelt het alsof je de hele wereld aankunt. Je barst van het zelfvertrouwen, je werk gaat soepel en sociale interacties zijn een fluitje van een cent. Dit is alsof je in de vijfde versnelling rijdt. Aan de andere kant, wanneer je in de low zit, lijkt niets te lukken. Je trekt je terug, werk voelt als een berg die je moet beklimmen en je voelt je somber en overweldigd, alsof je in de eerste versnelling zit.</p>
 <p><strong>Waarom zijn emoties zo intens bij HSP's?</strong></p>

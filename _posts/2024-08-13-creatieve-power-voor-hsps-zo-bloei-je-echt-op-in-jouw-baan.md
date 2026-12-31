@@ -1,16 +1,17 @@
 ---
-title: "Creatieve Power voor HSP’s: zo bloei je echt op in jouw baan"
-description: "In deze blog deel ik praktische tips en inzichten om als HSP te bloeien in je werk. Ontdek hoe je je unieke kwaliteiten kunt benutten, een werkomgeving…"
+title: "Werken als HSP: zo bloei je op in je baan"
+description: "Welke banen passen bij een HSP, en hoe voorkom je overprikkeling op je werk? Lees over je kwaliteiten, valkuilen en opladen."
 categorie: "Creativiteit"
 woorden: ["werk", "creativiteit", "grenzen", "zelfzorg", "tips"]
 date: 2024-08-13T17:03:48+02:00
-intro: "In deze blog deel ik praktische tips en inzichten om als HSP te bloeien in je werk. Ontdek hoe je je unieke kwaliteiten kunt benutten, een werkomgeving creëert die bij je past en hoe je voorkomt dat je overprikkeld raakt. Ik bespreek ook het belang van zelfzorg en het vinden van een gezonde balans tussen werk en welzijn. Wil je leren hoe je als HSP’er kunt bloeien in je werk? Lees dan de blog en ontdek hoe je jouw hoogsensitiviteit kunt inzetten als kracht."
+intro: "Wat heb jij nodig om je goed te voelen in je werk? Over jouw kwaliteiten, werk dat bij je past en op tijd opladen."
 image: /assets/img/blog/creatieve-power-voor-hsps-zo-bloei-je-echt-op-in-jouw-baan.jpg
 permalink: /blogs/blog/creatieve-power-voor-hsps-zo-bloei-je-echt-op-in-jouw-baan/
 canonical_url: "https://joriekedejong.nl/blogs/blog/creatieve-power-voor-hsps-zo-bloei-je-echt-op-in-jouw-baan/"
 sitemap: false
+last_modified_at: 2026-12-31
 ---
-<p>Werken als hoogsensitief persoon (HSP) kan best een uitdaging zijn, maar het biedt ook mooie kansen. Het is soms lastig om je plek te vinden in een werkomgeving die niet altijd is afgestemd op jouw behoeften. Maar met de juiste aanpak kun je je hoogsensitiviteit inzetten als een waardevolle kracht, zowel voor jezelf als voor je werk.</p>
+<p>Werken als hoogsensitief persoon (HSP) kan best lastig zijn, want niet elke werkplek past bij wat jij nodig hebt. Maar je gevoeligheid is ook een kracht, voor jezelf én voor je werk.</p>
 <h3><em>Waarom HSP's gedijen in creatieve werkomgevingen</em></h3>
 <p>Een van de belangrijkste stappen voor HSP’s is het erkennen van hun unieke kwaliteiten. Vaak zie ik dat HSP’s hun <strong>zorgvuldigheid, empathie en oog voor detail</strong> als vanzelfsprekend beschouwen. Maar juist deze eigenschappen maken je bijzonder op de werkvloer. Als je een baan vindt die goed aansluit bij deze kwaliteiten, zul je merken dat je werk je energie geeft in plaats van dat het je uitput.</p>
 <p>Uit onderzoek blijkt dat HSP’s vaak over de volgende kerntalenten beschikken:</p>

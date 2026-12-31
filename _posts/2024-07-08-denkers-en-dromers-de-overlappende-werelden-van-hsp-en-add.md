@@ -1,22 +1,23 @@
 ---
-title: "Denkers en dromers: De overlappende werelden van HSP en ADD/ADHD"
-description: "Benieuwd naar de unieke wereld van HSP’s en mensen met ADD? In deze blog duiken we in de overeenkomsten en verschillen tussen hoogsensitiviteit en ADD."
+title: "HSP of ADD/ADHD? De verschillen en overeenkomsten"
+description: "Wat is het verschil tussen HSP en ADD of ADHD? Je leest waar ze overlappen, waarin ze verschillen en welke kwaliteiten erbij horen."
 categorie: "Hoogsensitiviteit"
 woorden: ["ADD", "neurodivergent", "overprikkeling", "zelfkennis"]
 date: 2024-07-08T16:34:12+02:00
-intro: "Benieuwd naar de unieke wereld van HSP’s en mensen met ADD? In deze blog duiken we in de overeenkomsten en verschillen tussen hoogsensitiviteit en ADD. Ontdek hoe beide groepen creatieve en innovatieve kwaliteiten bezitten, zoals diep empathisch vermogen en innovatief denken. Of je nu zelf HSP of ADD hebt, of gewoon meer wilt weten, deze blog biedt waardevolle inzichten."
+intro: "Hoogsensitiviteit en ADD/ADHD lijken soms op elkaar. Je leest hier waar ze overlappen, waarin ze verschillen en welke kracht erin zit."
 image: /assets/img/blog/denkers-en-dromers-de-overlappende-werelden-van-hsp-en-add.jpg
 permalink: /blogs/blog/denkers-en-dromers-de-overlappende-werelden-van-hsp-en-add/
 canonical_url: "https://joriekedejong.nl/blogs/blog/denkers-en-dromers-de-overlappende-werelden-van-hsp-en-add/"
 sitemap: false
+last_modified_at: 2026-12-31
 ---
 <div>
-<p>Wat HSP en ADD/ADHD vaak verbindt, zijn de unieke kwaliteiten en de manier waarop zij de wereld ervaren. HSP’s en mensen met ADD/ADHD bezitten vaak bijzondere talenten die hen helpen om op creatieve en innovatieve manieren met uitdagingen om te gaan. Of het nu gaat om een scherp inlevingsvermogen, een rijke innerlijke wereld of de mogelijkheid om ‘out-of-the-box’ te denken, de kwaliteiten van HSP’s en mensen met ADD/ADHD kunnen een enorme kracht zijn.</p>
-<p>(Het is handig om te weten dat begrippen HSP en ADD/ADHD in een spectrum bestaan en dat niemand volledig in één categorie hoeft te passen.)</p>
+<p>HSP’s en mensen met ADD/ADHD hebben vaak een scherp inlevingsvermogen, een rijke binnenwereld en een hoofd dat ‘out-of-the-box’ denkt. Toch is het niet hetzelfde.</p>
+<p>(Goed om te weten: HSP en ADD/ADHD zijn allebei een spectrum. Je hoeft niet helemaal in één hokje te passen.)</p>
 <h3><em>Wat is het verschil tussen HSP en ADD/ADHD?</em></h3>
-<p>Attention Deficit Disorder/Attention Deficit Hyperactivity Disorder (ADD/ADHD) en Hoogsensitieve Personen (HSP) worden vaak in dezelfde context besproken, maar ze verschillen toch. Laten we dieper ingaan op wat deze termen betekenen, hoe ze elkaar overlappen en verschillen.</p>
+<p>HSP staat voor hoogsensitief persoon, ADD/ADHD voor Attention Deficit (Hyperactivity) Disorder. Ze worden vaak in één adem genoemd. Dit betekenen ze, en hier raken ze elkaar.</p>
 <p><strong>Wat is HSP?</strong></p>
-<p>Hoogsensitieve Personen (HSP’s) hebben een <strong>verhoogde gevoeligheid voor zintuiglijke prikkels</strong>. Elaine Aron bracht dit concept in 1991 onder de aandacht en identificeerde twee hoofdkenmerken: een verhoogde gevoeligheid van het centrale zenuwstelsel en een diepere verwerking van fysieke, sociale en emotionele prikkels. HSP’s zijn vaak extra gevoelig voor emoties van anderen, raken snel moe, hebben behoefte aan tijd alleen en overschrijden regelmatig hun grenzen.</p>
+<p>Hoogsensitieve Personen (HSP’s) hebben een <strong>verhoogde gevoeligheid voor zintuiglijke prikkels</strong>. Elaine Aron bracht dit concept in 1991 onder de aandacht en identificeerde twee hoofdkenmerken: een verhoogde gevoeligheid van het centrale zenuwstelsel en een diepere verwerking van fysieke, sociale en emotionele prikkels. HSP’s zijn vaak <a href="/blogs/blog/emoties-overnemen-van-anderen-als-hsp-herken-je-dit/">extra gevoelig voor emoties van anderen</a>, raken snel moe, hebben behoefte aan tijd alleen en overschrijden regelmatig <a href="/blogs/blog/people-pleasing-en-hoogsensitiviteit-mijn-zoektocht-naar-balans/">hun grenzen</a>. Benieuwd of jij hoogsensitief bent? Doe de <a href="https://joriekedejong.nl/hsp-test/">gratis HSP-test</a>.</p>
 <p><br><strong>Wat is ADD?</strong></p>
 <p>ADD/ADHD kenmerkt zich door <strong>problemen met aandacht en concentratie</strong>. Mensen met ADD/ADHD worden vaak omschreven als dromerig en hebben moeite om zich te focussen. Kenmerken van ADD/ADHD zijn onder andere concentratieproblemen, moeite met organiseren en plannen, vergeetachtigheid en slaapproblemen. Mensen met ADD/ADHD kunnen ook rusteloos zijn, veel dingen tegelijkertijd doen en moeite hebben met het onderhouden van relaties.</p>
 <h3>

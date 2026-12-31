@@ -1,17 +1,18 @@
 ---
-title: "People-Pleasing als HSP: Grenzen stellen en balans vinden"
-description: "Veel hoogsensitieve mensen (HSP’s) herkennen het: jezelf wegcijferen om de ander tevreden te houden."
+title: "People-pleasing als HSP: zo leer je grenzen stellen"
+description: "Zeg je vaak ja terwijl je nee bedoelt? Lees waarom HSP's vaker people-pleasen, hoe je het herkent en hoe je grenzen leert stellen."
 categorie: "Hoogsensitiviteit"
 woorden: ["people-pleasing", "grenzen", "relaties", "patronen", "zelfkennis", "emoties"]
 date: 2026-02-16T13:10:35+01:00
-intro: "Veel hoogsensitieve mensen (HSP’s) herkennen het: jezelf wegcijferen om de ander tevreden te houden. Je voelt zoveel aan, wilt spanning vermijden en zegt vaker “ja” dan goed voor je is. Ook ik herken dit patroon van people-pleasing in mijn eigen leven. Als puber paste ik me voortdurend aan uit angst om weer buitengesloten te worden. Dat leidde tot altijd ja zeggen, geen grenzen stellen en een groot verantwoordelijkheidsgevoel voor het geluk van anderen. In deze blog deel ik mijn persoonlijke ervaring én tips om uit dit patroon te stappen. Want vriendelijk zijn is mooi, maar jezelf verliezen niet. Het begint met herkennen van de signalen, het doorzien van je triggers en leren dat zelfrespect belangrijker is dan de goedkeuring van anderen."
+intro: "Zeg jij ook vaak ja terwijl je nee bedoelt? Ik ken het goed. Zo herken je het patroon en stap je eruit."
 image: /assets/img/blog/people-pleasing-en-hoogsensitiviteit-mijn-zoektocht-naar-balans.jpg
 permalink: /blogs/blog/people-pleasing-en-hoogsensitiviteit-mijn-zoektocht-naar-balans/
 canonical_url: "https://joriekedejong.nl/blogs/blog/people-pleasing-en-hoogsensitiviteit-mijn-zoektocht-naar-balans/"
 sitemap: false
+last_modified_at: 2026-12-31
 ---
 <h3 tabindex="-1">People-Pleasing als HSP</h3>
-<p>Veel hoogsensitieve mensen (HSP’s) kennen het gevoel dat ze zichzelf wegcijferen om anderen tevreden te houden. Je voelt zoveel aan, je merkt stemmingen direct op en je wilt liever geen spanning veroorzaken. Voor je het weet, sta je vooral klaar voor anderen en vergeet je jezelf.</p>
+<p>Veel <a href="https://joriekedejong.nl/hsp-test/">hoogsensitieve mensen</a> (HSP’s) kennen het gevoel dat ze zichzelf wegcijferen om anderen tevreden te houden. Je voelt zoveel aan, je merkt stemmingen direct op en je wilt liever geen spanning veroorzaken. Voor je het weet, sta je vooral klaar voor anderen en vergeet je jezelf.</p>
 <p>Ik schrijf deze blog omdat ik dit patroon, <strong>people-pleasing</strong>,  maar al te goed herken uit mijn eigen leven.<br><br></p>
 <p><em>Waarom HSP'ers vaker people-pleasers zijn</em></p>
 <p>People-pleasing betekent dat je de neiging hebt om anderen blij te maken, soms ten koste van jezelf. Je zegt vaak “ja”, ook als je eigenlijk “nee” bedoelt. Je vermijdt conflicten en zet de behoeften van anderen boven die van jezelf. Op korte termijn lijkt dat harmonie te brengen, maar op de lange termijn <strong>raak je jezelf kwijt</strong>.</p>

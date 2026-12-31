@@ -1,14 +1,16 @@
 ---
 title: "Krak. Daar gaat mijn knie weer."
-description: "Ik scheur opnieuw mijn meniscus, negen jaar na de eerste keer, nu door simpelweg uit bad te stappen."
+description: "Voor de tweede keer scheurde mijn meniscus. Als HSP-coach moet ik nu zelf doen wat ik anderen aanraad: rust nemen, zonder schuldgevoel."
 categorie: "Mijn verhaal"
 woorden: ["lichaam", "gezondheid", "herstel", "zelfcompassie"]
 date: 2026-06-19T12:19:17+02:00
-intro: "Ik scheur opnieuw mijn meniscus, negen jaar na de eerste keer, nu door simpelweg uit bad te stappen. Het medische traject gaat razendsnel, maar deze keer kon mijn meniscus niet gehecht worden. Na mijn galblaasoperatie eerder dit jaar voel ik de stapeling van twee keer narcose: vermoeidheid, malende gedachten, verdriet. Als HSP-coach moet ik nu zelf toepassen wat ik anderen altijd adviseer: rust nemen en ruimte voor gevoel geven, zonder schuldgevoel."
+intro: "Voor de tweede keer scheurde mijn meniscus. Nu moet ik zelf doen wat ik anderen altijd aanraad: rust nemen, zonder schuldgevoel."
 image: /assets/img/blog/krak-daar-gaat-mijn-knie-weer.jpg
 permalink: /blogs/blog/krak-daar-gaat-mijn-knie-weer/
 canonical_url: "https://joriekedejong.nl/blogs/blog/krak-daar-gaat-mijn-knie-weer/"
 sitemap: false
+seo_titel: "Krak. Daar gaat mijn knie weer: rust nemen als HSP"
+last_modified_at: 2026-12-31
 ---
 <p>Ik stap uit bad. Eén stap. Heel gewoon, heel onschuldig. En dan: krak.</p>
 <p>Een pijngolf die door mijn hele lijf schiet. Ik schreeuw het uit. Mijn dochter schrikt zich rot en ik ook, heel erg. "Haal snel papa," zeg ik tussen het huilen door, en daar gaat ze. Mijn dochter, in haar nakie, de tuin op om mijn man te halen. Als dat niet het bewijs is dat kinderen in crisissituaties opeens heel efficiënt kunnen zijn.</p>

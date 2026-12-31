@@ -1,18 +1,20 @@
 ---
 title: "HSP en een overprikkeld zenuwstelsel: zo kom je weer tot rust"
-description: "Ons zenuwstelsel heeft meer invloed op hoe we ons voelen dan we vaak beseffen – zeker als je hoogsensitief bent."
+description: "Overprikkeld en gespannen? Lees wat je zenuwstelsel doet als je hoogsensitief bent, en hoe je met kleine momenten van aandacht tot rust komt."
 categorie: "Hoogsensitiviteit"
 woorden: ["zenuwstelsel", "overprikkeling", "rust", "lichaam", "herstel", "tips"]
 date: 2026-04-13T12:47:38+02:00
-intro: "Ons zenuwstelsel heeft meer invloed op hoe we ons voelen dan we vaak beseffen – zeker als je hoogsensitief bent. In deze blog deel ik mijn eigen ervaringen met overprikkeling en hoe je, stap voor stap, weer kunt leren voelen en tot rust kunt komen. Kleine, zachte momenten van aandacht maken daarin vaak het grootste verschil."
+intro: "Je zenuwstelsel bepaalt mee hoe je je voelt, zeker als je hoogsensitief bent. Zo kom je stap voor stap weer tot rust."
 image: /assets/img/blog/hsp-en-een-overprikkeld-zenuwstelsel-zo-kom-je-weer-tot-rust.jpg
 permalink: /blogs/blog/hsp-en-een-overprikkeld-zenuwstelsel-zo-kom-je-weer-tot-rust/
 canonical_url: "https://joriekedejong.nl/blogs/blog/hsp-en-een-overprikkeld-zenuwstelsel-zo-kom-je-weer-tot-rust/"
 sitemap: false
+last_modified_at: 2026-12-31
+seo_titel: "Overprikkeld zenuwstelsel als HSP: zo kom je tot rust"
 ---
 <p>De laatste tijd merk ik dat ik hier steeds vaker op terugkom. In mijn werk, maar ook in mijn eigen kring en mijn eigen proces. Het zenuwstelsel.</p>
 <p>Lange tijd was dat voor mij iets vaags. Iets waar je wel eens over hoort, maar waar je niet echt bij stilstaat. Totdat ik begon te merken hoeveel invloed het eigenlijk heeft op <strong>hoe je je voelt</strong>: lichamelijk én mentaal.</p>
-<p>Zeker als je hoogsensitief bent.</p>
+<p>Zeker als je <a href="https://joriekedejong.nl/hsp-test/">hoogsensitief bent</a>.</p>
 <p>Je zenuwstelsel is eigenlijk een soort netwerk dat door je hele lichaam loopt. Het staat continu “aan” en verwerkt alles wat er gebeurt. Alles wat je ziet, voelt, hoort en meemaakt. Maar ook alles wat er van binnen gebeurt.</p>
 <p>Wat ik zelf ben gaan herkennen, en wat ik ook veel terugzie in mijn praktijk, is dat je lichaam vaak signalen geeft via bepaalde plekken. Alsof het ergens “vast” gaat zitten.</p>
 <p>Misschien herken je het wel. Dat je gespannen bent en ineens last krijgt van je schouders. Of altijd dat ene plekje in je lichaam voelt als het te veel wordt.</p>

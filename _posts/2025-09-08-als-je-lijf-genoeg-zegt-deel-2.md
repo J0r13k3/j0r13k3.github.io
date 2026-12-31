@@ -1,19 +1,20 @@
 ---
 leestijd: 8
-title: "Als je lijf ‘genoeg’ zegt… deel 2"
-description: "Voel jij je vaak moe, zelfs na een nacht slapen? Alsof je hoofd vol watten zit, je snel schrikt van geluiden of niks meer kunt hebben?"
+title: "Altijd moe als HSP? Als je lijf genoeg zegt, deel 2"
+description: "Vaak moe, ook na een goede nacht slapen? Lees waarom je als HSP sneller uitgeput raakt, hoe overprikkeling voelt en wat je kunt doen."
 categorie: "Mijn verhaal"
 woorden: ["lichaam", "gezondheid", "overprikkeling", "rust", "herstel", "tips"]
 date: 2025-09-08T14:18:08+02:00
-intro: "Voel jij je vaak moe, zelfs na een nacht slapen? Alsof je hoofd vol watten zit, je snel schrikt van geluiden of niks meer kunt hebben? Je bent niet alleen. In dit vervolg op mijn blog deel ik hoe hoogsensitiviteit en vermoeidheid samenhangen, hoe overprikkeling voelt en vooral: wat je eraan kunt doen. Van mijn eigen ervaringen met concentratieproblemen en chagrijnige buien tot praktische tips voor rust, voeding en beweging: deze blog helpt je begrijpen waarom jouw batterij sneller leegloopt en hoe je die beter kunt opladen. Herken jij jezelf hierin en wil je leren omgaan met overprikkeling en vermoeidheid? Lees de hele blog en ontdek hoe je je lijf als bondgenoot kunt zien."
+intro: "Doodmoe, zelfs na een goede nacht. Je leest waarom de batterij van een HSP sneller leegloopt en hoe je weer oplaadt."
 image: /assets/img/blog/als-je-lijf-genoeg-zegt-deel-2.jpg
 permalink: /blogs/blog/als-je-lijf-genoeg-zegt-deel-2/
 canonical_url: "https://joriekedejong.nl/blogs/blog/als-je-lijf-genoeg-zegt-deel-2/"
 sitemap: false
+last_modified_at: 2026-12-31
 ---
 <div>
 <h3><a href="/blogs/blog/als-je-lijf-genoeg-zegt">Naar deel 1</a></h3>
-<p>Voel je je vaak doodmoe, zelfs na een goede nachtrust? Alsof je hoofd vol watten zit en je bij het kleinste geluid opschrikt? Je bent niet alleen. In mijn vorige blog “Wat als je lijf genoeg zegt” deelde ik hoe belangrijk het is om te luisteren naar je lichaam. In dit vervolg duiken we dieper in op hoogsensitiviteit (HSP) en vermoeidheid. We kijken hoe het komt dat HSP’s sneller uitgeput raken, hoe overprikkeling voelt, en wat je er praktisch aan kunt doen.</p>
+<p>Zit je hoofd vol watten en schrik je van het kleinste geluid? Je bent niet alleen. In <a href="/blogs/blog/als-je-lijf-genoeg-zegt/">deel 1</a> schreef ik over luisteren naar je lichaam. Nu lees je waarom HSP’s sneller uitgeput raken, hoe overprikkeling voelt en wat je eraan kunt doen.</p>
 </div>
 <div>
 <p><strong>HSP en vermoeidheid: waarom raak je zo snel uitgeput?</strong></p>

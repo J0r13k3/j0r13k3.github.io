@@ -11,6 +11,7 @@ image_alt: "Een brandende gele kaars voor een kleurig schilderij met de woorden 
 permalink: /blogs/blog/rouwen-voor-en-na-het-afscheid/
 canonical_url: "https://joriekedejong.nl/blogs/blog/rouwen-voor-en-na-het-afscheid/"
 sitemap: false
+hsp_test: false
 ---
 In september begon ik aan dit blog. Mijn schoonvader was ernstig ziek en ik voelde het elke dag in mijn buik. Zwaar, strak, alsof er een steen in zat.
 

@@ -1,6 +1,7 @@
 ---
-title: "Een sprong in het diepe: mijn yoga-avontuur op Sardinië als HSP"
-description: "Soms heb je van die momenten waarop je voelt dat het tijd is om even een pas op de plaats te maken. Dat had ik de afgelopen maanden."
+title: "Alleen op yogaretraite als HSP: mijn avontuur op Sardinië"
+description: "Hoe is het om als HSP alleen op yogaretraite te gaan? Mijn eerlijke verhaal over Sardinië, met moeilijke momenten en onverwachte rust."
+intro: "Het werd me allemaal te veel. Toen pakte ik mijn koffer en ging ik in mijn eentje naar Sardinië."
 categorie: "Mijn verhaal"
 woorden: ["yoga", "reizen", "natuur", "groeien", "rust"]
 date: 2024-12-13T15:04:33+01:00
@@ -8,6 +9,7 @@ image: /assets/img/blog/een-sprong-in-het-diepe-mijn-yoga-avontuur-op-sardini.jp
 permalink: /blogs/blog/een-sprong-in-het-diepe-mijn-yoga-avontuur-op-sardini/
 canonical_url: "https://joriekedejong.nl/blogs/blog/een-sprong-in-het-diepe-mijn-yoga-avontuur-op-sardini/"
 sitemap: false
+last_modified_at: 2026-12-31
 ---
 <div>
 <h3>
@@ -15,7 +17,7 @@ sitemap: false
  <em>Waarom ik als HSP koos voor een yogaretreat in het buitenland</em>
 </h3>
 <p><em>Tips voor HSP'ers die een yogaretreat overwegen</em></p>
-<p>Soms heb je van die momenten waarop je voelt dat het tijd is om even een pas op de plaats te maken. Dat had ik de afgelopen maanden. Het werd me allemaal te veel, en ik merkte dat ik snel overprikkeld raakte. Daarom besloot ik om een pauze in te lassen en <strong>ruimte te maken voor mezelf</strong>. Hoe dat precies verliep, zal ik later delen, maar vandaag wil ik je meenemen naar een bijzonder avontuur dat ik de afgelopen tijd beleefde. Het bracht me niet alleen nieuwe ervaringen, maar ook een flinke dosis zelfinzicht.</p>
+<p>Soms voel je dat het tijd is om even pas op de plaats te maken. Dat had ik de afgelopen maanden. Ik raakte <a href="/blogs/blog/hsp-en-een-overprikkeld-zenuwstelsel-zo-kom-je-weer-tot-rust/">snel overprikkeld</a> en besloot om <strong>ruimte te maken voor mezelf</strong>.</p>
 <p>Eind oktober pakte ik mijn koffers en vertrok naar een yoga-retraite op Sardinië. Alleen. Een avontuur waar ik al een tijd naar uitkeek en dat al een tijdje op mijn bucketlist stond. Want hoe vaak zeg je niet “ooit wil ik dit doen,” om vervolgens te blijven wachten op het juiste moment? Dit keer besloot ik: <em><strong>nu of nooit</strong>.</em></p>
 <h3><em>Wat je kunt verwachten als hoogsensitief persoon op een retreat</em></h3>
 <p>Hoewel ik altijd met anderen reis, was dit <strong>mijn eerste keer alleen</strong>. Het vooruitzicht was spannend, maar ook een beetje eng. Hoe kon ik deze reis zo ontspannen mogelijk maken? De oplossing: een upgrade naar business class. Het bleek een gouden zet. Bij het boeken kwam ik erachter dat het maar een klein bedrag extra kostte, en ik besloot mezelf die luxe te gunnen.</p>

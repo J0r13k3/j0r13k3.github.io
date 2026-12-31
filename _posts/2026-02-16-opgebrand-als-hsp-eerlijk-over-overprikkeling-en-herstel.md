@@ -1,17 +1,18 @@
 ---
-title: "Opgebrand als HSP: eerlijk over overprikkeling en herstel"
-description: "In deze persoonlijke blog neem ik je mee in mijn ervaring met burn-out, overprikkeling en het leven als HSP en neurodivergent persoon."
+title: "Burn-out als HSP: mijn eerlijke verhaal over herstel"
+description: "Hoe voelt een burn-out als je hoogsensitief bent? Mijn eerlijke verhaal over overprikkeling, perfectionisme en herstellen in kleine stapjes."
 categorie: "Mijn verhaal"
 woorden: ["burn-out", "overprikkeling", "neurodivergent", "mentale gezondheid", "herstel"]
 date: 2026-02-16T13:21:23+01:00
-intro: "In deze persoonlijke blog neem ik je mee in mijn ervaring met burn-out, overprikkeling en het leven als HSP en neurodivergent persoon. Ik vertel openhartig over het vastlopen in dagelijkse dingen, creatief blokkeren, sociale overbelasting en de druk van perfectionisme. Maar ook hoe ik langzaam herstel: met kleine stapjes, mildheid en bewuste keuzes. Herken je jezelf hierin? Dan ben je zeker niet alleen. Ik deel inzichten, tips én hoopvolle woorden voor jouw weg terug naar rust en balans."
+intro: "Ik was volledig opgebrand. Zo voelde dat, en zo kom ik er met kleine stapjes weer bovenop."
 image: /assets/img/blog/opgebrand-als-hsp-eerlijk-over-overprikkeling-en-herstel.jpg
 permalink: /blogs/blog/opgebrand-als-hsp-eerlijk-over-overprikkeling-en-herstel/
 canonical_url: "https://joriekedejong.nl/blogs/blog/opgebrand-als-hsp-eerlijk-over-overprikkeling-en-herstel/"
 sitemap: false
+last_modified_at: 2026-12-31
 ---
 <p><em>Hoe voelt een burn-out als HSP'er?</em></p>
-<p>In deze blog deel ik eerlijk en rauw wat ik de afgelopen tijd heb meegemaakt als hoogsensitief (HSP) persoon. Een combinatie van burn-out, overprikkeling, mentale druk en chronisch energietekort nam mijn dagelijks leven, creativiteit en werk in beslag. Ik vertel hoe dat voelt met concrete voorbeelden van moeite met iets organiseren, uitdagingen in creativiteit en sociale situaties. En over de druk die komt kijken bij sensitiviteit en perfectionisme. Hopelijk herken je iets van jezelf hierin, of geeft het je op z’n minst het gevoel dat je niet de enige bent. ❤</p>
+<p>Een burn-out, overprikkeling en steeds te weinig energie: het nam mijn dagelijks leven, mijn creativiteit en mijn werk in beslag. In deze blog vertel ik eerlijk en rauw hoe dat voelt. Hopelijk merk je dat je niet de enige bent. ❤</p>
 <p><strong>Wanneer alles te veel wordt</strong></p>
 <p>Een paar maanden geleden kwam ik tot stilstand. Jarenlang had ik hoog ingezet: altijd aan staan, altijd overal ja op zeggen en iedereen tevreden willen houden. Tot mijn lichaam en mind keihard aan de noodrem trokken. Ineens was ik volledig opgebrand. Alles was me te veel; het kleinste geluid of een onverwachte vraag kon me al overprikkelen. Mijn hoogsensitieve systeem was compleet in de war. Alsof mijn zenuwstelsel continu op standje hoog alert stond, en elke nieuwe prikkel, hoe klein ook, er niet meer bij kon. Simpel en cliché gezegd: <strong>de emmer was vol</strong> en één druppel liet hem overlopen.</p>
 <p><em>Signalen dat je overprikkeld bent als hoogsensitief persoon</em></p>
