@@ -1,0 +1,79 @@
+---
+layout: default
+title: "Workshop aanvragen"
+description: "Vraag een creatieve workshop aan bij Jorieke de Jong: in het atelier in De Wilp, op locatie met je eigen groep, op een geplande dag of voor je school of bedrijf."
+permalink: /workshops/aanvragen/
+canonical_url: "https://joriekedejong.nl/workshops/aanvragen/"
+sitemap: false
+---
+{% assign ws = site.data.workshops %}
+{% include page-hero.html kicker="Workshops" title="Workshop aanvragen" intro="Vul in wat je al weet. De rest bespreken we samen." %}
+
+<section class="section" style="padding-top:1rem">
+  <div class="container wa">
+    <div class="form-card">
+      <form class="contact-form" id="workshopformulier" method="POST" action="https://formspree.io/f/{{ site.workshop_formspree_id }}" data-email="{{ site.email }}" novalidate>
+        <fieldset class="cf-who">
+          <legend>Welke workshop?</legend>
+          <div class="cf-who__options">
+            {% for w in ws.lijst %}<label class="cf-who__option"><input type="radio" name="workshop" value="{{ w.titel | escape }}" data-id="{{ w.id }}"><span>{{ w.kort }}</span></label>
+            {% endfor %}
+          </div>
+          <p class="cf-hint">De creatieve workshops zijn voor volwassenen. De workshop over hoogsensitiviteit is er ook voor middelbare scholieren en studenten. Ben je jonger dan 18? Laat dan een ouder of verzorger dit formulier invullen.</p>
+        </fieldset>
+
+        <fieldset class="cf-who wa__waar">
+          <legend>Waar wil je de workshop doen?</legend>
+          <div class="cf-who__options">
+            <label class="cf-who__option"><input type="radio" name="waar" value="In het atelier" data-id="atelier" checked><span>In het atelier (2 tot 4, of privé)</span></label>
+            <label class="cf-who__option"><input type="radio" name="waar" value="Op locatie met eigen groep" data-id="locatie"><span>Op locatie (vanaf 5)</span></label>
+            <label class="cf-who__option"><input type="radio" name="waar" value="Op een geplande dag" data-id="gepland"><span>Op een geplande dag</span></label>
+            <label class="cf-who__option"><input type="radio" name="waar" value="Voor school of organisatie" data-id="inhuren"><span>Voor school of organisatie</span></label>
+          </div>
+        </fieldset>
+
+        <div class="cf-field" data-bij="gepland" hidden>
+          {% if ws.gepland.size > 0 %}<label for="wa-dag">Welke dag?</label>
+          <select id="wa-dag" name="geplande_dag">
+            {% for g in ws.gepland %}{% assign w = ws.lijst | where: "id", g.workshop | first %}<option value="{{ g.datum | escape }}, {{ w.kort | escape }}" data-datum="{{ g.datum | escape }}" data-workshop="{{ w.id }}">{{ g.datum }}: {{ w.kort }} ({{ g.plek }})</option>{% endfor %}
+          </select>{% else %}<p class="cf-hint wa__hint">Er staat nu nog geen datum gepland. Vul het formulier gerust in, dan hoor je van me zodra er een dag is.</p>{% endif %}
+        </div>
+
+        <div class="cf-row">
+          <div class="cf-field"><label for="wa-aantal">Aantal personen</label><input id="wa-aantal" name="aantal_personen" type="text" inputmode="numeric" maxlength="4" required></div>
+          <div class="cf-field" data-bij="atelier locatie inhuren"><label for="wa-wanneer">Wanneer? <span class="cf-optional">(optioneel)</span></label><input id="wa-wanneer" name="wanneer" type="text" placeholder="Bijvoorbeeld een zaterdag in maart"></div>
+        </div>
+
+        <div class="cf-row">
+          <div class="cf-field" data-bij="inhuren" hidden><label for="wa-org">School of organisatie</label><input id="wa-org" name="organisatie" type="text" autocomplete="organization"></div>
+          <div class="cf-field" data-bij="locatie inhuren" hidden><label for="wa-plaats">In welke plaats?</label><input id="wa-plaats" name="plaats" type="text" autocomplete="address-level2"></div>
+        </div>
+
+        <div class="cf-row">
+          <div class="cf-field"><label for="wa-naam">Naam</label><input id="wa-naam" name="naam" type="text" autocomplete="name" required></div>
+          <div class="cf-field"><label for="wa-email">E-mailadres</label><input id="wa-email" name="email" type="email" autocomplete="email" required></div>
+        </div>
+        <div class="cf-field"><label for="wa-tel">Telefoon <span class="cf-optional">(optioneel)</span></label><input id="wa-tel" name="telefoon" type="tel" autocomplete="tel"></div>
+
+        <div class="cf-field"><label for="wa-bericht">Wil je nog iets kwijt? <span class="cf-optional">(optioneel)</span></label><textarea id="wa-bericht" name="bericht" rows="4" placeholder="Bijvoorbeeld een vraag, of de leeftijd van een schoolgroep."></textarea></div>
+
+        <label class="cf-consent" data-bij="atelier"><input type="checkbox" name="liever_zonder_katten" value="ja"><span>Liever zonder katten erbij, bijvoorbeeld door een allergie. <a href="{{ '/workshops/voorwaarden/' | relative_url }}#gezondheid">Lees meer</a>.</span></label>
+        <label class="cf-consent"><input type="checkbox" name="toestemming" value="ja" required><span>Ik ga akkoord dat Jorieke mijn gegevens gebruikt om op mijn aanvraag te reageren. Lees de <a href="{{ '/privacybeleid/' | relative_url }}">privacyverklaring</a>.</span></label>
+
+        <input type="text" name="_gotcha" class="cf-honey" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <input type="hidden" name="_subject" value="Workshopaanvraag via artbyjorieke.nl">
+        <p class="cf-error" role="alert" hidden></p>
+        <button class="button button--terra cf-submit" type="submit">Verstuur je aanvraag <span aria-hidden="true">&rarr;</span></button>
+        <p class="cf-hint">Je hoort binnen 2 werkdagen van me. Het formulier wordt verwerkt door Formspree.</p>
+        <p class="cf-hint wa__vrij">Je zit nog nergens aan vast. We spreken eerst samen de dag af. <a href="{{ '/workshops/' | relative_url }}#praktisch">Bekijk de prijzen</a> en de <a href="{{ '/workshops/voorwaarden/' | relative_url }}">voorwaarden</a>.</p>
+      </form>
+      <div class="wa__klaar" id="wa-klaar" tabindex="-1" hidden>
+        <span class="round-icon">{% include icon.html name="heart" %}</span>
+        <h2>Dankjewel, je aanvraag is binnen</h2>
+        <p>Je hoort binnen 2 werkdagen van me. Dan spreken we samen de dag af.</p>
+        <a class="link-more" href="{{ '/workshops/' | relative_url }}">Terug naar de workshops</a>
+      </div>
+    </div>
+  </div>
+</section>
+<script src="{{ '/assets/js/workshop-aanvragen.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>

@@ -24,6 +24,12 @@ linkedin: joriekedejong
 # Maak een formulier aan op formspree.io en plak hier de code uit het adres (bijv. "xyzabcd").
 # Zolang dit leeg is, staan er knoppen om te mailen of te bellen.
 formspree_id: ""
+# Aanvraagformulier voor workshops (/workshops/aanvragen/): zelfde Formspree-formulier als joriekedejong.nl
+workshop_formspree_id: "meakqylo"
+# Bedrijfsgegevens in de voorwaarden voor workshops
+adres: "Oosterweg 8, 9367 RL De Wilp"
+kvk: "68073771"
+btw_id: "NL004857635B34"
 
 # Nieuwsbrief (MailerLite)
 # 1. Maak in MailerLite een inschrijfformulier (Forms › Embedded forms) dat aan je nieuwsbriefgroep vastzit.

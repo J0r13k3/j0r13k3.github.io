@@ -8,7 +8,7 @@ canonical_url: "https://joriekedejong.nl/workshops/"
 sitemap: false
 image: /assets/img/workshops/folklore.jpg
 ---
-{% comment %} Teksten en prijzen: _data/workshops.yml en _data/workshop_hsp.yml. Aanvragen en voorwaarden staan op joriekedejong.nl. {% endcomment %}
+{% comment %} Teksten en prijzen: _data/workshops.yml en _data/workshop_hsp.yml. Formulier: workshop-aanvragen.html, voorwaarden: workshop-voorwaarden.html. {% endcomment %}
 {% assign ws = site.data.workshops %}{% assign p = ws.praktisch %}{% assign cs = "https://joriekedejong.nl" %}
 {% include page-hero.html kicker="Workshops" title="Samen iets maken" intro="Voor volle hoofden, nieuwsgierige handen en iedereen die even wil landen. Je hoeft niets te kunnen." %}
 
@@ -27,7 +27,7 @@ image: /assets/img/workshops/folklore.jpg
     <p class="script center">Schuif aan</p>
     <h2 class="center">Geplande workshops</h2>
     <div class="cards">
-      {% for g in ws.gepland %}{% assign w = ws.lijst | where: "id", g.workshop | first %}<div class="card"><h3>{{ w.kort }}</h3><p><strong>{{ g.datum }}{% if g.tijd %}, {{ g.tijd }}{% endif %}</strong><br>{{ g.plek }}{% if g.prijs %}<br>{{ g.prijs }} per persoon{% endif %}{% if g.plekken %}<br>{{ g.plekken }}{% endif %}</p><a class="button button--small button--terra" href="{{ cs }}/workshops/aanvragen/?workshop={{ w.id }}&amp;datum={{ g.datum | url_encode }}">Meld je aan</a></div>
+      {% for g in ws.gepland %}{% assign w = ws.lijst | where: "id", g.workshop | first %}<div class="card"><h3>{{ w.kort }}</h3><p><strong>{{ g.datum }}{% if g.tijd %}, {{ g.tijd }}{% endif %}</strong><br>{{ g.plek }}{% if g.prijs %}<br>{{ g.prijs }} per persoon{% endif %}{% if g.plekken %}<br>{{ g.plekken }}{% endif %}</p><a class="button button--small button--terra" href="{{ '/workshops/aanvragen/' | relative_url }}?workshop={{ w.id }}&amp;datum={{ g.datum | url_encode }}">Meld je aan</a></div>
       {% endfor %}
     </div>
   </div>
@@ -52,7 +52,7 @@ image: /assets/img/workshops/folklore.jpg
           {% endfor %}{% if w.apart %}<li><strong>School, zorg of bedrijf:</strong> <a href="{{ '/contact/' | relative_url }}">neem contact op</a></li>{% endif %}
         </ul>
         <div class="button-row">
-          <a class="button button--terra" href="{{ cs }}/workshops/aanvragen/?workshop={{ w.id }}">Workshop aanvragen <span aria-hidden="true">&rarr;</span></a>
+          <a class="button button--terra" href="{{ '/workshops/aanvragen/' | relative_url }}?workshop={{ w.id }}">Workshop aanvragen <span aria-hidden="true">&rarr;</span></a>
           <a class="button button--ghost" href="#praktisch">Alle prijzen</a>
         </div>
       </div>
@@ -105,7 +105,7 @@ image: /assets/img/workshops/folklore.jpg
         <h3>Op een geplande dag</h3>
         <p><strong>Ook als je alleen komt</strong></p>
         <p>Soms organiseer ik zelf een workshop op locatie, op een vaste dag. Dan meld je je los aan en hoef je geen groep te regelen.</p>
-        {% if ws.gepland.size > 0 %}<p><a href="#agenda">Bekijk de geplande workshops</a>.</p>{% else %}<p>Er staat nu nog geen datum. <a href="{{ cs }}/workshops/aanvragen/?waar=gepland">Laat me weten</a> welke workshop je graag wilt doen, dan hoor je van me zodra er een dag gepland is.</p>{% endif %}
+        {% if ws.gepland.size > 0 %}<p><a href="#agenda">Bekijk de geplande workshops</a>.</p>{% else %}<p>Er staat nu nog geen datum. <a href="{{ '/workshops/aanvragen/' | relative_url }}?waar=gepland">Laat me weten</a> welke workshop je graag wilt doen, dan hoor je van me zodra er een dag gepland is.</p>{% endif %}
       </div>
     </div>
   </div>
@@ -121,9 +121,8 @@ image: /assets/img/workshops/folklore.jpg
       <div class="card"><h3>Dit zit erbij</h3><p>{{ p.inbegrepen }}</p><p><strong>Duur:</strong> {{ p.duur }}.</p></div>
     </div>
     <p class="ws__balk"><strong>Op locatie komt er nog bij:</strong> mijn reiskosten. En de huur van een zaal, als jullie zelf geen plek hebben. Je hoort vooraf precies hoeveel dat is. Koffie, thee en iets lekkers regelen jullie zelf.</p>
-    <p class="center ws__meer">Een workshop is geen therapie of behandeling. Je mag altijd even pauzeren of stoppen.<br>Lees voor je boekt de <a href="{{ cs }}/workshops/voorwaarden/">voorwaarden voor workshops</a>.</p>
-    <p class="center"><a class="button button--terra" href="{{ cs }}/workshops/aanvragen/">Workshop aanvragen <span aria-hidden="true">&rarr;</span></a></p>
-    <p class="center ws__klein">Het aanvraagformulier staat op mijn coachingsite, joriekedejong.nl.</p>
+    <p class="center ws__meer">Een workshop is geen therapie of behandeling. Je mag altijd even pauzeren of stoppen.<br>Lees voor je boekt de <a href="{{ '/workshops/voorwaarden/' | relative_url }}">voorwaarden voor workshops</a>.</p>
+    <p class="center"><a class="button button--terra" href="{{ '/workshops/aanvragen/' | relative_url }}">Workshop aanvragen <span aria-hidden="true">&rarr;</span></a></p>
   </div>
 </section>
 
