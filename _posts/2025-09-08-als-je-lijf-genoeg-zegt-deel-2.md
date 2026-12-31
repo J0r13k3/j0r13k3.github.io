@@ -1,4 +1,5 @@
 ---
+leestijd: 8
 title: "Als je lijf ‘genoeg’ zegt… deel 2"
 description: "Voel jij je vaak moe, zelfs na een nacht slapen? Alsof je hoofd vol watten zit, je snel schrikt van geluiden of niks meer kunt hebben?"
 categorie: "Mijn verhaal"

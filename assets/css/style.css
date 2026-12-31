@@ -1281,3 +1281,7 @@ details.woorden[open] > summary::after { transform: rotate(-135deg) translateY(-
   .filters { gap: .4rem; }
   .filters .filter { padding-inline: .85rem; letter-spacing: .06em; }
 }
+
+/* Leestijd bij blogs */
+.post-card .post-card__tijd { display: flex; align-items: center; gap: .35rem; margin: 0 0 .5rem; font-size: .82rem; color: var(--ink-soft); }
+.post-card__tijd svg { width: 1.1em; height: 1.1em; flex: none; color: var(--terra); }
