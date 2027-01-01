@@ -1391,7 +1391,6 @@ details.woorden[open] > summary::after { transform: rotate(-135deg) translateY(-
   .site-nav .sub-nav { gap: 0; margin: .3rem 0 0; }
   .site-nav .sub-nav a { display: block; padding: .5rem 0; font-family: var(--font-body); font-size: 1rem; font-weight: 500; color: var(--peach); }
 }
-.site-footer__sub { list-style: none; margin: .35rem 0 0; padding: 0 0 0 .9rem; border-left: 1px solid rgba(248,240,227,.25); font-size: .94em; }
 
 /* Workshops: kort overzicht met twee prijsvakjes */
 .ws-kort { margin: 1.5rem 0 1.6rem; }
@@ -1532,3 +1531,25 @@ details.woorden[open] > summary::after { transform: rotate(-135deg) translateY(-
 }
 @media (min-width: 1301px) and (max-width: 1639px) { .etsy-badge { display: none; } }
 @media (min-width: 1640px) { .site-header__inner { width: min(100% - 40px, 1540px); } }
+
+/* Onderkant van de site: logo en contact boven, vier groepjes links eronder */
+.site-footer__inner { grid-template-columns: repeat(4, 1fr); gap: 2.6rem 2.2rem; align-items: start; font-size: 1.02rem; }
+.site-footer__brand, .site-footer__contact { grid-column: span 2; }
+.site-footer__brand { display: grid; grid-template-columns: auto 1fr; column-gap: 1.6rem; align-items: center; }
+.site-footer__brand > * { grid-column: 2; }
+.site-footer__brand .site-footer__badge { grid-column: 1; grid-row: 1 / span 3; }
+.site-footer__badge img { width: 104px; }
+.site-footer__about { max-width: 340px; margin: .3rem 0 0; opacity: 1; }
+.site-footer__tag { margin: .2rem 0 0; }
+.site-footer__nav { columns: 1; }
+.site-footer__contact .site-footer__nav { columns: 2; }
+.site-footer__nav li { margin-bottom: .5rem; }
+.site-footer__heading { margin: 0 0 .9rem; padding-bottom: .6rem; border-bottom: 2px solid var(--terra); font-family: var(--font-display); font-size: 1.5rem; font-weight: 600; letter-spacing: 0; text-transform: none; line-height: 1.2; color: var(--peach); }
+@media (max-width: 900px) { .site-footer__inner { grid-template-columns: 1fr 1fr; } .site-footer__brand, .site-footer__contact { grid-column: 1 / -1; } }
+@media (max-width: 560px) {
+  .site-footer__inner { gap: 2rem 1.4rem; text-align: left; justify-items: stretch; font-size: .98rem; }
+  .site-footer__tag { justify-content: flex-start; }
+  .site-footer__badge img { width: 78px; }
+  .site-footer__heading { font-size: 1.25rem; }
+  .site-footer__contact .site-footer__nav { columns: 1; }
+}

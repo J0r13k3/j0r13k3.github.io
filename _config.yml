@@ -73,36 +73,46 @@ navigation:
   - title: Contact
     url: /contact/
 
+# Onderkant van elke pagina: links in groepjes, elk met een eigen kopje
 footer_navigation:
-  - title: Over mij
-    url: /over-mij/
-  - title: Portfolio
-    url: /portfolio/
-  - title: Maatwerk
-    url: /maatwerk/
-    children:
-      - title: Geboortekaartje op maat
+  - groep: Kunst kopen
+    links:
+      - title: Kaarten en kunstprints
+        url: /shop/
+      - title: Al mijn schilderijen
+        url: /portfolio/
+      - title: Markten waar ik sta
+        url: /markten/
+      - title: Mijn kraam boeken
+        url: /markten/mijn-kraam/
+  - groep: Iets laten maken
+    links:
+      - title: Geboortekaartje
         url: /maatwerk/geboortekaartje/
-      - title: Rouwkaart op maat
+      - title: Rouwkaart
         url: /maatwerk/rouwkaart/
-      - title: Boekillustraties
+      - title: Boekillustratie
         url: /maatwerk/boekillustratie/
-  - title: Workshops
-    url: /workshops/
-  - title: Shop
-    url: /shop/
-  - title: Tarieven
-    url: /tarieven/
-  - title: Markten
-    url: /markten/
-  - title: Mijn kraam
-    url: /markten/mijn-kraam/
-  - title: Blog
-    url: /blog/
-  - title: Veelgestelde vragen
-    url: /veelgestelde-vragen/
-  - title: Contact
-    url: /contact/
+      - title: Alles over maatwerk
+        url: /maatwerk/
+  - groep: Workshops en prijzen
+    links:
+      - title: Alle workshops
+        url: /workshops/
+      - title: Workshop aanvragen
+        url: /workshops/aanvragen/
+      - title: Alle prijzen
+        url: /tarieven/
+  - groep: Meer over mij
+    links:
+      - title: Wie ik ben
+        url: /over-mij/
+      - title: Mijn blogs
+        url: /blog/
+      - title: Nieuwsbrief
+        url: /nieuwsbrief/
+      - title: Veelgestelde vragen
+        url: /veelgestelde-vragen/
 
 # Portfolio: elk werk is een bestand in de map _werk
 collections:

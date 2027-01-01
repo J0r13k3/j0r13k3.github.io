@@ -5,30 +5,31 @@
       <p class="logo__name"><b>ART</b> <em>by Jorieke</em></p>
       <p class="site-footer__tag">{% include leaf.html class="logo__leaf" %} {{ site.tagline | downcase }}</p>
       <p class="site-footer__about">Aquarel-illustraties met een verhaal, gemaakt met zorg in mijn atelier in {{ site.location }}.</p>
+      <div class="site-footer__badge">
+        <img src="{{ '/assets/img/werk/de-vos-die-haar-droeg-klein.jpg' | relative_url }}" alt="De vos die haar droeg, aquarel-illustratie van Art by Jorieke" loading="lazy">
+      </div>
     </div>
-    <div>
-      <p class="site-footer__heading">Ontdek</p>
-      <ul class="site-footer__nav">
-        {% for item in site.footer_navigation %}
-          <li><a href="{{ item.url | relative_url }}">{{ item.title }}</a>{% if item.children %}
-            <ul class="site-footer__sub">{% for sub in item.children %}<li><a href="{{ sub.url | relative_url }}">{{ sub.title }}</a></li>{% endfor %}</ul>{% endif %}</li>
-        {% endfor %}
-        {% if site.nieuwsbrief %}<li><a href="{{ '/nieuwsbrief/' | relative_url }}">Nieuwsbrief</a></li>{% endif %}
-      </ul>
-    </div>
-    <div>
-      <p class="site-footer__heading">Contact</p>
+    <div class="site-footer__contact">
+      <p class="site-footer__heading">Contact met mij</p>
       <ul class="site-footer__nav site-footer__nav--plain">
         <li><a href="mailto:{{ site.email }}">{{ site.email }}</a></li>
         <li><a href="tel:{{ site.phone | remove: ' ' }}">{{ site.phone }}</a></li>
         <li><a href="https://www.instagram.com/{{ site.instagram }}/">Instagram @{{ site.instagram }}</a></li>
         <li><a href="https://www.linkedin.com/in/{{ site.linkedin }}/">LinkedIn</a></li>
+        <li><a href="{{ '/contact/' | relative_url }}">Stuur een bericht</a></li>
         <li><a href="{% include etsy-url.html %}">Mijn Etsy-shop</a></li>
       </ul>
     </div>
-    <div class="site-footer__badge">
-      <img src="{{ '/assets/img/werk/de-vos-die-haar-droeg-klein.jpg' | relative_url }}" alt="De vos die haar droeg, aquarel-illustratie van Art by Jorieke" loading="lazy">
-    </div>
+    {% for g in site.footer_navigation %}
+    <nav class="site-footer__groep" aria-label="{{ g.groep }}">
+      <p class="site-footer__heading">{{ g.groep }}</p>
+      <ul class="site-footer__nav">
+        {% for item in g.links %}
+          <li><a href="{{ item.url | relative_url }}">{{ item.title }}</a></li>
+        {% endfor %}
+      </ul>
+    </nav>
+    {% endfor %}
   </div>
   <p class="site-footer__copy site-footer__bedrijf">KvK {{ site.kvk }} · <span>Btw-id {{ site.btw_id }}</span></p>
   <p class="site-footer__copy">&copy; {{ 'now' | date: '%Y' }} Art by Jorieke · Gemaakt met {% include icon.html name="heart" class="icon--tiny" %} in een atelier vol katten · <a href="{{ '/privacybeleid/' | relative_url }}">Privacy</a></p>
