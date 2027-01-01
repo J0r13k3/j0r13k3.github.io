@@ -130,6 +130,13 @@ description: "Aquarel-illustraties met een verhaal van illustrator Jorieke de Jo
   </div>
 </section>
 
+<!-- Nieuwsbrief (verschijnt als nieuwsbrief: true in _config.yml) -->
+{% if site.nieuwsbrief %}
+<section class="section newsletter-section" id="nieuwsbrief">
+  <div class="container">{% include newsletter.html titel="Twee cadeautjes in je inbox" %}</div>
+</section>
+{% endif %}
+
 <!-- Shop: alleen tekst met link naar Etsy, geen producten of prijzen -->
 <section class="section koop">
   <div class="container">
@@ -175,12 +182,5 @@ description: "Aquarel-illustraties met een verhaal van illustrator Jorieke de Jo
     <p class="center"><a class="link-more" href="{{ '/blog/' | relative_url }}">{% include leaf.html class="inline-leaf flip" %} Alle blogs {% include leaf.html class="inline-leaf" %}</a></p>
   </div>
 </section>
-
-<!-- Nieuwsbrief (verschijnt als nieuwsbrief: true in _config.yml) -->
-{% if site.nieuwsbrief %}
-<section class="section newsletter-section">
-  <div class="container">{% include newsletter.html titel="Blijf op de hoogte" %}</div>
-</section>
-{% endif %}
 
 {% include cta.html %}

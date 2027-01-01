@@ -11,7 +11,7 @@
 <div class="letter{% if include.compact %} letter--compact{% endif %}">
   {% unless include.compact %}
   {% if site.nieuwsbrief_cadeau %}
-  <img class="letter__vel" src="{{ '/assets/img/nieuwsbrief/fact-sheet-hsp.jpg' | relative_url }}" alt="Getekende fact sheet over hoogsensitiviteit door Jorieke de Jong" loading="lazy" width="537" height="760">
+  {% include cadeautjes.html %}
   {% else %}
   <div class="letter__stamp" aria-hidden="true">
     <img src="{{ '/assets/img/werk/het-witte-hert-klein.jpg' | relative_url }}" alt="Het witte hert van het treurwilgenbos, aquarel-illustratie van Art by Jorieke" loading="lazy">
@@ -20,8 +20,8 @@
   {% endunless %}
   <div class="letter__body">
     <p class="script">Post uit het atelier</p>
-    <h2>{% if include.titel %}{{ include.titel }}{% elsif site.nieuwsbrief_cadeau %}Een getekend cadeautje in je inbox{% else %}Blijf op de hoogte{% endif %}</h2>
-    <p>{{ include.tekst | default: "Ontvang af en toe een brief in je inbox, met nieuwe prints, de verhalen achter mijn illustraties en de markten waar je me kunt vinden." }}{% if site.nieuwsbrief_cadeau %} Als welkom krijg je mijn <strong>getekende fact sheet over hoogsensitiviteit</strong>.{% endif %}</p>
+    <h2>{% if include.titel %}{{ include.titel }}{% elsif site.nieuwsbrief_cadeau %}Twee cadeautjes in je inbox{% else %}Blijf op de hoogte{% endif %}</h2>
+    <p>{{ include.tekst | default: "Ontvang af en toe een brief in je inbox, met nieuwe prints, de verhalen achter mijn illustraties en de markten waar je me kunt vinden." }}{% if site.nieuwsbrief_cadeau %} Als welkom krijg je twee cadeautjes: mijn <strong>getekende fact sheet over hoogsensitiviteit</strong> en de zelftest <strong>Hoe vol is jouw emmer?</strong>{% endif %}</p>
     {% if heeft_embed %}
       <div class="letter__embed">{{ embed }}</div>
     {% else %}
