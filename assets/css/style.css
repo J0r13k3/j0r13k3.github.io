@@ -1241,7 +1241,6 @@ details.woorden[open] > summary::after { transform: rotate(-135deg) translateY(-
 .blog-strook { margin: 0 0 2.6rem; }
 .post-strook { position: relative; display: grid; grid-template-columns: auto 1fr auto; gap: 1.2rem 2.2rem; align-items: center; max-width: 980px; margin: 0 auto; padding: 1.8rem 2.2rem 1.6rem; background-color: var(--paper-3); border-radius: 6px; box-shadow: 0 0 0 1px var(--line), 0 24px 40px -30px rgba(46,38,32,.5);
   background-image: repeating-linear-gradient(135deg, var(--terra) 0 14px, transparent 14px 28px, var(--forest) 28px 42px, transparent 42px 56px); background-size: 100% 6px; background-repeat: no-repeat; background-position: top; }
-.post-strook__vel { width: 92px; height: auto; transform: rotate(-5deg); border: 4px solid #fff; box-shadow: 0 8px 18px -8px rgba(0,0,0,.45); }
 .post-strook .script { margin: 0; font-size: 1.25rem; }
 .post-strook h2 { font-size: 1.7rem; margin: 0 0 .25rem; }
 .post-strook__tekst > p:last-child { margin: 0; }
@@ -1253,7 +1252,6 @@ details.woorden[open] > summary::after { transform: rotate(-135deg) translateY(-
 .brief-proef blockquote { margin: 0; } .brief-proef blockquote p:last-child { margin: 0; }
 @media (max-width: 760px) {
   .post-strook { grid-template-columns: auto 1fr; gap: 1rem 1.2rem; padding: 1.6rem 1.2rem 1.3rem; }
-  .post-strook__vel { width: 74px; }
   .post-strook h2 { font-size: 1.45rem; }
   .post-strook .button { grid-column: 1 / -1; text-align: center; justify-content: center; }
   .brief-kaarten { grid-template-columns: 1fr; }
@@ -1475,4 +1473,20 @@ details.woorden[open] > summary::after { transform: rotate(-135deg) translateY(-
   .foto-kaart { flex-direction: row; }
   .foto-kaart__img { flex: 0 0 38%; aspect-ratio: auto; }
   .thuis-maatwerk__grid { grid-template-columns: 1fr; max-width: 300px; margin-inline: auto; }
+}
+
+/* Nieuwsbriefstrook: de twee cadeautjes, iets kleiner */
+.post-strook .cadeaus { width: 190px; padding: .4rem 0 2.2rem .4rem; }
+.post-strook .cadeaus__vel { width: 108px; border-width: 4px; }
+.post-strook .cadeaus__kaart { width: 108px; padding: .55rem .4rem .6rem; gap: .2rem; border-width: 4px; }
+.post-strook .cadeaus__kaart svg { width: 50px; }
+.post-strook .cadeaus__label { font-size: .5rem; letter-spacing: .06em; }
+.post-strook .cadeaus__titel { font-size: .95rem; }
+@media (max-width: 900px) {
+  .post-strook { grid-template-columns: auto 1fr; }
+  .post-strook .button { grid-column: 1 / -1; justify-content: center; text-align: center; }
+}
+@media (max-width: 640px) {
+  .post-strook { grid-template-columns: 1fr; text-align: center; }
+  .post-strook .cadeaus { margin: 0 auto; text-align: left; }
 }

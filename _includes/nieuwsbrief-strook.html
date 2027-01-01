@@ -5,11 +5,11 @@
 {% endcomment %}
 {% if site.nieuwsbrief %}
 <aside class="post-strook" aria-label="Nieuwsbrief">
-  {% if site.nieuwsbrief_cadeau %}<img class="post-strook__vel" src="{{ '/assets/img/nieuwsbrief/fact-sheet-hsp.jpg' | relative_url }}" alt="Getekende fact sheet over hoogsensitiviteit door Jorieke de Jong" loading="lazy" width="537" height="760">{% endif %}
+  {% if site.nieuwsbrief_cadeau %}{% include cadeautjes.html %}{% endif %}
   <div class="post-strook__tekst">
     <p class="script">Post uit het atelier</p>
-    <h2>{{ include.titel | default: "Een getekend cadeautje in je inbox" }}</h2>
-    <p>{{ include.tekst | default: "Schrijf je in voor mijn nieuwsbrief." }}{% if site.nieuwsbrief_cadeau %} Als welkom krijg je mijn <strong>getekende fact sheet over hoogsensitiviteit</strong>.{% endif %}</p>
+    <h2>{{ include.titel | default: "Twee cadeautjes in je inbox" }}</h2>
+    <p>{{ include.tekst | default: "Schrijf je in voor mijn nieuwsbrief." }}{% if site.nieuwsbrief_cadeau %} Als welkom krijg je twee cadeautjes: mijn <strong>getekende fact sheet over hoogsensitiviteit</strong> en de zelftest <strong>Hoe vol is jouw emmer?</strong>{% endif %}</p>
   </div>
   <a class="button button--terra" href="{{ '/nieuwsbrief/' | relative_url }}">Ja, stuur maar op</a>
 </aside>
