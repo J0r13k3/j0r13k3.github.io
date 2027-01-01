@@ -23,11 +23,11 @@ maatwerk:
     per: per uur
     tekst: Je huisdier, je huis of een plek die veel voor je betekent.
     url: /maatwerk/
-  - titel: Karakters en scènes
+  - titel: Illustraties voor bedrijven
     prijs: € 70
     per: per uur
-    tekst: Eigen figuren voor je product, ruimte of bedrijf. In aquarel of digitaal.
-    url: /maatwerk/
+    tekst: Eigen figuren en scènes voor je product, ruimte of bedrijf. In aquarel of digitaal.
+    url: /maatwerk/bedrijven/
 kunst:
   - titel: Kaarten
     prijs: prijs op Etsy

@@ -5,6 +5,13 @@ seo_titel: "Aquarel kunstprints en kaarten kopen"
 description: "Aquarel kunstprints, kaarten en originele schilderijen kopen van illustrator Jorieke de Jong. Kaarten via Etsy, prints en originelen rechtstreeks bij mij."
 permalink: /shop/
 image: "/assets/img/prints/onder-de-sterren.jpg"
+vragen:
+  - vraag: "Waar kan ik een kaart van jou kopen?"
+    antwoord: "Mijn kaarten bestel je in mijn <strong>Etsy-shop</strong>. Je vindt ze ook op <a href='/markten/'>mijn kraam</a>."
+  - vraag: "Wat kost het versturen?"
+    antwoord: "Kaarten versturen kost binnen Nederland <strong>€ 2,50</strong>, ook als je er meer bestelt. Voor een kunstprint of schilderij hoor je vooraf wat het versturen kost."
+  - vraag: "Hoe bestel ik een aquarel kunstprint?"
+    antwoord: "Stuur me een <a href='/contact/'>bericht</a> met de print die je mooi vindt. Bekijk eerst gerust <a href='/portfolio/'>al mijn werk</a>, met het verhaal erbij."
 ---
 {% include page-hero.html kicker="Aquarel kunstprints en kaarten" title="Kleine dingen voor jouw wereld" intro="Kunst die je raakt: aquarel kunstprints en kaarten voor HSP'ers, dromers en iedereen die schoonheid zoekt." %}
 
@@ -71,7 +78,14 @@ image: "/assets/img/prints/onder-de-sterren.jpg"
       <a class="button button--terra" href="{{ '/maatwerk/' | relative_url }}">Bekijk maatwerk</a>
     </div>
   </section>
-  <p class="center" style="margin:3rem 0 4rem">Vragen over verzenden, papier of cadeauverpakking? Kijk bij de <a href="{{ '/veelgestelde-vragen/' | relative_url }}">veelgestelde vragen</a>.</p>
+  <section class="faq shop-vragen">
+    <h2 class="center">Goed om te weten</h2>
+    <div class="faq-group">
+      {% for q in page.vragen %}<details><summary>{{ q.vraag }}</summary><p>{{ q.antwoord }}</p></details>
+      {% endfor %}
+    </div>
+    <p class="center"><a class="link-more" href="{{ '/veelgestelde-vragen/' | relative_url }}">Alle veelgestelde vragen &rarr;</a><br><a class="link-more" href="{{ '/tarieven/' | relative_url }}">Bekijk al mijn tarieven &rarr;</a></p>
+  </section>
 </div>
 
 {% include cta.html %}

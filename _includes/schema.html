@@ -37,7 +37,7 @@
 
 {% comment %} Maatwerk als dienst; "dienst:" staat bovenaan de pagina {% endcomment %}
 {% if page.dienst %}
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Service","name":{{ page.dienst | jsonify }},"serviceType":{{ page.dienst | jsonify }},"description":{{ page.description | jsonify }},"url":"{{ page.url | absolute_url }}","image":"{{ page.image | absolute_url }}","areaServed":{"@type":"Country","name":"Nederland"},"provider":{{ organisatie }},"offers":{"@type":"Offer","priceSpecification":{"@type":"UnitPriceSpecification","price":"70.00","priceCurrency":"EUR","unitCode":"HUR","valueAddedTaxIncluded":true}}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Service","name":{{ page.dienst | jsonify }},"serviceType":{{ page.dienst | jsonify }},"description":{{ page.description | jsonify }},"url":"{{ page.url | absolute_url }}","image":"{{ page.image | absolute_url }}","areaServed":{"@type":"Country","name":"Nederland"},"provider":{{ organisatie }},"offers":{"@type":"Offer","priceSpecification":{% if page.vanaf %}{"@type":"PriceSpecification","minPrice":"{{ page.vanaf }}.00","priceCurrency":"EUR","valueAddedTaxIncluded":true}{% else %}{"@type":"UnitPriceSpecification","price":"70.00","priceCurrency":"EUR","unitCode":"HUR","valueAddedTaxIncluded":true}{% endif %}}}</script>
 {% endif %}
 
 {% comment %} Vragen en antwoorden {% endcomment %}

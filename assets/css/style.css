@@ -1553,3 +1553,6 @@ details.woorden[open] > summary::after { transform: rotate(-135deg) translateY(-
   .site-footer__heading { font-size: 1.25rem; }
   .site-footer__contact .site-footer__nav { columns: 1; }
 }
+
+/* Vragen onder de shop */
+.shop-vragen { max-width: 760px; margin: 3.5rem auto 4rem; }

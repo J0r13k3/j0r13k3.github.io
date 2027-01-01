@@ -58,6 +58,8 @@ navigation:
         url: /maatwerk/rouwkaart/
       - title: Boekillustraties
         url: /maatwerk/boekillustratie/
+      - title: Voor bedrijven
+        url: /maatwerk/bedrijven/
   - title: Workshops
     url: /workshops/
   - title: Shop
@@ -94,7 +96,7 @@ footer_navigation:
       - title: Boekillustratie
         url: /maatwerk/boekillustratie/
       - title: Illustraties voor bedrijven
-        url: /maatwerk/#bedrijven
+        url: /maatwerk/bedrijven/
       - title: Alles over maatwerk
         url: /maatwerk/
   - groep: Workshops en prijzen
