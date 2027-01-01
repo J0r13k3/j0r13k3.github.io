@@ -1,0 +1,31 @@
+{% comment %} Stappen en vragen onder een maatwerkpagina. De vragen staan bovenaan de pagina bij "vragen:". {% endcomment %}
+<section class="section section--olive process">
+  {% include edge.html variant=2 %}
+  <div class="container">
+    <h2 class="center">Zo werkt het</h2>
+    <ol class="steps" style="margin-top:2.5rem">
+      {% for s in site.data.proces %}
+        <li class="step">
+          <span class="step__num">{{ forloop.index }}</span>
+          <span class="round-icon round-icon--paper">{% include icon.html name=s.icoon %}</span>
+          <h3>{{ s.titel }}</h3>
+          <p>{{ s.tekst }}</p>
+        </li>
+      {% endfor %}
+    </ol>
+  </div>
+  {% include edge.html variant=1 position="bottom" %}
+</section>
+
+<section class="section faq">
+  <div class="container narrow">
+    <h2 class="center">Veelgestelde vragen</h2>
+    {% include leaf.html class="title-leaf" %}
+    <div class="faq-group">
+      {% for q in page.vragen %}
+      <details><summary>{{ q.vraag }}</summary><p>{{ q.antwoord }}</p></details>
+      {% endfor %}
+    </div>
+    <p class="center" style="margin-top:2rem"><a class="link-more" href="{{ '/maatwerk/' | relative_url }}">&larr; Alles over maatwerk en eerdere opdrachten</a></p>
+  </div>
+</section>

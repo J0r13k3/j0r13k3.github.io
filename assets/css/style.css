@@ -1372,3 +1372,6 @@ details.woorden[open] > summary::after { transform: rotate(-135deg) translateY(-
 .site-footer__bedrijf { padding-inline: 1.2rem; }
 .site-footer__bedrijf span { white-space: nowrap; }
 .site-footer__bedrijf + .site-footer__copy { margin-top: .5rem; }
+
+/* Link in de tekst van de terracotta uitnodiging: zelfde lichte kleur als de tekst */
+.cta__text p a, .cta__text p a:hover { color: inherit; text-decoration: underline; text-decoration-color: currentColor; background-image: none; }
