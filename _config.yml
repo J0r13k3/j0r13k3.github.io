@@ -68,6 +68,8 @@ navigation:
     url: /markten/
   - title: Blog
     url: /blog/
+  - title: Nieuwsbrief
+    url: /nieuwsbrief/
   - title: Contact
     url: /contact/
 

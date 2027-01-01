@@ -1528,7 +1528,11 @@ details.woorden[open] > summary::after { transform: rotate(-135deg) translateY(-
   .tarief-tabel tbody th { grid-column: 1 / -1; }
 }
 
-/* Menu met Tarieven erbij: op de computer gaat het logo naar Home, en de Etsy-knop past pas op brede schermen */
+/* Menu met Tarieven en Nieuwsbrief erbij: op de computer gaat het logo naar Home, en de Etsy-knop past pas op brede schermen */
 @media (min-width: 1301px) { .site-nav > ul > li:first-child { display: none; } }
-@media (min-width: 1301px) and (max-width: 1499px) { .etsy-badge { display: none; } }
-@media (min-width: 1500px) { .site-header__inner { width: min(100% - 40px, 1420px); } }
+@media (min-width: 1301px) and (max-width: 1440px) {
+  .site-nav > ul { gap: .85rem; }
+  .site-nav > ul > li > a { letter-spacing: .03em; }
+}
+@media (min-width: 1301px) and (max-width: 1639px) { .etsy-badge { display: none; } }
+@media (min-width: 1640px) { .site-header__inner { width: min(100% - 40px, 1540px); } }
