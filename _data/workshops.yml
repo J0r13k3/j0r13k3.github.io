@@ -5,11 +5,13 @@ praktisch:
   inbegrepen: Alle materialen. In mijn atelier ook thee, koffie en iets lekkers.
 
 # Prijzen (onderaan de pagina). De prijs per persoon bij elke workshop staat hieronder bij 'prijs'.
+# minimum = wat een groepje in het atelier minstens samen betaalt (3 x € 49)
+minimum: "€ 147"
 prijzen:
   - titel: Samen in mijn atelier
     prijs: "€ 49"
     per: per persoon
-    tekst: Vanaf 2 en met maximaal 4 personen, 2,5 uur. Art journal is € 59 per persoon, met je eigen boek erbij.
+    tekst: Met 2 tot 4 personen, 2,5 uur. Komen jullie met z'n tweeën? Dan betaal je samen € 147. Art journal is € 59 per persoon, met je eigen boek erbij.
   - titel: Op locatie met je eigen groep
     prijs: "€ 45"
     per: per persoon

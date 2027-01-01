@@ -8,7 +8,8 @@
   <ul class="ws-kort__punten">
     <li>Duurt 2,5 uur, met pauze</li>
     <li>Voor {{ w.leeftijd }}</li>
-    <li>Alle materialen zitten erbij</li>
+    <li>Alle materialen en btw zitten erbij</li>
   </ul>
+  <p class="ws-kort__regel">Met z'n tweeën in mijn atelier? Dan betaal je samen {{ site.data.workshops.minimum }}.</p>
   <p class="ws-kort__regel">{% if w.apart %}Voor een school, zorgteam of bedrijf, of liever privé?{% else %}Liever alleen? Dat kan ook, privé.{% endif %} <a href="{{ '/contact/' | relative_url }}">Neem contact op</a></p>
 </div>
