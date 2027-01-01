@@ -51,6 +51,13 @@ navigation:
     url: /portfolio/
   - title: Maatwerk
     url: /maatwerk/
+    children:
+      - title: Geboortekaartje op maat
+        url: /maatwerk/geboortekaartje/
+      - title: Rouwkaart op maat
+        url: /maatwerk/rouwkaart/
+      - title: Boekillustraties
+        url: /maatwerk/boekillustratie/
   - title: Workshops
     url: /workshops/
   - title: Shop
@@ -69,12 +76,13 @@ footer_navigation:
     url: /portfolio/
   - title: Maatwerk
     url: /maatwerk/
-  - title: Geboortekaartje op maat
-    url: /maatwerk/geboortekaartje/
-  - title: Rouwkaart op maat
-    url: /maatwerk/rouwkaart/
-  - title: Boekillustraties
-    url: /maatwerk/boekillustratie/
+    children:
+      - title: Geboortekaartje op maat
+        url: /maatwerk/geboortekaartje/
+      - title: Rouwkaart op maat
+        url: /maatwerk/rouwkaart/
+      - title: Boekillustraties
+        url: /maatwerk/boekillustratie/
   - title: Workshops
     url: /workshops/
   - title: Shop

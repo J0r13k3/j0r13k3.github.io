@@ -19,7 +19,16 @@
           {% elsif item.url == "/blog/" and page.layout == "post" %}
             {% assign active = true %}
           {% endif %}
+          {% if item.children %}
+          <li class="has-sub"><a href="{{ item.url | relative_url }}"{% if active %} aria-current="page"{% endif %}>{{ item.title }}<span class="has-sub__pijl" aria-hidden="true"></span></a>
+            <ul class="sub-nav">
+              {% for sub in item.children %}<li><a href="{{ sub.url | relative_url }}"{% if page.url == sub.url %} aria-current="page"{% endif %}>{{ sub.title }}</a></li>
+              {% endfor %}
+            </ul>
+          </li>
+          {% else %}
           <li><a href="{{ item.url | relative_url }}"{% if active %} aria-current="page"{% endif %}>{{ item.title }}</a></li>
+          {% endif %}
         {% endfor %}
         <li class="site-nav__extern"><a href="https://www.joriekedejong.nl/" title="Mijn coaching voor hoogsensitieve mensen, op joriekedejong.nl">Coaching <span aria-hidden="true">&#8599;</span></a></li>
       </ul>

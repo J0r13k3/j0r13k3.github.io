@@ -10,7 +10,8 @@
       <p class="site-footer__heading">Ontdek</p>
       <ul class="site-footer__nav">
         {% for item in site.footer_navigation %}
-          <li><a href="{{ item.url | relative_url }}">{{ item.title }}</a></li>
+          <li><a href="{{ item.url | relative_url }}">{{ item.title }}</a>{% if item.children %}
+            <ul class="site-footer__sub">{% for sub in item.children %}<li><a href="{{ sub.url | relative_url }}">{{ sub.title }}</a></li>{% endfor %}</ul>{% endif %}</li>
         {% endfor %}
         {% if site.nieuwsbrief %}<li><a href="{{ '/nieuwsbrief/' | relative_url }}">Nieuwsbrief</a></li>{% endif %}
       </ul>

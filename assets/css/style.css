@@ -1380,3 +1380,26 @@ details.woorden[open] > summary::after { transform: rotate(-135deg) translateY(-
 
 /* Grote schermen: bovenbalk iets breder, zodat logo, menu en Etsy-knop er ruim in passen */
 @media (min-width: 1441px) { .site-header__inner { width: min(100% - 40px, 1320px); } }
+
+/* Uitklapmenu onder Maatwerk */
+.site-nav .has-sub { position: relative; }
+.has-sub__pijl { display: inline-block; width: .42em; height: .42em; margin-left: .4em; border-right: 1.5px solid currentColor; border-bottom: 1.5px solid currentColor; transform: translateY(-.2em) rotate(45deg); }
+@media (min-width: 1301px) {
+  .site-nav .sub-nav {
+    position: absolute; top: calc(100% + .7rem); left: -1.2rem; z-index: 40; display: block;
+    padding: .7rem 1.2rem; background: var(--paper); border-radius: 14px; box-shadow: 0 18px 36px -16px rgba(0,0,0,.45);
+    opacity: 0; visibility: hidden; transform: translateY(-6px); transition: opacity .2s, transform .2s, visibility .2s;
+  }
+  .site-nav .sub-nav::before { content: ""; position: absolute; left: 0; right: 0; top: -.9rem; height: .9rem; }
+  .site-nav .has-sub:hover .sub-nav, .site-nav .has-sub:focus-within .sub-nav { opacity: 1; visibility: visible; transform: none; }
+  .site-nav .sub-nav a { display: block; padding: .5rem 0; border: 0; color: var(--forest); font-size: .92rem; font-weight: 600; letter-spacing: 0; text-transform: none; }
+  .site-nav .sub-nav a:hover, .site-nav .sub-nav a[aria-current="page"] { color: var(--terra); }
+}
+@media (min-width: 1301px) and (max-width: 1440px) { .site-nav a { letter-spacing: .06em; } }
+@media (max-width: 1300px) {
+  .has-sub__pijl { display: none; }
+  .site-nav .has-sub { text-align: center; }
+  .site-nav .sub-nav { gap: 0; margin: .3rem 0 0; }
+  .site-nav .sub-nav a { display: block; padding: .5rem 0; font-family: var(--font-body); font-size: 1rem; font-weight: 500; color: var(--peach); }
+}
+.site-footer__sub { list-style: none; margin: .35rem 0 0; padding: 0 0 0 .9rem; border-left: 1px solid rgba(248,240,227,.25); font-size: .94em; }
