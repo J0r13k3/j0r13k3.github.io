@@ -62,6 +62,8 @@ navigation:
     url: /workshops/
   - title: Shop
     url: /shop/
+  - title: Tarieven
+    url: /tarieven/
   - title: Markten
     url: /markten/
   - title: Blog
@@ -87,6 +89,8 @@ footer_navigation:
     url: /workshops/
   - title: Shop
     url: /shop/
+  - title: Tarieven
+    url: /tarieven/
   - title: Markten
     url: /markten/
   - title: Mijn kraam

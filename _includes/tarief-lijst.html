@@ -1,0 +1,5 @@
+{% comment %} Lijst met prijzen. Gebruik: {% raw %}{% include tarief-lijst.html lijst=site.data.tarieven.maatwerk %}{% endraw %} {% endcomment %}
+<ul class="tarief">
+  {% for t in include.lijst %}<li><a class="tarief__rij" href="{{ t.url | relative_url }}"><span class="tarief__wat"><strong>{{ t.titel }}</strong><span>{{ t.tekst }}</span></span><span class="tarief__prijs"><strong>{{ t.prijs }}</strong>{% if t.per %} <span>{{ t.per }}</span>{% endif %}</span><span class="tarief__pijl" aria-hidden="true">&rarr;</span></a></li>
+  {% endfor %}
+</ul>

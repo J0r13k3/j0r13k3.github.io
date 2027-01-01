@@ -1,0 +1,52 @@
+# Pagina Tarieven (/tarieven/). Prijzen van de workshops komen vanzelf uit _data/workshops.yml.
+# Andere prijs? Pas hem hier aan, en ook op de pagina waar 'url' naartoe gaat.
+maatwerk:
+  - titel: Geboortekaartje op maat
+    prijs: vanaf € 350
+    tekst: Een kaartje met jullie eigen verhaal, vol dieren, bossen of wat bij jullie past.
+    url: /maatwerk/geboortekaartje/
+  - titel: Rouwkaart op maat
+    prijs: vanaf € 350
+    tekst: Een zachte, persoonlijke aquarel die past bij wie je mist.
+    url: /maatwerk/rouwkaart/
+  - titel: Trouwkaart op maat
+    prijs: vanaf € 350
+    tekst: Jullie verhaal op de kaart, van save-the-date tot bedankkaart.
+    url: /maatwerk/
+  - titel: Boekillustratie of boekomslag
+    prijs: € 70
+    per: per uur
+    tekst: Losse tekeningen, een hele reeks of alleen de omslag.
+    url: /maatwerk/boekillustratie/
+  - titel: Portret op maat
+    prijs: € 70
+    per: per uur
+    tekst: Je huisdier, je huis of een plek die veel voor je betekent.
+    url: /maatwerk/
+  - titel: Karakters en scènes
+    prijs: € 70
+    per: per uur
+    tekst: Eigen figuren voor je product, ruimte of bedrijf. In aquarel of digitaal.
+    url: /maatwerk/
+kunst:
+  - titel: Kaarten
+    prijs: prijs op Etsy
+    tekst: Mijn aquarellen op stevig Italiaans papier. Je bestelt ze in mijn Etsy-shop.
+    url: /shop/#kaarten
+  - titel: Kunstprints
+    prijs: tot € 25
+    tekst: Voor aan de muur, op luxe papier met een zachte aquareltextuur. Je bestelt ze rechtstreeks bij mij.
+    url: /shop/#kunstprints
+  - titel: Originele schilderijen
+    prijs: op aanvraag
+    tekst: Er is er maar één van. Ingelijst met passe-partout of op canvas.
+    url: /shop/#originelen
+kraam:
+  - titel: Cadeautjes op mijn kraam
+    prijs: € 1 tot € 25
+    tekst: Kaarten, prints, edelstenen, sleutelhangers en kleine cadeautjes.
+    url: /markten/
+  - titel: Mijn kraam op jouw markt
+    prijs: op aanvraag
+    tekst: Organiseer je een kunstmarkt, kerstmarkt of creatieve fair? Ik kom graag.
+    url: /markten/mijn-kraam/

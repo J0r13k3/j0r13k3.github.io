@@ -1,0 +1,79 @@
+---
+layout: default
+title: Tarieven
+seo_titel: "Tarieven: illustraties op maat, workshops en kunst"
+description: "Wat kost een illustratie op maat, een creatieve workshop of een kunstprint? Alle prijzen van Art by Jorieke op een rij, inclusief btw."
+permalink: /tarieven/
+image: "/assets/img/maatwerk/geboortekaartje-herfstbos-binnenkant.jpg"
+---
+{% comment %} Teksten en prijzen: _data/tarieven.yml. Workshops: _data/workshops.yml. {% endcomment %}
+{% assign ws = site.data.workshops %}
+{% include page-hero.html kicker="Alles op een rij" title="Tarieven" intro="Wat kan ik voor je maken, en wat kost het? Hier vind je mijn hele aanbod. Alle prijzen zijn inclusief btw." %}
+
+<div class="container tarief-keuze">
+  <a class="button button--ghost" href="#maatwerk">Illustraties op maat</a>
+  <a class="button button--ghost" href="#workshops">Workshops</a>
+  <a class="button button--ghost" href="#kunst">Kaarten en kunst</a>
+  <a class="button button--ghost" href="#kraam">Mijn kraam</a>
+</div>
+
+<section class="section tarief-blok" id="maatwerk">
+  <div class="container tarief-smal">
+    <p class="script">Speciaal voor jou gemaakt</p>
+    <h2>Illustraties op maat</h2>
+    <p>Jij vertelt je idee, ik maak er een illustratie van. Ik werk voor <strong>€ 70 per uur</strong>. Na een gratis gesprek krijg je een duidelijke prijsopgave, dus je weet vooraf waar je aan toe bent.</p>
+    {% include tarief-lijst.html lijst=site.data.tarieven.maatwerk %}
+    <ul class="tarief-punten">
+      <li>Kennismaken is gratis</li>
+      <li>1 tot 2 aanpasrondes zitten erbij</li>
+      <li>Je betaalt 50% vooraf, de rest als het klaar is</li>
+      <li>Je krijgt je illustratie digitaal, in hoge kwaliteit</li>
+    </ul>
+    <p><a class="button button--terra" href="{{ '/contact/' | relative_url }}">Vertel me je idee</a></p>
+  </div>
+</section>
+
+<section class="section section--paper2 tarief-blok" id="workshops">
+  {% include edge.html variant=2 %}
+  <div class="container tarief-smal">
+    <p class="script">Zelf iets maken of leren</p>
+    <h2>Workshops</h2>
+    <p>Een workshop duurt 2,5 uur, met pauze. Alle materialen zitten erbij. Je komt naar mijn atelier in De Wilp, of ik kom naar jullie toe.</p>
+    <table class="tarief-tabel">
+      <thead><tr><th scope="col">Workshop</th><th scope="col">In mijn atelier<span>2 tot 4 personen</span></th><th scope="col">Op locatie<span>vanaf 5 personen</span></th></tr></thead>
+      <tbody>
+      {% for w in ws.lijst %}<tr><th scope="row"><a href="{{ '/workshops/' | relative_url }}#{{ w.id }}">{{ w.titel }}</a></th><td><strong>{{ w.prijs }}</strong> <span>per persoon</span></td><td><strong>{{ w.prijs_locatie | default: ws.prijzen[1].prijs }}</strong> <span>per persoon</span></td></tr>
+      {% endfor %}
+      </tbody>
+    </table>
+    <ul class="tarief-punten">
+      <li>Met z'n tweeën in mijn atelier betaal je samen {{ ws.minimum }}</li>
+      <li>In mijn atelier krijg je thee, koffie en iets lekkers</li>
+      <li>Op locatie komen mijn reiskosten erbij, en zaalhuur als jullie zelf geen plek hebben</li>
+      <li>Privé, of voor een school, zorgteam of bedrijf? <a href="{{ '/contact/' | relative_url }}">Vraag naar de prijs</a></li>
+    </ul>
+    <p><a class="button button--terra" href="{{ '/workshops/aanvragen/' | relative_url }}">Workshop aanvragen</a></p>
+  </div>
+  {% include edge.html variant=1 position="bottom" %}
+</section>
+
+<section class="section tarief-blok" id="kunst">
+  <div class="container tarief-smal">
+    <p class="script">Voor op de mat of aan de muur</p>
+    <h2>Kaarten, prints en schilderijen</h2>
+    {% include tarief-lijst.html lijst=site.data.tarieven.kunst %}
+    <p class="tarief-noot">Kaarten versturen kost € 2,50 binnen Nederland, ook als je er meer bestelt. Voor een print of schilderij hoor je vooraf wat het versturen kost.</p>
+    <p><a class="button button--terra" href="{% include etsy-url.html %}">Naar mijn Etsy-shop</a></p>
+  </div>
+</section>
+
+<section class="section tarief-blok tarief-blok--kraam" id="kraam">
+  <div class="container tarief-smal">
+    <p class="script">Kom gezellig langs</p>
+    <h2>Mijn kraam</h2>
+    {% include tarief-lijst.html lijst=site.data.tarieven.kraam %}
+    <p class="tarief-noot">Op zoek naar <strong>coaching</strong> voor hoogsensitieve mensen? Die prijzen vind je op <a href="https://joriekedejong.nl/tarieven/">joriekedejong.nl</a>.</p>
+  </div>
+</section>
+
+{% include cta.html title="Twijfel je nog?" text="Weet je niet precies wat je zoekt, of wat iets gaat kosten? Stuur me gerust een bericht. Vragen kost niets." %}
