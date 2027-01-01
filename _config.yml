@@ -91,10 +91,10 @@ footer_navigation:
     links:
       - title: Geboortekaartje
         url: /maatwerk/geboortekaartje/
-      - title: Rouwkaart
-        url: /maatwerk/rouwkaart/
       - title: Boekillustratie
         url: /maatwerk/boekillustratie/
+      - title: Illustraties voor bedrijven
+        url: /maatwerk/#bedrijven
       - title: Alles over maatwerk
         url: /maatwerk/
   - groep: Workshops en prijzen
