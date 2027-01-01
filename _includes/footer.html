@@ -17,7 +17,6 @@
         <li><a href="https://www.instagram.com/{{ site.instagram }}/">Instagram @{{ site.instagram }}</a></li>
         <li><a href="https://www.linkedin.com/in/{{ site.linkedin }}/">LinkedIn</a></li>
         <li><a href="{{ '/contact/' | relative_url }}">Stuur een bericht</a></li>
-        <li><a href="{% include etsy-url.html %}">Mijn Etsy-shop</a></li>
       </ul>
     </div>
     {% for g in site.footer_navigation %}
@@ -25,7 +24,7 @@
       <p class="site-footer__heading">{{ g.groep }}</p>
       <ul class="site-footer__nav">
         {% for item in g.links %}
-          <li><a href="{{ item.url | relative_url }}">{{ item.title }}</a></li>
+          <li><a href="{% if item.etsy %}{% include etsy-url.html %}{% else %}{{ item.url | relative_url }}{% endif %}">{{ item.title }}</a></li>
         {% endfor %}
       </ul>
     </nav>

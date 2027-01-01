@@ -79,6 +79,8 @@ footer_navigation:
     links:
       - title: Kaarten en kunstprints
         url: /shop/
+      - title: Mijn Etsy-shop
+        etsy: true   # link komt uit etsy_url
       - title: Al mijn schilderijen
         url: /portfolio/
       - title: Markten waar ik sta
