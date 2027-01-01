@@ -1,0 +1,14 @@
+{% comment %} Kort overzicht bij een workshop: twee vakjes met prijs en een regel eronder {% endcomment %}
+{% assign w = include.w %}{% assign prijs_loc = w.prijs_locatie | default: site.data.workshops.prijzen[1].prijs %}
+<div class="ws-kort">
+  <ul class="ws-kort__prijzen">
+    <li><span class="ws-kort__waar">In mijn atelier</span><strong>{{ w.prijs }}</strong><span>per persoon</span><span class="ws-kort__groep">2 tot 4 personen</span></li>
+    <li><span class="ws-kort__waar">Op locatie</span><strong>{{ prijs_loc }}</strong><span>per persoon</span><span class="ws-kort__groep">vanaf 5 personen</span></li>
+  </ul>
+  <ul class="ws-kort__punten">
+    <li>Duurt 2,5 uur, met pauze</li>
+    <li>Voor {{ w.leeftijd }}</li>
+    <li>Alle materialen zitten erbij</li>
+  </ul>
+  <p class="ws-kort__regel">{% if w.apart %}Voor een school, zorgteam of bedrijf, of liever privé?{% else %}Liever alleen? Dat kan ook, privé.{% endif %} <a href="{{ '/contact/' | relative_url }}">Neem contact op</a></p>
+</div>

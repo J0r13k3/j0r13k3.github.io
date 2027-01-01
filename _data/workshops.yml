@@ -18,20 +18,6 @@ prijzen:
     contact: true
     tekst: Een workshop met z'n tweeën, jij en ik. 2,5 uur, met alle aandacht voor jou.
 
-# Kort bij elke workshop (de uitgebreide uitleg staat onderaan de pagina)
-kort:
-  - icoon: pin
-    label: Op locatie, vanaf 5 personen
-    tekst: € 45 per persoon
-    locatie: true # een workshop met een eigen prijs_locatie toont die prijs
-  - icoon: hart
-    label: Privé, alleen jij
-    tekst: neem contact op
-    contact: true
-  - icoon: klok
-    label: 2,5 uur
-    tekst: met alle materialen. In mijn atelier ook thee, koffie en iets lekkers
-
 # Workshops op een vaste dag. Staat er iets in deze lijst, dan komt de datum vanzelf bovenaan de pagina.
 # 'workshop' is de id hieronder: art-journal, folklore, dreamboard of hoogsensitiviteit.
 # Is de workshop geweest, haal hem dan weg. Geen datums? Dan staat er alleen:  gepland: []

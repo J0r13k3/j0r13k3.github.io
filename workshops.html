@@ -58,12 +58,7 @@ image: /assets/img/workshops/folklore.jpg
         <h2>{{ w.titel }}</h2>
         {% if w.extra %}<p><strong>{{ w.extra }}</strong></p>{% endif %}
         {% for t in w.tekst %}<p>{{ t }}</p>{% endfor %}
-        <ul class="list-arrows ws__feiten">
-          <li><strong>Voor:</strong> {{ w.leeftijd }}</li>
-          <li><strong>Samen, 2 tot 4 personen:</strong> {{ w.prijs }} per persoon</li>
-          {% for f in ws.kort %}<li><strong>{{ f.label }}:</strong> {% if f.contact %}<a href="{{ '/contact/' | relative_url }}">{{ f.tekst }}</a>{% elsif f.locatie and w.prijs_locatie %}{{ w.prijs_locatie }} per persoon{% else %}{{ f.tekst }}{% endif %}</li>
-          {% endfor %}{% if w.apart %}<li><strong>School, zorg of bedrijf:</strong> <a href="{{ '/contact/' | relative_url }}">neem contact op</a></li>{% endif %}
-        </ul>
+        {% include workshop-kort.html w=w %}
         <div class="button-row">
           <a class="button button--terra" href="{{ '/workshops/aanvragen/' | relative_url }}?workshop={{ w.id }}">Workshop aanvragen <span aria-hidden="true">&rarr;</span></a>
           <a class="button button--ghost" href="#praktisch">Alle prijzen</a>
