@@ -128,6 +128,8 @@ feed:
   path: blog/feed.xml
 
 exclude:
+  - "assets/img/maatwerk/*toiletdeuren-schets*" # niet meer op de site, bestanden bewaard
+  - "assets/img/maatwerk/*patroon-luiers-*" # niet meer op de site, bestanden bewaard
   - README.md
   - Gemfile
   - Gemfile.lock
