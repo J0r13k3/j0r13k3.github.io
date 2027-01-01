@@ -16,10 +16,10 @@ description: "Aquarel-illustraties met een verhaal van illustrator Jorieke de Jo
     <div class="hero__text">
       <p class="script hero__hello">Kunst met een verhaal</p>
       <h1>Ik maak kunst die je raakt <span class="script hero__script">en een plekje krijgt in je hart.</span></h1>
-      <p class="hero__intro">Ik ben Jorieke, <strong>illustrator uit Groningen</strong>. Ik maak sprookjesachtige aquarellen, altijd met een kern van troost.</p>
+      <p class="hero__intro">Ik ben Jorieke, <strong>illustrator uit Groningen</strong>. Ik schilder sprookjesachtige aquarellen voor op een kaart of aan je muur. En ik maak <strong>illustraties op maat</strong>, van geboortekaartje tot boekomslag.</p>
       <div class="button-row">
         <a class="button" href="{{ '/portfolio/' | relative_url }}">Bekijk mijn werk <span aria-hidden="true">&rarr;</span></a>
-        <a class="button button--ghost" href="{% include etsy-url.html %}">{% if site.etsy_url == "" %}Naar de shop{% else %}Naar de Etsy-shop{% endif %}</a>
+        <a class="button button--ghost" href="{{ '/maatwerk/' | relative_url }}">Laat iets maken</a>
       </div>
     </div>
     <div class="hero__media">
@@ -30,30 +30,18 @@ description: "Aquarel-illustraties met een verhaal van illustrator Jorieke de Jo
   </div>
 </section>
 
-<!-- Over mij + wat ik maak -->
-<section class="section intro-row">
-  <div class="intro-row__grid container">
-    <div class="hello-card">
-      <div class="hello-card__img"><img src="{{ '/assets/img/over/jorieke-klein.jpg' | relative_url }}" alt="Jorieke de Jong" loading="lazy" width="560" height="517"></div>
-      <div>
-        <h2>Hoi, ik ben Jorieke {% include leaf.html class="inline-leaf" %}</h2>
-        <p>Ik vertaal emoties naar het doek, <strong>van chaos naar kalmte</strong>.</p>
-        <a class="button button--small button--terra" href="{{ '/over-mij/' | relative_url }}">Meer over mij</a>
-      </div>
-    </div>
-    <div class="make-card">
-      <h2>{% include leaf.html class="inline-leaf flip" %} Wat ik maak {% include leaf.html class="inline-leaf" %}</h2>
-      <ul class="make-card__list">
-        {% for a in site.data.aanbod %}
-          <li>
-            <a href="{{ a.url | relative_url }}">
-              <span class="round-icon">{% include icon.html name=a.icoon %}</span>
-              <strong>{{ a.titel }}</strong>
-            </a>
-          </li>
-        {% endfor %}
-      </ul>
-    </div>
+<!-- Wat ik maak: vier fotokaarten (_data/aanbod.yml) -->
+<section class="section thuis-aanbod">
+  <div class="container">
+    <h2 class="center">Wat kun je bij mij vinden?</h2>
+    <ul class="thuis-aanbod__grid">
+      {% for a in site.data.aanbod %}
+      <li><a class="foto-kaart" href="{{ a.url | relative_url }}">
+        <span class="foto-kaart__img"><img src="{{ a.foto | relative_url }}" alt="{{ a.alt }}" loading="lazy"></span>
+        <span class="foto-kaart__tekst"><strong>{{ a.titel }}</strong><span>{{ a.tekst }}</span><span class="foto-kaart__knop">{{ a.knop }} &rarr;</span></span>
+      </a></li>
+      {% endfor %}
+    </ul>
   </div>
 </section>
 
@@ -69,8 +57,38 @@ description: "Aquarel-illustraties met een verhaal van illustrator Jorieke de Jo
       {% for w in greep limit:4 %}{% include werk-card.html werk=w groep="home" %}{% endfor %}
     </div>
     <p class="center"><a class="link-more" href="{{ '/portfolio/' | relative_url }}">{% include leaf.html class="inline-leaf flip" %} Bekijk al mijn werk {% include leaf.html class="inline-leaf" %}</a></p>
-    <p class="center thuis-kopen">Iets van mij in huis? Je vindt mijn werk in <a href="{% include etsy-url.html %}">mijn Etsy-shop</a>. Zoek je een origineel schilderij? <a href="{{ '/contact/' | relative_url }}">Stuur me een bericht</a>.</p>
+    <p class="center thuis-kopen">Kaarten bestel je in <a href="{% include etsy-url.html %}">mijn Etsy-shop</a>. Voor een kunstprint of origineel schilderij <a href="{{ '/contact/' | relative_url }}">stuur je me een bericht</a>.</p>
     <div style="margin-top:2.5rem">{% include quiz-teaser.html %}</div>
+  </div>
+</section>
+
+<!-- Maatwerk: echte voorbeelden -->
+<section class="section section--olive thuis-maatwerk">
+  {% include edge.html variant=2 %}
+  <div class="container">
+    <h2 class="center">Speciaal voor jou gemaakt</h2>
+    <p class="center thuis-maatwerk__intro">Je vertelt me je idee, ik maak er een illustratie van. Dit maakte ik al voor anderen.</p>
+    <ul class="thuis-maatwerk__grid">
+      <li><a href="{{ '/maatwerk/geboortekaartje/' | relative_url }}"><img src="{{ '/assets/img/maatwerk/middel/geboortekaartje-sem.jpg' | relative_url }}" alt="Geboortekaartje voor Sem met een vogel op een tak tussen bladeren en bloemen" loading="lazy"><strong>Geboortekaartje op maat &rarr;</strong></a></li>
+      <li><a href="{{ '/maatwerk/rouwkaart/' | relative_url }}"><img src="{{ '/assets/img/maatwerk/middel/kaart-lavendelveld.jpg' | relative_url }}" alt="Rouwkaart in aquarel met een lavendelveld" loading="lazy"><strong>Rouwkaart op maat &rarr;</strong></a></li>
+      <li><a href="{{ '/maatwerk/boekillustratie/' | relative_url }}"><img src="{{ '/assets/img/maatwerk/middel/boekomslag-o-dia-em-que-a-morte.jpg' | relative_url }}" alt="Boekomslag in aquarel voor een roman" loading="lazy"><strong>Boekillustratie &rarr;</strong></a></li>
+    </ul>
+    <p class="center"><a class="button button--paper" href="{{ '/maatwerk/' | relative_url }}">Zo werkt het en dit kost het</a></p>
+  </div>
+  {% include edge.html variant=1 position="bottom" %}
+</section>
+
+<!-- Over mij -->
+<section class="section thuis-over">
+  <div class="container">
+    <div class="hello-card">
+      <div class="hello-card__img"><img src="{{ '/assets/img/over/jorieke-klein.jpg' | relative_url }}" alt="Jorieke de Jong" loading="lazy" width="560" height="517"></div>
+      <div>
+        <h2>Hoi, ik ben Jorieke {% include leaf.html class="inline-leaf" %}</h2>
+        <p>Ik ben hoogsensitief en hoogbegaafd en heb ADD, dus mijn hoofd staat nooit stil. Tekenen brengt me rust. Wat ik voel, wordt een bos, een vos of een meisje met een verhaal.</p>
+        <a class="button button--small button--terra" href="{{ '/over-mij/' | relative_url }}">Meer over mij</a>
+      </div>
+    </div>
   </div>
 </section>
 
@@ -85,67 +103,13 @@ description: "Aquarel-illustraties met een verhaal van illustrator Jorieke de Jo
   </div>
 </section>
 
-<!-- Maatwerk-proces -->
-<section class="section section--olive process">
-  {% include edge.html variant=2 %}
-  <div class="container">
-    <h2 class="center">{% include leaf.html class="inline-leaf flip" %} Maatwerk, zo werkt het {% include leaf.html class="inline-leaf" %}</h2>
-    <p class="center process__intro"><a href="{{ '/maatwerk/geboortekaartje/' | relative_url }}">Geboortekaartjes op maat</a>, <a href="{{ '/maatwerk/rouwkaart/' | relative_url }}">rouwkaarten</a>, <a href="{{ '/maatwerk/boekillustratie/' | relative_url }}">boekillustraties</a>, of jouw eigen idee in beeld.</p>
-    <ol class="steps">
-      {% for s in site.data.proces %}
-        <li class="step">
-          <span class="step__num">{{ forloop.index }}</span>
-          <span class="round-icon round-icon--paper">{% include icon.html name=s.icoon %}</span>
-          <h3>{{ s.titel }}</h3>
-        </li>
-      {% endfor %}
-    </ol>
-    <p class="center"><a class="button button--paper" href="{{ '/maatwerk/' | relative_url }}">Alles over maatwerk</a></p>
-  </div>
-  {% include edge.html variant=1 position="bottom" %}
-</section>
-
-<!-- Workshops -->
-<section class="section ws-teaser">
-  <div class="container split">
-    <div class="photo-frame ws__foto"><img src="{{ '/assets/img/workshops/art-journal.jpg' | relative_url }}" alt="Tafel met tijdschriften, uitgeknipte woorden en papier" loading="lazy"></div>
-    <div>
-      <p class="script">Zelf aan de slag?</p>
-      <h2>Vraag een workshop aan</h2>
-      <p>Samen iets maken, of meer leren over hoogsensitiviteit. In mijn atelier in De Wilp of bij jullie op locatie.</p>
-      <div class="button-row">
-        <a class="button button--terra" href="{{ '/workshops/aanvragen/' | relative_url }}">Workshop aanvragen</a>
-        <a class="button button--ghost" href="{{ '/workshops/' | relative_url }}">Bekijk de workshops</a>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- Mijn kraam -->
-<section class="section section--forest kraam-licht">
-  {% include edge.html variant=2 %}
-  <div class="container kraam-licht__vlak">
-    <a class="kraam-licht__foto" href="{{ '/markten/mijn-kraam/' | relative_url }}" aria-label="Bekijk mijn kraam">
-      <img src="{{ '/assets/img/kraam/kraam-overzicht-kaart.jpg' | relative_url }}" alt="De kraam van Art by Jorieke op een kerstmarkt, vol lichtjes, kunstkaarten en cadeautjes" loading="lazy" width="1000" height="750">
-    </a>
-    <div>
-      <p class="script">Kijk, voel en kies in het echt</p>
-      <h2>Kom langs bij mijn kraam</h2>
-      <p>Vol lichtjes, kunstkaarten, echte edelstenen en kleine cadeautjes.</p>
-      <div class="kraam-licht__knoppen">
-        <a class="button button--terra" href="{{ '/markten/mijn-kraam/' | relative_url }}">Bekijk mijn kraam</a>
-        <a class="button button--paper" href="{{ '/markten/' | relative_url }}">Waar ik binnenkort sta</a>
-      </div>
-    </div>
-  </div>
-</section>
-
 <!-- Blog -->
 <section class="section section--paper2 journal">
   {% include edge.html variant=3 %}
   <div class="container">
     <p class="script center">Uit het atelier</p>
-    <h2 class="center">Verhalen & inspiratie</h2>
+    <h2 class="center">Lees mijn blogs</h2>
+    <p class="center journal__intro">Over creativiteit en leven met een hoofd dat veel voelt.</p>
     <div class="post-grid">
       {% for post in site.posts limit:3 %}{% include post-card.html post=post %}{% endfor %}
     </div>

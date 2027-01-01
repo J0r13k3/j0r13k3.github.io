@@ -1,17 +1,25 @@
-# Wat ik maak (homepage)
-- titel: Kunstprints
-  icoon: print
-  tekst: Aquarel-illustraties als print, op luxe Italiaans papier.
+# Wat ik maak: de vier fotokaarten op de homepage
+- titel: Kaarten en kunstprints
+  foto: /assets/img/kaarten/bos-met-slapend-vosje.jpg
+  alt: Aquarel van een bos met een slapend vosje onder een boom
+  tekst: Mijn aquarellen op stevig Italiaans papier. Om te versturen of in te lijsten.
+  knop: Bekijk de shop
   url: /shop/
-- titel: Kaarten
-  icoon: send
-  tekst: Handgeschilderde kaarten die je niet weggooit, met envelop.
-  url: /shop/#kaarten
-- titel: Maatwerk
-  icoon: brush
-  tekst: Geboortekaartjes, boekillustraties, portretten en jouw idee in beeld.
+- titel: Illustraties op maat
+  foto: /assets/img/maatwerk/middel/geboortekaartje-herfstbos-reekalf.jpg
+  alt: Geboortekaartje in aquarel met een herfstbos en een reekalf
+  tekst: Een geboortekaartje, rouwkaart, boekillustratie of portret, speciaal voor jou gemaakt.
+  knop: Laat iets maken
   url: /maatwerk/
-- titel: Verhalen
-  icoon: book
-  tekst: Illustraties met een verhaal om te lezen en te voelen.
-  url: /portfolio/
+- titel: Creatieve workshops
+  foto: /assets/img/workshops/art-journal.jpg
+  alt: Tafel met een art journal, tijdschriften en uitgeknipte woorden
+  tekst: Maak zelf een art journal, volksverhaal of dreamboard. In De Wilp of bij jullie.
+  knop: Vraag een workshop aan
+  url: /workshops/
+- titel: Mijn kraam
+  foto: /assets/img/kraam/kraam-overzicht-kaart.jpg
+  alt: De kraam van Art by Jorieke vol lichtjes, kunstkaarten en cadeautjes
+  tekst: Kaarten, edelstenen en kleine cadeautjes vanaf € 1. Ook te boeken voor jouw markt.
+  knop: Zie waar ik sta
+  url: /markten/
