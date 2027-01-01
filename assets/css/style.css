@@ -1246,10 +1246,6 @@ details.woorden[open] > summary::after { transform: rotate(-135deg) translateY(-
 .post-strook__tekst > p:last-child { margin: 0; }
 .letter__vel { width: 190px; height: auto; transform: rotate(-4deg); border: 6px solid #fff; box-shadow: 0 14px 28px -12px rgba(0,0,0,.45); }
 .brief-kaarten { grid-template-columns: repeat(3, 1fr); margin-top: 2rem; }
-.section--paper2 > .container > .brief-kaarten + .brief-proef { margin: 2.6rem auto 0; }
-.brief-proef { max-width: 640px; padding: 1.8rem 2rem; background: var(--paper-3); border-radius: 6px; box-shadow: 0 0 0 1px var(--line); }
-.brief-proef .script { margin: 0 0 .5rem; }
-.brief-proef blockquote { margin: 0; } .brief-proef blockquote p:last-child { margin: 0; }
 @media (max-width: 760px) {
   .post-strook { grid-template-columns: auto 1fr; gap: 1rem 1.2rem; padding: 1.6rem 1.2rem 1.3rem; }
   .post-strook h2 { font-size: 1.45rem; }
