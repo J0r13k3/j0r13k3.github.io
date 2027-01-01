@@ -548,7 +548,8 @@ p { margin: 0 0 1.1em; }
 .post-hero h1 { font-size: clamp(2rem, 4.4vw, 3.2rem); max-width: 900px; margin-inline: auto; }
 .post-hero__intro { max-width: 680px; margin: 0 auto; color: var(--ink-soft); font-size: 1.1rem; }
 .post-cover { width: min(100% - 40px, 960px); margin: 0 auto 3rem; }
-.post-cover img { width: 100%; max-height: 560px; object-fit: cover; border-radius: 20px; }
+/* De hele foto in beeld, ook als hij staand is */
+.post-cover img { display: block; width: auto; height: auto; max-width: 100%; max-height: 620px; margin-inline: auto; border-radius: 20px; }
 .post-back { margin-top: 3rem; }
 
 /* ---------- Mobiel ---------- */

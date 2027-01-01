@@ -6,6 +6,7 @@ woorden: ["creativiteit", "aarden", "natuur", "ademhaling", "rust", "tips"]
 date: 2024-05-28T11:12:00+02:00
 intro: "Komen prikkels, geluiden en emoties hard binnen? Aarden brengt je terug naar jezelf. Zo doe je dat met natuur, adem en creativiteit."
 image: /assets/img/blog/eis06m82a3jf0jdqc6ff1pcl13iemb.jpg
+image_pos: "50% 100%"
 permalink: /blogs/blog/eis06m82a3jf0jdqc6ff1pcl13iemb/
 canonical_url: "https://joriekedejong.nl/blogs/blog/eis06m82a3jf0jdqc6ff1pcl13iemb/"
 sitemap: false

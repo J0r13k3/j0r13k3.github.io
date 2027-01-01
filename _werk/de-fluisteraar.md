@@ -8,6 +8,7 @@ jaar: 2026
 order: 6
 image: /assets/img/werk/de-fluisteraar.jpg
 thumb: /assets/img/werk/de-fluisteraar-klein.jpg
+thumb_pos: "28% 50%"
 intro: "Toen ze werd geboren, kreeg ze een gouden kom."
 themas: [jezelf, kracht, bos, grenzen]
 ---

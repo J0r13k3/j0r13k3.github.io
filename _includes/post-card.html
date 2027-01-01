@@ -2,7 +2,7 @@
 {% capture zoektekst %}{{ p.title }} {{ p.intro }} {{ p.categorie }} {{ p.woorden | join: " " }}{% endcapture %}
 <article class="post-card" data-url="{{ p.url | relative_url }}" data-zoek="{{ zoektekst | strip_html | downcase | escape }}" data-categorie="{{ p.categorie | slugify }}" data-woorden="{% for w in p.woorden %}{{ w | slugify }} {% endfor %}">
   <a href="{{ p.url | relative_url }}">
-    <div class="post-card__img">{% if p.image %}<img src="{{ p.image | relative_url }}" alt="{{ p.image_alt | default: p.title | escape }}" loading="lazy">{% endif %}</div>
+    <div class="post-card__img">{% if p.image %}<img src="{{ p.image | relative_url }}" alt="{{ p.image_alt | default: p.title | escape }}" loading="lazy"{% if p.image_pos %} style="object-position: {{ p.image_pos }}"{% endif %}>{% endif %}</div>
     <div class="post-card__body">
       <p class="meta">{% include date-nl.html date=p.date %}{% if p.categorie %} <span class="meta__cat">· {{ p.categorie }}</span>{% endif %}</p>
       <p class="post-card__tijd"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.2 2"/></svg>{% include leestijd.html tekst=p.content vast=p.leestijd %}</p>

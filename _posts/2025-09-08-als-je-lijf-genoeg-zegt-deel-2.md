@@ -7,6 +7,7 @@ woorden: ["lichaam", "gezondheid", "overprikkeling", "rust", "herstel", "tips"]
 date: 2025-09-08T14:18:08+02:00
 intro: "Doodmoe, zelfs na een goede nacht. Je leest waarom de batterij van een HSP sneller leegloopt en hoe je weer oplaadt."
 image: /assets/img/blog/als-je-lijf-genoeg-zegt-deel-2.jpg
+image_pos: "50% 25%"
 permalink: /blogs/blog/als-je-lijf-genoeg-zegt-deel-2/
 canonical_url: "https://joriekedejong.nl/blogs/blog/als-je-lijf-genoeg-zegt-deel-2/"
 sitemap: false

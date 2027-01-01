@@ -9,6 +9,7 @@ jaar: 2025
 greep: true
 image: /assets/img/prints/tussen-bladeren-en-dromen.jpg
 thumb: /assets/img/shop/slapend-konijn.jpg
+thumb_pos: "28% 50%"
 intro: "Diep in het bos ligt een konijn te slapen, opgerold tussen bladeren en hoge bomen."
 shop: true
 themas: [rust, bos, dieren]
