@@ -172,6 +172,7 @@ p { margin: 0 0 1.1em; }
   padding: .9rem 0 .7rem;
 }
 .logo {
+  flex-shrink: 0;
   display: flex; flex-direction: column; align-items: center;
   background: var(--paper); color: var(--forest);
   padding: .7rem 1.3rem .55rem;
@@ -185,10 +186,10 @@ p { margin: 0 0 1.1em; }
 .logo__name { display: flex; align-items: baseline; gap: .35rem; color: var(--brown); white-space: nowrap; }
 .logo__name b { font-family: var(--font-body); font-weight: 600; font-size: 1.6rem; letter-spacing: .04em; line-height: 1; }
 .logo__name em { font-family: var(--font-display); font-style: italic; font-weight: 500; font-size: 1.45rem; }
-.logo__tag { font-family: var(--font-display); font-weight: 600; font-size: .95rem; color: var(--brown); margin-top: .25rem; display: flex; align-items: center; gap: .4rem; }
+.logo__tag { white-space: nowrap; font-family: var(--font-display); font-weight: 600; font-size: .95rem; color: var(--brown); margin-top: .25rem; display: flex; align-items: center; gap: .4rem; }
 .logo__leaf { width: 26px; color: var(--terra); }
 .site-nav { margin-left: auto; }
-.site-nav ul { list-style: none; margin: 0; padding: 0; display: flex; gap: 1.6rem; }
+.site-nav ul { list-style: none; margin: 0; padding: 0; display: flex; gap: 1.05rem; }
 .site-nav a {
   color: var(--paper); text-decoration: none;
   font-weight: 700; font-size: .82rem; letter-spacing: .12em; text-transform: uppercase;
@@ -1376,3 +1377,6 @@ details.woorden[open] > summary::after { transform: rotate(-135deg) translateY(-
 
 /* Link in de tekst van de terracotta uitnodiging: zelfde lichte kleur als de tekst */
 .cta__text p a, .cta__text p a:hover { color: inherit; text-decoration: underline; text-decoration-color: currentColor; background-image: none; }
+
+/* Grote schermen: bovenbalk iets breder, zodat logo, menu en Etsy-knop er ruim in passen */
+@media (min-width: 1441px) { .site-header__inner { width: min(100% - 40px, 1320px); } }
