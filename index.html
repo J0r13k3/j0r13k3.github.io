@@ -16,7 +16,7 @@ description: "Aquarel-illustraties met een verhaal van illustrator Jorieke de Jo
     <div class="hero__text">
       <p class="script hero__hello">Kunst met een verhaal</p>
       <h1>Ik maak kunst die je raakt <span class="script hero__script">en een plekje krijgt in je hart.</span></h1>
-      <p class="hero__intro">Ik ben Jorieke, <strong>illustrator uit Groningen</strong>. Mijn aquarel-illustraties beginnen bij een gevoel. Sprookjesachtig, soms een beetje donker, altijd <strong>met een kern van troost</strong>. Voor dromers, HSP'ers en iedereen die schoonheid ziet in kleine, stille momenten.</p>
+      <p class="hero__intro">Ik ben Jorieke, <strong>illustrator uit Groningen</strong>. Ik maak sprookjesachtige aquarellen, altijd met een kern van troost.</p>
       <div class="button-row">
         <a class="button" href="{{ '/portfolio/' | relative_url }}">Bekijk mijn werk <span aria-hidden="true">&rarr;</span></a>
         <a class="button button--ghost" href="{% include etsy-url.html %}">{% if site.etsy_url == "" %}Naar de shop{% else %}Naar de Etsy-shop{% endif %}</a>
@@ -25,9 +25,6 @@ description: "Aquarel-illustraties met een verhaal van illustrator Jorieke de Jo
     <div class="hero__media">
       <div class="hero__img blob">
         {% include klik-video.html video="/assets/video/grote-vos.mp4" poster="/assets/img/werk/vos-met-negen-staarten-hero.jpg" titel="de vos met negen staarten" alt="Aquarel van een witte vos met negen staarten onder een roze kersenboom" %}
-      </div>
-      <div class="hero__badge">
-        <p>Kunstprints<br>Maatwerk<br>Illustraties<br><em>&amp; meer</em></p>
       </div>
     </div>
   </div>
@@ -40,7 +37,7 @@ description: "Aquarel-illustraties met een verhaal van illustrator Jorieke de Jo
       <div class="hello-card__img"><img src="{{ '/assets/img/over/jorieke-klein.jpg' | relative_url }}" alt="Jorieke de Jong" loading="lazy" width="560" height="517"></div>
       <div>
         <h2>Hoi, ik ben Jorieke {% include leaf.html class="inline-leaf" %}</h2>
-        <p>Hoogsensitief, ADD en hoogbegaafd: mijn brein staat eigenlijk nooit stil. Ik vertaal emoties naar het doek, <strong>van donker naar licht, van chaos naar kalmte</strong>.</p>
+        <p>Ik vertaal emoties naar het doek, <strong>van chaos naar kalmte</strong>.</p>
         <a class="button button--small button--terra" href="{{ '/over-mij/' | relative_url }}">Meer over mij</a>
       </div>
     </div>
@@ -52,7 +49,6 @@ description: "Aquarel-illustraties met een verhaal van illustrator Jorieke de Jo
             <a href="{{ a.url | relative_url }}">
               <span class="round-icon">{% include icon.html name=a.icoon %}</span>
               <strong>{{ a.titel }}</strong>
-              <span>{{ a.tekst }}</span>
             </a>
           </li>
         {% endfor %}
@@ -61,23 +57,19 @@ description: "Aquarel-illustraties met een verhaal van illustrator Jorieke de Jo
   </div>
 </section>
 
-<!-- Een greep uit mijn werk (zelfde selectie als op de roll-upbanner) -->
+<!-- Een greep uit mijn werk (de eerste drie met greep: true, op kleine schermen vier) -->
 <section class="section section--paper2 works">
   {% include edge.html variant=1 %}
   <div class="container">
     <p class="script center">Sprookjesachtig, met een kern van troost</p>
     <h2 class="center">Een greep uit mijn werk</h2>
-    <div class="filters" role="group" aria-label="Filter werk">
-      <button type="button" class="filter is-active" data-filter="alle">Alle</button>
-      <button type="button" class="filter" data-filter="verhalen">Verhalen</button>
-      <button type="button" class="filter" data-filter="kunstprints">Kunstprints</button>
-    </div>
-    <div class="werk-grid werk-grid--3" data-filter-target>
+    <div class="werk-grid werk-grid--3">
       {% assign werken = site.werk | sort: "order" %}
       {% assign greep = werken | where: "greep", true %}
-      {% for w in greep %}{% include werk-card.html werk=w groep="home" %}{% endfor %}
+      {% for w in greep limit:4 %}{% include werk-card.html werk=w groep="home" %}{% endfor %}
     </div>
     <p class="center"><a class="link-more" href="{{ '/portfolio/' | relative_url }}">{% include leaf.html class="inline-leaf flip" %} Bekijk al mijn werk {% include leaf.html class="inline-leaf" %}</a></p>
+    <p class="center thuis-kopen">Iets van mij in huis? Je vindt mijn werk in <a href="{% include etsy-url.html %}">mijn Etsy-shop</a>. Zoek je een origineel schilderij? <a href="{{ '/contact/' | relative_url }}">Stuur me een bericht</a>.</p>
     <div style="margin-top:2.5rem">{% include quiz-teaser.html %}</div>
   </div>
 </section>
@@ -98,14 +90,13 @@ description: "Aquarel-illustraties met een verhaal van illustrator Jorieke de Jo
   {% include edge.html variant=2 %}
   <div class="container">
     <h2 class="center">{% include leaf.html class="inline-leaf flip" %} Maatwerk, zo werkt het {% include leaf.html class="inline-leaf" %}</h2>
-    <p class="center process__intro"><a href="{{ '/maatwerk/geboortekaartje/' | relative_url }}">Geboortekaartjes op maat</a>, <a href="{{ '/maatwerk/rouwkaart/' | relative_url }}">rouwkaarten</a>, <a href="{{ '/maatwerk/boekillustratie/' | relative_url }}">boekillustraties</a>, portretten in aquarel of jouw eigen idee in beeld. Persoonlijk, met de hand gemaakt en helemaal in mijn eigen stijl.</p>
+    <p class="center process__intro"><a href="{{ '/maatwerk/geboortekaartje/' | relative_url }}">Geboortekaartjes op maat</a>, <a href="{{ '/maatwerk/rouwkaart/' | relative_url }}">rouwkaarten</a>, <a href="{{ '/maatwerk/boekillustratie/' | relative_url }}">boekillustraties</a>, of jouw eigen idee in beeld.</p>
     <ol class="steps">
       {% for s in site.data.proces %}
         <li class="step">
           <span class="step__num">{{ forloop.index }}</span>
           <span class="round-icon round-icon--paper">{% include icon.html name=s.icoon %}</span>
           <h3>{{ s.titel }}</h3>
-          <p>{{ s.tekst }}</p>
         </li>
       {% endfor %}
     </ol>
@@ -121,31 +112,11 @@ description: "Aquarel-illustraties met een verhaal van illustrator Jorieke de Jo
     <div>
       <p class="script">Zelf aan de slag?</p>
       <h2>Vraag een workshop aan</h2>
-      <p>Begin je eerste <strong>art journal</strong>, verzin je eigen <strong>volksverhaal</strong> of maak een <strong>dreamboard</strong>. Ik geef ook een workshop over <strong>hoogsensitiviteit</strong>. In mijn atelier in De Wilp of bij jullie op locatie.</p>
+      <p>Samen iets maken, of meer leren over hoogsensitiviteit. In mijn atelier in De Wilp of bij jullie op locatie.</p>
       <div class="button-row">
         <a class="button button--terra" href="{{ '/workshops/aanvragen/' | relative_url }}">Workshop aanvragen</a>
         <a class="button button--ghost" href="{{ '/workshops/' | relative_url }}">Bekijk de workshops</a>
       </div>
-    </div>
-  </div>
-</section>
-
-<!-- Nieuwsbrief (verschijnt als nieuwsbrief: true in _config.yml) -->
-{% if site.nieuwsbrief %}
-<section class="section newsletter-section" id="nieuwsbrief">
-  <div class="container">{% include newsletter.html titel="Twee cadeautjes in je inbox" %}</div>
-</section>
-{% endif %}
-
-<!-- Shop: alleen tekst met link naar Etsy, geen producten of prijzen -->
-<section class="section koop">
-  <div class="container">
-    <div class="koop__vlak">
-      <span class="round-icon">{% include icon.html name="etsy" %}</span>
-      <p class="script">Iets van mij in huis?</p>
-      <h2>Kopen doe je in mijn Etsy-shop</h2>
-      <p>Wil je <strong>werk van mij kopen</strong>? Dat gaat via Etsy. Daar zie je wat er nu te koop is en reken je veilig af. Zoek je een <strong>kunstprint of origineel schilderij</strong>? <a href="{{ '/contact/' | relative_url }}">Stuur me een bericht</a>.</p>
-      <a class="button button--terra" href="{% include etsy-url.html %}">Naar mijn Etsy-shop</a>
     </div>
   </div>
 </section>
@@ -160,7 +131,7 @@ description: "Aquarel-illustraties met een verhaal van illustrator Jorieke de Jo
     <div>
       <p class="script">Kijk, voel en kies in het echt</p>
       <h2>Kom langs bij mijn kraam</h2>
-      <p>Vol lichtjes, kunstkaarten, <strong>echte edelstenen</strong> en kleine cadeautjes <strong>vanaf €&nbsp;1</strong>. Organiseer je zelf een markt? Je kunt mijn kraam ook boeken.</p>
+      <p>Vol lichtjes, kunstkaarten, echte edelstenen en kleine cadeautjes.</p>
       <div class="kraam-licht__knoppen">
         <a class="button button--terra" href="{{ '/markten/mijn-kraam/' | relative_url }}">Bekijk mijn kraam</a>
         <a class="button button--paper" href="{{ '/markten/' | relative_url }}">Waar ik binnenkort sta</a>
@@ -175,12 +146,18 @@ description: "Aquarel-illustraties met een verhaal van illustrator Jorieke de Jo
   <div class="container">
     <p class="script center">Uit het atelier</p>
     <h2 class="center">Verhalen & inspiratie</h2>
-    <p class="center journal__intro">Voor iedereen die <strong>te veel voelt en te veel denkt</strong>. Blogs over creativiteit, sensitiviteit en hoe je daar gewoon mee leeft.</p>
     <div class="post-grid">
-      {% for post in site.posts limit:3 %}{% include post-card.html post=post intro=true %}{% endfor %}
+      {% for post in site.posts limit:3 %}{% include post-card.html post=post %}{% endfor %}
     </div>
     <p class="center"><a class="link-more" href="{{ '/blog/' | relative_url }}">{% include leaf.html class="inline-leaf flip" %} Alle blogs {% include leaf.html class="inline-leaf" %}</a></p>
   </div>
 </section>
+
+<!-- Nieuwsbrief (verschijnt als nieuwsbrief: true in _config.yml) -->
+{% if site.nieuwsbrief %}
+<section class="section newsletter-section" id="nieuwsbrief">
+  <div class="container">{% include newsletter.html kort=true %}</div>
+</section>
+{% endif %}
 
 {% include cta.html %}

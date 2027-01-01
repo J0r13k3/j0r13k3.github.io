@@ -1420,3 +1420,33 @@ details.woorden[open] > summary::after { transform: rotate(-135deg) translateY(-
 .cadeaus__label { font-size: .58rem; line-height: 1.3; letter-spacing: .1em; text-transform: uppercase; font-weight: 600; color: #8e5040; }
 .cadeaus__titel { font-family: var(--font-display, "Cormorant Garamond", Georgia, serif); font-weight: 600; font-size: 1.15rem; line-height: 1.1; color: #3d2f29; }
 @media (max-width: 640px) { .cadeaus { margin: 0 auto; } }
+
+/* ---------- Homepage: rustige indeling ---------- */
+.thuis-kopen { max-width: 36rem; margin: 1.4rem auto 0; color: var(--ink-soft); }
+
+/* ---------- Nieuwsbrief als briefkaart, met schrijflijnen ---------- */
+.cadeaus__kaart { background: var(--paper); }
+.cadeaus__label { color: var(--terra-dark); }
+.cadeaus__titel { color: var(--forest); }
+.letter--kaart { max-width: 1080px; }
+@media (min-width: 1000px) {
+  .letter--kaart .letter__body { display: grid; grid-template-columns: minmax(0, 1fr) 340px; gap: 2.4rem; align-items: center; }
+  .letter--kaart .letter__formulier { border-left: 1px solid var(--line); padding-left: 2.2rem; }
+}
+/* :is(#n#n, ...) geeft genoeg gewicht om de eigen stijl van MailerLite te vervangen */
+:is(#n#n, .letter__embed) .ml-form-embedContainer .ml-form-embedWrapper { background: transparent !important; width: 100% !important; max-width: none !important; }
+:is(#n#n, .letter__embed) .ml-form-embedContainer .ml-form-embedBody { padding: 0 !important; }
+:is(#n#n, .letter__embed) .ml-form-embedContainer .ml-form-fieldRow input.form-control {
+  background: transparent !important; border: 0 !important; border-bottom: 1.5px solid var(--moss) !important; border-radius: 0 !important;
+  padding: .7rem .2rem !important; min-height: 48px; font-family: var(--font-body) !important; font-size: 1rem !important; color: var(--ink) !important;
+}
+:is(#n#n, .letter__embed) .ml-form-embedContainer .ml-form-fieldRow input.form-control::placeholder { color: var(--ink-soft) !important; opacity: 1; }
+:is(#n#n, .letter__embed) .ml-form-embedContainer .ml-form-fieldRow input.form-control:focus { outline: 2px solid var(--terra) !important; outline-offset: 2px; }
+:is(#n#n, .letter__embed) .ml-form-embedContainer .ml-form-embedPermissionsContent p { font-family: var(--font-body) !important; font-size: .8rem !important; color: var(--ink-soft) !important; text-align: left; }
+:is(#n#n, .letter__embed) .ml-form-embedContainer .ml-form-embedSubmit button { background: var(--forest) !important; color: #fff !important; border-radius: 999px !important; font-family: var(--font-body) !important; font-weight: 600 !important; font-size: .95rem !important; padding: .9rem 1.4rem !important; }
+:is(#n#n, .letter__embed) .ml-form-embedContainer .ml-form-embedSubmit button.primary:hover { background: var(--forest-dark) !important; }
+:is(#n#n, .letter__embed) .ml-form-embedContainer .ml-form-successContent :is(h4, p) { font-family: var(--font-body) !important; color: var(--ink) !important; }
+:is(#n#n, .letter__embed) .ml-form-embedContainer .ml-form-successContent h4 { font-family: var(--font-display) !important; color: var(--forest) !important; }
+/* Vierde kunstwerk op de homepage alleen tonen als er twee naast elkaar staan */
+.home .works .werk-grid > :nth-child(4) { display: none; }
+@media (max-width: 800px) { .home .works .werk-grid > :nth-child(4) { display: block; } }

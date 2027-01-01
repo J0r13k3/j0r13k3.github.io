@@ -8,7 +8,7 @@
 {% assign heeft_embed = false %}
 {% if embed contains "<iframe" or embed contains "<script" or embed contains "<form" or embed contains "ml-embedded" %}{% assign heeft_embed = true %}{% endif %}
 {% if heeft_embed or site.mailerlite_formulier_url != "" %}
-<div class="letter{% if include.compact %} letter--compact{% endif %}">
+<div class="letter{% if include.compact %} letter--compact{% else %} letter--kaart{% endif %}">
   {% unless include.compact %}
   {% if site.nieuwsbrief_cadeau %}
   {% include cadeautjes.html %}
@@ -19,15 +19,21 @@
   {% endif %}
   {% endunless %}
   <div class="letter__body">
+    <div class="letter__tekst">
     <p class="script">Post uit het atelier</p>
     <h2>{% if include.titel %}{{ include.titel }}{% elsif site.nieuwsbrief_cadeau %}Twee cadeautjes in je inbox{% else %}Blijf op de hoogte{% endif %}</h2>
+    {% if include.kort and site.nieuwsbrief_cadeau %}<p>Af en toe een brief, met nieuw werk en het verhaal erachter. Als welkom krijg je mijn <strong>getekende fact sheet</strong> en een <strong>zelftest</strong>.</p>{% else %}
     <p>{{ include.tekst | default: "Ontvang af en toe een brief in je inbox, met nieuwe prints, de verhalen achter mijn illustraties en de markten waar je me kunt vinden." }}{% if site.nieuwsbrief_cadeau %} Als welkom krijg je twee cadeautjes: mijn <strong>getekende fact sheet over hoogsensitiviteit</strong> en de zelftest <strong>Hoe vol is jouw emmer?</strong>{% endif %}</p>
+    {% endif %}
+    </div>
+    <div class="letter__formulier">
     {% if heeft_embed %}
       <div class="letter__embed">{{ embed }}</div>
     {% else %}
       <a class="button button--terra" href="{{ site.mailerlite_formulier_url }}">Schrijf je in {% include icon.html name="mail" class="icon--btn" %}</a>
     {% endif %}
-    {% unless include.compact %}<p class="letter__small">Geen mail gezien? Kijk even bij <strong>Reclame of Spam</strong>, daar verstopt hij zich soms.</p>{% endunless %}
+    {% unless include.compact or include.kort %}<p class="letter__small">Geen mail gezien? Kijk even bij <strong>Reclame of Spam</strong>, daar verstopt hij zich soms.</p>{% endunless %}
+    </div>
   </div>
 </div>
 {% endif %}
