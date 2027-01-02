@@ -1,0 +1,57 @@
+---
+layout: default
+title: "Aanmelden voor een workshop"
+description: "Doe mee met een creatieve workshop in De Wilp, ook als je alleen komt. Meld je vrijblijvend aan. Bij genoeg aanmeldingen prikken we samen een datum."
+permalink: /workshops/aanmelden/
+canonical_url: "https://joriekedejong.nl/workshops/aanmelden/"
+sitemap: false
+---
+{% comment %} Voor losse deelnemers zonder vaste datum. Met een eigen groep: workshop-aanvragen.html {% endcomment %}
+{% assign ws = site.data.workshops %}
+{% include page-hero.html kicker="Workshops" title="Meld je aan voor een workshop" intro="Ook als je alleen komt. Zijn er genoeg aanmeldingen? Dan prikken we samen een datum." %}
+
+<section class="section" style="padding-top:1rem">
+  <div class="container">
+    <ol class="ws-stappen am-stappen">
+      <li><strong>Meld je aan</strong>Kies één of meer workshops. Het is gratis en je zit nergens aan vast.</li>
+      <li><strong>Je krijgt een paar data</strong>Zodra er genoeg aanmeldingen zijn, mail ik je welke dagen kunnen.</li>
+      <li><strong>We prikken samen een datum</strong>In overleg kiezen we de dag die het beste past. Pas daarna betaal je.</li>
+    </ol>
+  </div>
+  <div class="container wa">
+    <div class="form-card">
+      <form class="contact-form" id="aanmeldformulier" method="POST" action="https://formspree.io/f/{{ site.workshop_formspree_id }}" data-email="{{ site.email }}" data-bron="Art by Jorieke" novalidate>
+        <fieldset class="cf-who">
+          <legend>Welke workshop lijkt je leuk? Meer mag ook.</legend>
+          <div class="cf-who__options">
+            {% for w in ws.lijst %}<label class="cf-who__option"><input type="checkbox" name="workshop" value="{{ w.kort | escape }}" data-id="{{ w.id }}"><span>{{ w.kort }}, {{ w.prijs | replace: ' ', '&nbsp;' }}</span></label>
+            {% endfor %}
+          </div>
+          <p class="cf-hint">De prijs is per persoon, in mijn atelier. De creatieve workshops zijn voor volwassenen. Hoogsensitiviteit is er ook voor middelbare scholieren en studenten. Ben je jonger dan 18? Laat dan een ouder of verzorger je aanmelden.</p>
+        </fieldset>
+        <div class="cf-row">
+          <div class="cf-field"><label for="am-naam">Naam</label><input id="am-naam" name="naam" type="text" autocomplete="name" required></div>
+          <div class="cf-field"><label for="am-email">E-mailadres</label><input id="am-email" name="email" type="email" autocomplete="email" required></div>
+        </div>
+        <div class="cf-row">
+          <div class="cf-field"><label for="am-aantal">Met hoeveel personen?</label><input id="am-aantal" name="aantal_personen" type="text" inputmode="numeric" maxlength="2" value="1" required></div>
+          <div class="cf-field"><label for="am-dagen">Welke dagen kun je? <span class="cf-optional">(optioneel)</span></label><input id="am-dagen" name="dagen" type="text" placeholder="Bijvoorbeeld zaterdag"></div>
+        </div>
+        <input type="text" name="_gotcha" class="cf-honey" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <input type="hidden" name="soort" value="Aanmelding, datum volgt">
+        <input type="hidden" name="_subject" value="Aanmelding workshop">
+        <p class="cf-error" role="alert" hidden></p>
+        <button class="button button--terra cf-submit" type="submit">Meld je aan <span aria-hidden="true">&rarr;</span></button>
+        <p class="cf-hint">Je zit nog nergens aan vast. Ik gebruik je gegevens alleen voor deze aanmelding. Het formulier wordt verwerkt door Formspree. Lees de <a href="{{ '/privacybeleid/' | relative_url }}">privacyverklaring</a> en de <a href="{{ '/workshops/voorwaarden/' | relative_url }}">voorwaarden</a>.</p>
+      </form>
+      <div class="wa__klaar" id="am-klaar" tabindex="-1" hidden>
+        <span class="round-icon">{% include icon.html name="heart" %}</span>
+        <h2>Dankjewel, je aanmelding is binnen</h2>
+        <p>Zodra er genoeg aanmeldingen zijn, mail ik je een paar mogelijke data. Dan prikken we samen een dag.</p>
+        <a class="link-more" href="{{ '/workshops/' | relative_url }}">Terug naar de workshops</a>
+      </div>
+    </div>
+    <p class="am-groep">Heb je al een groepje, of wil je me inhuren voor je school of bedrijf? <a href="{{ '/workshops/aanvragen/' | relative_url }}">Vraag dan een workshop aan</a>.</p>
+  </div>
+</section>
+<script src="{{ '/assets/js/workshop-aanmelden.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>

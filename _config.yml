@@ -103,6 +103,8 @@ footer_navigation:
     links:
       - title: Alle workshops
         url: /workshops/
+      - title: Aanmelden voor een workshop
+        url: /workshops/aanmelden/
       - title: Workshop aanvragen
         url: /workshops/aanvragen/
       - title: Alle prijzen
@@ -163,6 +165,7 @@ exclude:
   - flyer
   - drieluik-coaching
   - linkedin
+  - instagram
   - nieuwsbrief-mail
 
 # Doorverwijzingen vanaf de oude Shopify-adressen

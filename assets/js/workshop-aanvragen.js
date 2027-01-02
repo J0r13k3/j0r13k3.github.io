@@ -4,6 +4,11 @@
   const form = document.getElementById('workshopformulier');
   if (!form) return;
   const q = new URLSearchParams(location.search);
+  // Zonder geplande dag gaan oude links naar het aanmeldformulier
+  if (q.get('waar') === 'gepland' && !form.querySelector('input[data-id="gepland"]')) {
+    location.replace(`../aanmelden/${q.get('workshop') ? `?workshop=${encodeURIComponent(q.get('workshop'))}` : ''}`);
+    return;
+  }
   const veld = (id) => form.querySelector(`#wa-${id}`);
   const fout = form.querySelector('.cf-error');
   const knop = form.querySelector('.cf-submit');

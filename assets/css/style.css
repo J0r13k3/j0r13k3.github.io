@@ -1556,3 +1556,13 @@ details.woorden[open] > summary::after { transform: rotate(-135deg) translateY(-
 
 /* Vragen onder de shop */
 .shop-vragen { max-width: 760px; margin: 3.5rem auto 4rem; }
+
+/* Losse aanmelding voor workshops */
+.ws-wegen { display: grid; grid-template-columns: 1fr 1fr; gap: 1.2rem; margin-bottom: 1.4rem; }
+.ws-wegen .ws-aanvraag { flex-direction: column; align-items: flex-start; margin: 0; }
+.ws-aanvraag--groep { background: var(--terra-dark); }
+.am-stappen { margin-bottom: 2.4rem; }
+.contact-form .wa__los { margin: 0 0 1.2rem; }
+.am-groep { margin: 1.4rem 0 0; text-align: center; }
+@media (max-width: 800px) { .ws-wegen { grid-template-columns: 1fr; } }
+.contact-form[hidden] { display: none; }

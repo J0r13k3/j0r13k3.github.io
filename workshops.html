@@ -14,18 +14,27 @@ image: /assets/img/workshops/folklore.jpg
 
 <section class="section" style="padding-top:1rem">
   <div class="container">
-    <div class="ws-aanvraag">
-      <div>
-        <h2>Deze workshops kun je aanvragen</h2>
-        <p>Voor jezelf, met vriendinnen, je team of je school. In mijn atelier in De Wilp of bij jullie op locatie.</p>
+    <div class="ws-wegen">
+      <div class="ws-aanvraag">
+        <div>
+          <h2>Kom je alleen of samen?</h2>
+          <p>Meld je aan voor de workshop die je leuk vindt. Bij genoeg aanmeldingen krijg je een paar data en prikken we samen een dag.</p>
+        </div>
+        <a class="button button--paper" href="{{ '/workshops/aanmelden/' | relative_url }}">Meld je aan <span aria-hidden="true">&rarr;</span></a>
       </div>
-      <a class="button button--paper" href="{{ '/workshops/aanvragen/' | relative_url }}">Workshop aanvragen <span aria-hidden="true">&rarr;</span></a>
+      <div class="ws-aanvraag ws-aanvraag--groep">
+        <div>
+          <h2>Heb je al een groepje?</h2>
+          <p>Vraag een workshop aan voor je vriendinnen, team of school. In mijn atelier in De Wilp of bij jullie op locatie.</p>
+        </div>
+        <a class="button button--paper" href="{{ '/workshops/aanvragen/' | relative_url }}">Workshop aanvragen <span aria-hidden="true">&rarr;</span></a>
+      </div>
     </div>
     <ul class="ws-keuze">
-      {% for w in ws.lijst %}{% case w.id %}{% when "art-journal" %}{% assign ic = "book" %}{% when "folklore" %}{% assign ic = "penseel" %}{% when "dreamboard" %}{% assign ic = "heart" %}{% else %}{% assign ic = "chat" %}{% endcase %}<li><a href="#{{ w.id }}"><span class="round-icon">{% include icon.html name=ic %}</span><strong>{{ w.kort }}</strong><span class="ws-keuze__meer">Bekijk en vraag aan</span></a></li>
+      {% for w in ws.lijst %}{% case w.id %}{% when "art-journal" %}{% assign ic = "book" %}{% when "folklore" %}{% assign ic = "penseel" %}{% when "dreamboard" %}{% assign ic = "heart" %}{% else %}{% assign ic = "chat" %}{% endcase %}<li><a href="#{{ w.id }}"><span class="round-icon">{% include icon.html name=ic %}</span><strong>{{ w.kort }}</strong><span class="ws-keuze__meer">Bekijk en doe mee</span></a></li>
       {% endfor %}
     </ul>
-    <h2 class="center ws-stappen__kop">Zo vraag je een workshop aan</h2>
+    <h2 class="center ws-stappen__kop">Zo vraag je een workshop aan voor je groep</h2>
     <ol class="ws-stappen">
       <li><strong>Kies een workshop</strong>En vertel met hoeveel personen je komt, en waar.</li>
       <li><strong>Vul het formulier in</strong>Je hoort binnen 2 werkdagen van me. Je zit nog nergens aan vast.</li>
@@ -60,8 +69,8 @@ image: /assets/img/workshops/folklore.jpg
         {% for t in w.tekst %}<p>{{ t }}</p>{% endfor %}
         {% include workshop-kort.html w=w %}
         <div class="button-row">
-          <a class="button button--terra" href="{{ '/workshops/aanvragen/' | relative_url }}?workshop={{ w.id }}">Workshop aanvragen <span aria-hidden="true">&rarr;</span></a>
-          <a class="button button--ghost" href="#praktisch">Alle prijzen</a>
+          <a class="button button--terra" href="{{ '/workshops/aanmelden/' | relative_url }}?workshop={{ w.id }}">Meld je aan <span aria-hidden="true">&rarr;</span></a>
+          <a class="button button--ghost" href="{{ '/workshops/aanvragen/' | relative_url }}?workshop={{ w.id }}">Aanvragen met je eigen groep</a>
         </div>
       </div>
     </div>
@@ -101,7 +110,7 @@ image: /assets/img/workshops/folklore.jpg
       <div class="card">
         <h3>In mijn atelier</h3>
         <p><strong>Samen met 2 tot 4 personen, of privé</strong></p>
-        <p>Atelier InnerSpark in De Wilp is klein en rustig. Je hebt er alle aandacht en ruimte om in je eigen tempo te werken. Kom je alleen? Dan kan het privé, of je sluit aan op een geplande dag.</p>
+        <p>Atelier InnerSpark in De Wilp is klein en rustig. Je hebt er alle aandacht en ruimte om in je eigen tempo te werken. Kom je alleen? Dan kan het privé, of je meldt je los aan.</p>
         <p>Er lopen katten rond, dus laat het me vooraf weten als je allergisch bent of ze liever niet tegenkomt.</p>
       </div>
       <div class="card">
@@ -110,10 +119,10 @@ image: /assets/img/workshops/folklore.jpg
         <p>Zijn jullie met meer dan 4? Dan is mijn atelier te klein. Ik kom naar jullie toe, of we zoeken samen iets geschikts. Bijvoorbeeld op het werk, in de bibliotheek of in een dorpshuis.</p>
       </div>
       <div class="card">
-        <h3>Op een geplande dag</h3>
+        <h3>Los aanmelden</h3>
         <p><strong>Ook als je alleen komt</strong></p>
-        <p>Soms organiseer ik zelf een workshop op locatie, op een vaste dag. Dan meld je je los aan en hoef je geen groep te regelen.</p>
-        {% if ws.gepland.size > 0 %}<p><a href="#agenda">Bekijk de geplande workshops</a>.</p>{% else %}<p>Er staat nu nog geen datum. <a href="{{ '/workshops/aanvragen/' | relative_url }}?waar=gepland">Laat me weten</a> welke workshop je graag wilt doen, dan hoor je van me zodra er een dag gepland is.</p>{% endif %}
+        <p>Je hoeft geen groep te regelen. Zijn er genoeg aanmeldingen, dan stuur ik je een paar mogelijke data en prikken we samen een dag. Met meer dan 4 mensen zoek ik een grotere plek. Dat hoor je vooraf.</p>
+        <p>{% if ws.gepland.size > 0 %}<a href="#agenda">Bekijk de geplande workshops</a> of {% endif %}<a href="{{ '/workshops/aanmelden/' | relative_url }}">meld je aan</a>.</p>
       </div>
     </div>
   </div>

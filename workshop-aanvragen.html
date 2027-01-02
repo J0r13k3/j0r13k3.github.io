@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Workshop aanvragen"
-description: "Vraag een creatieve workshop aan bij Jorieke de Jong: in het atelier in De Wilp, op locatie met je eigen groep, op een geplande dag of voor je school of bedrijf."
+description: "Vraag een creatieve workshop aan bij Jorieke de Jong: in het atelier in De Wilp, op locatie met je eigen groep of voor je school of bedrijf."
 permalink: /workshops/aanvragen/
 canonical_url: "https://joriekedejong.nl/workshops/aanvragen/"
 sitemap: false
@@ -13,6 +13,7 @@ sitemap: false
   <div class="container wa">
     <div class="form-card">
       <form class="contact-form" id="workshopformulier" method="POST" action="https://formspree.io/f/{{ site.workshop_formspree_id }}" data-email="{{ site.email }}" novalidate>
+        <p class="cf-hint wa__hint wa__los">Kom je alleen en heb je geen groepje? <a href="{{ '/workshops/aanmelden/' | relative_url }}">Meld je dan los aan</a>.</p>
         <fieldset class="cf-who">
           <legend>Welke workshop?</legend>
           <div class="cf-who__options">
@@ -27,7 +28,7 @@ sitemap: false
           <div class="cf-who__options">
             <label class="cf-who__option"><input type="radio" name="waar" value="In het atelier" data-id="atelier" checked><span>In het atelier (2 tot 4, of privé)</span></label>
             <label class="cf-who__option"><input type="radio" name="waar" value="Op locatie met eigen groep" data-id="locatie"><span>Op locatie (vanaf 5)</span></label>
-            <label class="cf-who__option"><input type="radio" name="waar" value="Op een geplande dag" data-id="gepland"><span>Op een geplande dag</span></label>
+            {% if ws.gepland.size > 0 %}<label class="cf-who__option"><input type="radio" name="waar" value="Op een geplande dag" data-id="gepland"><span>Op een geplande dag</span></label>{% endif %}
             <label class="cf-who__option"><input type="radio" name="waar" value="Voor school of organisatie" data-id="inhuren"><span>Voor school of organisatie</span></label>
           </div>
         </fieldset>
